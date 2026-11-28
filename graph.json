@@ -1,6 +1,6 @@
 {
-  "version": "2.19",
-  "loreVersion": "4.85",
+  "version": "2.20",
+  "loreVersion": "4.87",
   "nodes": [
     {
       "id": "soul",
@@ -1322,7 +1322,7 @@
         "E"
       ],
       "origin": "",
-      "originNote": ""
+      "originNote": "Java 26.3原JAR：サーバー側で非永続個体のlifeを1ずつ加算し、2400以上でdiscard。Lifetimeを保存。次元ID・XP・虚無量の直接参照なし。名札による永続化は加算停止。H46の物質喪失説は未証明。"
     },
     {
       "id": "intermediate",
@@ -5832,6 +5832,17 @@
       ],
       "origin": "",
       "originNote": "Java 1.21.11公式：piglins_zombifyは個体位置で評価し既定true。26.3原JAR監査ではネザーでfalse。個体免疫と時間条件は別。局所的な安全地帯が自然生成する証拠なし。"
+    },
+    {
+      "id": "name_tag",
+      "label": "名札・個体の永続化",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "金床による命名は通常1経験値レベル（スタック単位）。26.3原JAR：NameTagItemはCUSTOM_NAMEを個体へ設定しMob.setPersistenceRequiredを呼ぶ。エンダーマイトのlife加算を停止。XPの直接注入・魂との同一性は未証明。H46補助モデル。"
     }
   ],
   "edges": [
@@ -13624,6 +13635,24 @@
       "hypothesis": false,
       "sourceUrl": "https://www.minecraft.net/en-us/article/craft-your-own-legend/piglin",
       "researchSection": "v4.84 §15.216"
+    },
+    {
+      "id": "edge_r487_name_xp",
+      "source": "xp",
+      "target": "name_tag",
+      "label": "金床での命名に経験値レベルを消費（26.3）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/taking-inventory--name-tag",
+      "researchSection": "v4.87 §15.219"
+    },
+    {
+      "id": "edge_r487_name_mite",
+      "source": "name_tag",
+      "target": "endermite",
+      "label": "永続化フラグで寿命カウンターの加算を停止（26.3原JAR）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/endermite",
+      "researchSection": "v4.87 §15.219"
     }
   ]
 }
