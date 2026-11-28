@@ -1,6 +1,6 @@
 {
-  "version": "2.20",
-  "loreVersion": "4.87",
+  "version": "2.21",
+  "loreVersion": "4.89",
   "nodes": [
     {
       "id": "soul",
@@ -5843,6 +5843,32 @@
       "dimensions": [],
       "origin": "",
       "originNote": "金床による命名は通常1経験値レベル（スタック単位）。26.3原JAR：NameTagItemはCUSTOM_NAMEを個体へ設定しMob.setPersistenceRequiredを呼ぶ。エンダーマイトのlife加算を停止。XPの直接注入・魂との同一性は未証明。H46補助モデル。"
+    },
+    {
+      "id": "hidden_depths_currents",
+      "label": "深海への海流（Dungeons）",
+      "color": "#007c83",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "2021-05-27公式記事：破片の物理輸送。エネルギー溶解は未証明。"
+    },
+    {
+      "id": "hidden_depths_awakening",
+      "label": "休眠海洋生物の覚醒（Dungeons）",
+      "color": "#287449",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "2021-05-27公式記事：既存生物の覚醒。新規創造とは区別。"
     }
   ],
   "edges": [
@@ -13653,6 +13679,24 @@
       "hypothesis": false,
       "sourceUrl": "https://www.minecraft.net/en-us/article/endermite",
       "researchSection": "v4.87 §15.219"
+    },
+    {
+      "id": "edge_r489_currents_orb",
+      "source": "hidden_depths_currents",
+      "target": "orb",
+      "label": "破片を深海へ物理的に輸送（Dungeons公式）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/ja-jp/article/hidden-depths-dlc-out-now-jp",
+      "researchSection": "v4.89 §15.221"
+    },
+    {
+      "id": "edge_r489_orb_awakening",
+      "source": "orb",
+      "target": "hidden_depths_awakening",
+      "label": "深海の休眠生物を覚醒させる（Dungeons公式）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/ja-jp/article/hidden-depths-dlc-out-now-jp",
+      "researchSection": "v4.89 §15.221"
     }
   ]
 }
