@@ -1,6 +1,6 @@
 {
-  "version": "2.23",
-  "loreVersion": "5.01",
+  "version": "2.24",
+  "loreVersion": "5.35",
   "nodes": [
     {
       "id": "soul",
@@ -5915,6 +5915,399 @@
       ],
       "origin": "",
       "originNote": "ユーザー仮説。自由な魂がエネルギー源に集まるという一般則は未証明。歌・専用収集機構・自然回復などの別解を維持。"
+    },
+    {
+      "id": "smelting_xp_ledger",
+      "label": "製錬経験値のレシピ台帳",
+      "color": "#1859a0",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.234：26.3 RecipesUsed。XP粒子を貯蔵する処理ではない。"
+    },
+    {
+      "id": "xp_orb_attraction",
+      "label": "経験値オーブの追従",
+      "color": "#1859a0",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.235：26.3の新規探索は距離8未満。一般エネルギー誘引は未証明。"
+    },
+    {
+      "id": "hoglin_hunt_state",
+      "label": "ホグリンの狩猟制限・永続化",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "§15.239–240：出生時と砦初期配置の属性を区別。遺伝的家畜化は未証明。"
+    },
+    {
+      "id": "bastion_bridge_chest",
+      "label": "砦の橋専用チェスト",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "§15.241–242：ロードストーンは該当チェスト単位で確定。砦全体の出現確率ではない。"
+    },
+    {
+      "id": "bastion_housing_wart",
+      "label": "砦居住区のウォート栽培配置",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "§15.244：両版167型ずつ、居住区3型計12株。呼吸設備・醸造主体は未確定。"
+    },
+    {
+      "id": "nether_fortress_wart",
+      "label": "ネザー要塞のウォート畑",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "§15.244：26.3 CastleStalkRoomの配置20座標。実際の生育数ではない。"
+    },
+    {
+      "id": "end_rod_main",
+      "label": "エンドロッド",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.250：両版20型のうち13型、計58本。古代製法は未証明。"
+    },
+    {
+      "id": "blaze_rod_main",
+      "label": "ブレイズロッド",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "§15.250：現行エンドロッド材料。古代の産地や物流経路は未証明。"
+    },
+    {
+      "id": "popped_chorus_main",
+      "label": "焼いたコーラスフルーツ",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.250：果実の精錬、現行ロッドとプルプァの原料。"
+    },
+    {
+      "id": "end_ship_main",
+      "label": "エンドシップ（本編）",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.251,254：原NBTで船の照明、醸造台、縦穴を確認。"
+    },
+    {
+      "id": "end_ship_beacon_trace",
+      "label": "エンドシップの旧ビーコン配置痕跡",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.251：中央ガラスの上16連続空気。旧版座標照合未実施。推進機関説は未証明。"
+    },
+    {
+      "id": "brewing_stand_main",
+      "label": "醸造台（本編）",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.254：原NBTで村9型、イグルー1型、船1型。コード生成は別。"
+    },
+    {
+      "id": "igloo_main",
+      "label": "イグルー・地下室",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.254,265：醸造台と虫食い建材9個の固定配置。"
+    },
+    {
+      "id": "shulker_container_rules",
+      "label": "シュルカー箱の収納制約",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.256：GUIと面経由の型判定、17戦利品定義。物理的空間限界は未証明。"
+    },
+    {
+      "id": "shulker_opening_geometry",
+      "label": "シュルカーと箱の開閉形状",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.258–259：共通AABB計算、伸長1/0.5。音イベントは別ID。"
+    },
+    {
+      "id": "ice_material_main",
+      "label": "氷・氷塊・青氷",
+      "color": "#007c83",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.260–262：生成経路と建材利用を区別。古気候・産地は未証明。"
+    },
+    {
+      "id": "iceberg_main",
+      "label": "氷山",
+      "color": "#007c83",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.260：凍った海2種のfeature、氷塊1/16、青氷1/200の設定。実生成率ではない。"
+    },
+    {
+      "id": "snowy_village_main",
+      "label": "雪原の村",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.261：氷材14構造型の比較。中型住宅3に青氷24。"
+    },
+    {
+      "id": "frozen_peaks_main",
+      "label": "凍った山頂",
+      "color": "#007c83",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.262：急斜面の氷塊、表層・直下のノイズ条件。"
+    },
+    {
+      "id": "emerald_ore_main",
+      "label": "エメラルド鉱石",
+      "color": "#007c83",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.263：10バイオームの直接参照、Y抽選-16〜480・最頻232。実測分布ではない。"
+    },
+    {
+      "id": "infested_stone_main",
+      "label": "虫食い石・虫食い建材",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.264–265：自然生成、固定NBT、建材抽選、生体潜伏を区別。"
+    },
+    {
+      "id": "tuff_height_rules",
+      "label": "凝灰岩の高度別鉱石置換",
+      "color": "#007c83",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.263–264：26.3 Y0〜8の重複区間では先行する通常型が優先。"
+    },
+    {
+      "id": "piglin_hunt_memory",
+      "label": "ピグリンの狩猟記憶",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "§15.266–267：対象選択・成体数認識・記憶スロット登録条件を区別。"
+    },
+    {
+      "id": "vex_lifetime_main",
+      "label": "ヴェックスの寿命・保存情報",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.266：召喚者・基準座標・寿命を別々に保存。"
+    },
+    {
+      "id": "chorus_flower_main",
+      "label": "コーラスフラワー",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.266：生存支持タグと花タグへの登録を確認。実機の送粉・次元外栽培は別途検証。"
+    },
+    {
+      "id": "froglight_main",
+      "label": "フロッグライト3種",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.267：カエルの変種別戦利品条件。"
+    },
+    {
+      "id": "dragon_breath_main",
+      "label": "ドラゴンの息",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.267：残留化醸造45定義で効果ID維持。"
+    },
+    {
+      "id": "lingering_potion_main",
+      "label": "残留ポーション",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.267：ドラゴンの息による容器・付与方式の変更。"
+    },
+    {
+      "id": "vibration_version_classes",
+      "label": "振動分類の版間変更",
+      "color": "#7945a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.267：公式20w49a/23w12aの抽出9例中8例変更。音響Hzとは別。"
     }
   ],
   "edges": [
@@ -13792,6 +14185,566 @@
       "hypothesis": true,
       "sourceUrl": "https://minecraft.wiki/w/Dungeons_II:Singer",
       "researchSection": "v5.01 §15.233 / H62"
+    },
+    {
+      "id": "edge_r535_001",
+      "source": "furnace_main",
+      "target": "smelting_xp_ledger",
+      "label": "製錬回数をRecipesUsedへ記録",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.234"
+    },
+    {
+      "id": "edge_r535_002",
+      "source": "smelting_xp_ledger",
+      "target": "xp",
+      "label": "回数×レシピXP定数を端数確率で放出",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.234"
+    },
+    {
+      "id": "edge_r535_003",
+      "source": "smelting_xp_ledger",
+      "target": "soul_energy_attraction_h62",
+      "label": "周辺魂・燃料熱量をXP式に入力しない：一般誘引説の制約",
+      "hypothesis": true,
+      "researchSection": "v5.35 §15.234"
+    },
+    {
+      "id": "edge_r535_004",
+      "source": "xp",
+      "target": "xp_orb_attraction",
+      "label": "生成済みオーブは近傍プレイヤーを探索",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.235"
+    },
+    {
+      "id": "edge_r535_005",
+      "source": "xp_orb_attraction",
+      "target": "mending",
+      "label": "誘引とは別の接触後の修繕処理",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.235"
+    },
+    {
+      "id": "edge_r535_006",
+      "source": "xp_orb_attraction",
+      "target": "soul_energy_attraction_h62",
+      "label": "追従の存在と自由な魂の一般誘引は別",
+      "hypothesis": true,
+      "researchSection": "v5.35 §15.235"
+    },
+    {
+      "id": "edge_r535_007",
+      "source": "sculk_catalyst",
+      "target": "xp_orb_attraction",
+      "label": "死亡イベント受信と既存オーブ追従は別機構",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.236"
+    },
+    {
+      "id": "edge_r535_008",
+      "source": "ancient_city_sauna",
+      "target": "ancient_city_degradation",
+      "label": "原NBT1560座標の初期亀裂、形状層別で近遠比較（因果なし）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.238"
+    },
+    {
+      "id": "edge_r535_009",
+      "source": "piglin",
+      "target": "hoglin_hunt_state",
+      "label": "出生個体の狩猟免除は親からコピーされない（26.3）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.239"
+    },
+    {
+      "id": "edge_r535_010",
+      "source": "nether_ruins",
+      "target": "hoglin_hunt_state",
+      "label": "砦の初期ホグリン配置点12、狩猟免除と永続化",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.240"
+    },
+    {
+      "id": "edge_r535_011",
+      "source": "nether_ruins",
+      "target": "bastion_bridge_chest",
+      "label": "橋専用戦利品枠",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.241"
+    },
+    {
+      "id": "edge_r535_012",
+      "source": "bastion_bridge_chest",
+      "target": "lodestone",
+      "label": "専用チェスト1個あたり確定",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.241"
+    },
+    {
+      "id": "edge_r535_013",
+      "source": "bastion_bridge_chest",
+      "target": "ruined_portal_loot",
+      "label": "供給表比較：同じ交易路の証明ではない",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.242"
+    },
+    {
+      "id": "edge_r535_014",
+      "source": "nether_ruins",
+      "target": "bastion_housing_wart",
+      "label": "居住区3型に成熟株12、飼育小屋に株なし",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.244"
+    },
+    {
+      "id": "edge_r535_015",
+      "source": "bastion_housing_wart",
+      "target": "nether_wart",
+      "label": "全株成熟、直下ソウルサンド",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.244"
+    },
+    {
+      "id": "edge_r535_016",
+      "source": "bastion_housing_wart",
+      "target": "soul_sand",
+      "label": "原NBTの生育基質",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.244"
+    },
+    {
+      "id": "edge_r535_017",
+      "source": "nether_ruins",
+      "target": "nether_fortress_wart",
+      "label": "要塞と砦の栽培設備を比較（建設者未確定）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.244"
+    },
+    {
+      "id": "edge_r535_018",
+      "source": "nether_fortress_wart",
+      "target": "nether_wart",
+      "label": "CastleStalkRoomの配置20座標",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.244"
+    },
+    {
+      "id": "edge_r535_019",
+      "source": "nether_wart",
+      "target": "brewing_stand_main",
+      "label": "醸造原料（砦での醸造器具は未確認）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.244"
+    },
+    {
+      "id": "edge_r535_020",
+      "source": "builders",
+      "target": "network",
+      "label": "建設者・利用者・製造者・物資移動を別命題として比較",
+      "hypothesis": true,
+      "researchSection": "v5.35 §15.245"
+    },
+    {
+      "id": "edge_r535_021",
+      "source": "searuins",
+      "target": "disaster",
+      "label": "寒冷3層・温暖単層の生成記録。水没原因は未確定",
+      "hypothesis": true,
+      "researchSection": "v5.35 §15.247"
+    },
+    {
+      "id": "edge_r535_022",
+      "source": "searuins",
+      "target": "village_supply_l",
+      "label": "Legends村落との比較：同一遺構とは未証明",
+      "hypothesis": true,
+      "researchSection": "v5.35 §15.248"
+    },
+    {
+      "id": "edge_r535_023",
+      "source": "endcity",
+      "target": "end_rod_main",
+      "label": "20型中13型に計58本（2版一致）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.250"
+    },
+    {
+      "id": "edge_r535_024",
+      "source": "blaze_rod_main",
+      "target": "end_rod_main",
+      "label": "現行レシピ材料",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.250"
+    },
+    {
+      "id": "edge_r535_025",
+      "source": "popped_chorus_main",
+      "target": "end_rod_main",
+      "label": "現行レシピ材料、各1個から4本",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.250"
+    },
+    {
+      "id": "edge_r535_026",
+      "source": "chorus_fruit_main",
+      "target": "popped_chorus_main",
+      "label": "精錬加工200tick・XP0.1",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.250"
+    },
+    {
+      "id": "edge_r535_027",
+      "source": "end_rod_main",
+      "target": "network",
+      "label": "現行材料は次元間移動モデルと整合、古代物流未証明",
+      "hypothesis": true,
+      "researchSection": "v5.35 §15.250"
+    },
+    {
+      "id": "edge_r535_028",
+      "source": "endcity",
+      "target": "end_ship_main",
+      "label": "都市の船テンプレート",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.251"
+    },
+    {
+      "id": "edge_r535_029",
+      "source": "end_ship_main",
+      "target": "end_ship_beacon_trace",
+      "label": "中央ガラス・縦穴の原NBT",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.251"
+    },
+    {
+      "id": "edge_r535_030",
+      "source": "end_ship_beacon_trace",
+      "target": "beacon",
+      "label": "旧開発版に存在、現行にはなし（旧座標未検証）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.251"
+    },
+    {
+      "id": "edge_r535_031",
+      "source": "end_ship_main",
+      "target": "end_rod_main",
+      "label": "船テンプレートに6本",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.251"
+    },
+    {
+      "id": "edge_r535_032",
+      "source": "mending",
+      "target": "xp",
+      "label": "端数切り捨てにより損傷1を回復してもXP消費0の場合",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.253"
+    },
+    {
+      "id": "edge_r535_033",
+      "source": "endcity",
+      "target": "shulker",
+      "label": "20型中6型にSentryマーカー13（実個体数ではない）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.253"
+    },
+    {
+      "id": "edge_r535_034",
+      "source": "end_ship_main",
+      "target": "brewing_stand_main",
+      "label": "強化即時回復2本入り醸造台",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.254"
+    },
+    {
+      "id": "edge_r535_035",
+      "source": "village",
+      "target": "brewing_stand_main",
+      "label": "原NBT9型に配置",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.254"
+    },
+    {
+      "id": "edge_r535_036",
+      "source": "igloo_main",
+      "target": "brewing_stand_main",
+      "label": "地下室の原NBTに配置",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.254"
+    },
+    {
+      "id": "edge_r535_037",
+      "source": "endcity",
+      "target": "ender_chest_m",
+      "label": "third_floor_2に固定配置",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.254"
+    },
+    {
+      "id": "edge_r535_038",
+      "source": "ender_chest_m",
+      "target": "ender_inventory_record",
+      "label": "27枠の個人別EnderItems保存・復元",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.255"
+    },
+    {
+      "id": "edge_r535_039",
+      "source": "ender_inventory_record",
+      "target": "shulker_box",
+      "label": "個人側保存と箱側コンポーネントの違い",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.255"
+    },
+    {
+      "id": "edge_r535_040",
+      "source": "shulker_box",
+      "target": "shulker_container_rules",
+      "label": "箱の入れ子禁止の型判定",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.256"
+    },
+    {
+      "id": "edge_r535_041",
+      "source": "shulker_container_rules",
+      "target": "chest_main",
+      "label": "箱の収納情報はアイテム側に保持（通常チェストと区別）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.256"
+    },
+    {
+      "id": "edge_r535_042",
+      "source": "shulker_box",
+      "target": "cauldron",
+      "label": "脱色時にコンポーネント維持・水位低下",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.257"
+    },
+    {
+      "id": "edge_r535_043",
+      "source": "shulker",
+      "target": "shulker_opening_geometry",
+      "label": "共通AABB計算・生体最大1ブロック伸長",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.258"
+    },
+    {
+      "id": "edge_r535_044",
+      "source": "shulker_box",
+      "target": "shulker_opening_geometry",
+      "label": "箱の最大0.5ブロック伸長",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.258"
+    },
+    {
+      "id": "edge_r535_045",
+      "source": "shulker_opening_geometry",
+      "target": "material_processing",
+      "label": "生体模倣技術という解釈候補（古代製法未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.35 §15.258"
+    },
+    {
+      "id": "edge_r535_046",
+      "source": "shulker_opening_geometry",
+      "target": "vibration_event",
+      "label": "開閉は分類10/9、音イベントは別ID",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.259"
+    },
+    {
+      "id": "edge_r535_047",
+      "source": "iceberg_main",
+      "target": "ice_material_main",
+      "label": "氷塊・青氷の別feature設定",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.260"
+    },
+    {
+      "id": "edge_r535_048",
+      "source": "ice_material_main",
+      "target": "ancient_city_ice_box",
+      "label": "氷室の氷9・氷塊62・青氷12",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.261"
+    },
+    {
+      "id": "edge_r535_049",
+      "source": "snowy_village_main",
+      "target": "ice_material_main",
+      "label": "中型住宅3の青氷24",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.261"
+    },
+    {
+      "id": "edge_r535_050",
+      "source": "snowy_village_main",
+      "target": "ancient_city_ice_box",
+      "label": "氷材利用の比較（産地・交易未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.35 §15.261"
+    },
+    {
+      "id": "edge_r535_051",
+      "source": "frozen_peaks_main",
+      "target": "ice_material_main",
+      "label": "急斜面に氷塊、表層ノイズ規則",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.262"
+    },
+    {
+      "id": "edge_r535_052",
+      "source": "frozen_peaks_main",
+      "target": "mountain_biome_tag_main",
+      "label": "山岳バイオームの一種",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.262"
+    },
+    {
+      "id": "edge_r535_053",
+      "source": "mountain_biome_tag_main",
+      "target": "emerald_ore_main",
+      "label": "山岳系の直接参照集合（吹きさらしを含め10種）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.263"
+    },
+    {
+      "id": "edge_r535_054",
+      "source": "windswept_cold_main",
+      "target": "emerald_ore_main",
+      "label": "吹きさらし3種も直接参照",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.263"
+    },
+    {
+      "id": "edge_r535_055",
+      "source": "emerald_ore_main",
+      "target": "infested_stone_main",
+      "label": "直接参照10バイオームが両版で一致",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.263"
+    },
+    {
+      "id": "edge_r535_056",
+      "source": "emerald_ore_main",
+      "target": "tuff_height_rules",
+      "label": "26.3凝灰岩の高度別置換",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.264"
+    },
+    {
+      "id": "edge_r535_057",
+      "source": "infested_stone_main",
+      "target": "tuff_height_rules",
+      "label": "重複Y0〜8では通常型優先",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.264"
+    },
+    {
+      "id": "edge_r535_058",
+      "source": "silverfish",
+      "target": "infested_stone_main",
+      "label": "生体の潜伏処理と自然生成は別",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.264"
+    },
+    {
+      "id": "edge_r535_059",
+      "source": "fake_end_portal_mansion",
+      "target": "infested_stone_main",
+      "label": "固定虫食い丸石24個",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.265"
+    },
+    {
+      "id": "edge_r535_060",
+      "source": "igloo_main",
+      "target": "infested_stone_main",
+      "label": "固定虫食い建材9個",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.265"
+    },
+    {
+      "id": "edge_r535_061",
+      "source": "stronghold",
+      "target": "infested_stone_main",
+      "label": "対象建材の名目5%抽選",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.265"
+    },
+    {
+      "id": "edge_r535_062",
+      "source": "piglin",
+      "target": "piglin_hunt_memory",
+      "label": "狩猟対象選択と成体数認識は別処理",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.266"
+    },
+    {
+      "id": "edge_r535_063",
+      "source": "piglin_hunt_memory",
+      "target": "hoglin_hunt_state",
+      "label": "未登録記憶スロットへの書き込み不成立",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.267"
+    },
+    {
+      "id": "edge_r535_064",
+      "source": "vex",
+      "target": "vex_lifetime_main",
+      "label": "召喚者・基準座標・寿命の個別保存",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.266"
+    },
+    {
+      "id": "edge_r535_065",
+      "source": "chorus_fruit_main",
+      "target": "chorus_flower_main",
+      "label": "コーラス生存条件の支持タグ",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.266"
+    },
+    {
+      "id": "edge_r535_066",
+      "source": "chorus_flower_main",
+      "target": "bee",
+      "label": "花タグに登録（実機の互換性未検証）",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.266"
+    },
+    {
+      "id": "edge_r535_067",
+      "source": "frog",
+      "target": "froglight_main",
+      "label": "変種ごとの戦利品条件",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.267"
+    },
+    {
+      "id": "edge_r535_068",
+      "source": "dragon_breath_main",
+      "target": "lingering_potion_main",
+      "label": "45定義で効果ID維持・容器変更",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.267"
+    },
+    {
+      "id": "edge_r535_069",
+      "source": "vibration_event",
+      "target": "vibration_version_classes",
+      "label": "20w49a→23w12aで分類再編",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.267"
+    },
+    {
+      "id": "edge_r535_070",
+      "source": "vibration_version_classes",
+      "target": "ancient_city_sensor_door",
+      "label": "版別比較で分類番号に注意",
+      "hypothesis": false,
+      "researchSection": "v5.35 §15.267"
     }
   ]
 }
