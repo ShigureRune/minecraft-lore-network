@@ -1,6 +1,6 @@
 {
-  "version": "2.26",
-  "loreVersion": "5.41",
+  "version": "2.27",
+  "loreVersion": "5.43",
   "nodes": [
     {
       "id": "soul",
@@ -6507,6 +6507,162 @@
       ],
       "origin": "",
       "originNote": "§15.273：術式・動力・召喚規模を分離するH56補助モデル。色のみで動力を確定しない。"
+    },
+    {
+      "id": "brute_home_memory",
+      "label": "ブルートのHOME記憶",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "v5.42 §15.274：前回§15.274の静的照合。社会的任命は未証明。"
+    },
+    {
+      "id": "sniffer_dig_memory",
+      "label": "スニッファー掘削地点記憶",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.42 §15.274：前回§15.274の静的照合。実機未検証。"
+    },
+    {
+      "id": "warden_warning_tracker",
+      "label": "ウォーデン警告トラッカー",
+      "color": "#7945a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.43 §15.275：26.3原JAR：warning_level、cooldown_ticks、ticks_since_last_warning。"
+    },
+    {
+      "id": "enchantment_protection_cap",
+      "label": "防護値の上限処理",
+      "color": "#1859a0",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.42 §15.274：前回§15.274：0〜20、EPF/25。"
+    },
+    {
+      "id": "enchantment_burning_time",
+      "label": "火炎耐性の燃焼時間属性",
+      "color": "#1859a0",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.42 §15.274：前回§15.274：burning_time補正。"
+    },
+    {
+      "id": "ominous_spawner_output",
+      "label": "不吉なスポナーの出力候補",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.42 §15.274：前回§15.274：7種類の残留ポーション。"
+    },
+    {
+      "id": "ominous_spawner_position_seed",
+      "label": "スポナーの低解像度位置seed",
+      "color": "#7945a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.42 §15.274：前回§15.274：30/20/30の区画。実測ではない。"
+    },
+    {
+      "id": "brain_memory_slot",
+      "label": "Brainの記憶スロット",
+      "color": "#7945a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.43 §15.275：26.3静的解析：未登録スロットへの書き込み不成立。通常個体の実機継承は未検証。"
+    },
+    {
+      "id": "freeze_counter_reset",
+      "label": "凍結カウンタの解除",
+      "color": "#1859a0",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.43 §15.275：26.3 Entity.clearFreezeはsetTicksFrozen(0)を呼ぶ。"
+    },
+    {
+      "id": "noteblock_silent_event",
+      "label": "音源未設定時の振動発行",
+      "color": "#7945a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.43 §15.275：26.3 NoteBlock.playNoteとtriggerEventの静的解析。実際の受信は未検証。"
+    },
+    {
+      "id": "allay_deposit_memory",
+      "label": "アレイの配送先座標記憶",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.43 §15.275：26.3 AllayAi：座標と600tick、妥当性判定に1024。実機未検証。"
+    },
+    {
+      "id": "icebox_loot_correlation",
+      "label": "氷室の抽選枠競合",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "v5.43 §15.275：26.3原JSON：4〜10抽選、重み6:3。理論数量相関約-0.2080、歴史的資源配分は未証明。"
     }
   ],
   "edges": [
@@ -15303,6 +15459,118 @@
       "label": "術者汚染型との比較（H56補助）",
       "hypothesis": true,
       "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r543_001",
+      "source": "piglin",
+      "target": "brute_home_memory",
+      "label": "生成完了時に次元付き座標を初期化",
+      "hypothesis": false,
+      "researchSection": "v5.42 §15.274"
+    },
+    {
+      "id": "edge_r543_002",
+      "source": "sniffer",
+      "target": "sniffer_dig_memory",
+      "label": "足元記録と頭部直下の照合は別経路",
+      "hypothesis": false,
+      "researchSection": "v5.42 §15.274"
+    },
+    {
+      "id": "edge_r543_003",
+      "source": "shrieker",
+      "target": "warden_warning_tracker",
+      "label": "警告状態は個別に記録",
+      "hypothesis": false,
+      "researchSection": "v5.43 §15.275"
+    },
+    {
+      "id": "edge_r543_004",
+      "source": "enchant",
+      "target": "enchantment_protection_cap",
+      "label": "適用防護値の上限処理",
+      "hypothesis": false,
+      "researchSection": "v5.42 §15.274"
+    },
+    {
+      "id": "edge_r543_005",
+      "source": "enchant",
+      "target": "enchantment_burning_time",
+      "label": "ダメージ防護とは別の燃焼時間効果",
+      "hypothesis": false,
+      "researchSection": "v5.42 §15.274"
+    },
+    {
+      "id": "edge_r543_006",
+      "source": "trial_spawner_normal",
+      "target": "ominous_spawner_output",
+      "label": "不吉状態の出力設定（通常状態とは区別）",
+      "hypothesis": false,
+      "researchSection": "v5.42 §15.274"
+    },
+    {
+      "id": "edge_r543_007",
+      "source": "ominous_spawner_output",
+      "target": "ominous_spawner_position_seed",
+      "label": "位置区画と世界seedに基づく候補抽選",
+      "hypothesis": false,
+      "researchSection": "v5.42 §15.274"
+    },
+    {
+      "id": "edge_r543_008",
+      "source": "zombified_piglin",
+      "target": "brain_memory_slot",
+      "label": "変換時のANGRY_AT転送試行には登録条件がある",
+      "hypothesis": false,
+      "researchSection": "v5.43 §15.275"
+    },
+    {
+      "id": "edge_r543_009",
+      "source": "powder_snow",
+      "target": "freeze_counter_reset",
+      "label": "着火・凍結解除と蓄積は別処理",
+      "hypothesis": false,
+      "researchSection": "v5.43 §15.275"
+    },
+    {
+      "id": "edge_r543_010",
+      "source": "note",
+      "target": "noteblock_silent_event",
+      "label": "振動発行と後段の音源判定は独立",
+      "hypothesis": false,
+      "researchSection": "v5.43 §15.275"
+    },
+    {
+      "id": "edge_r543_011",
+      "source": "allay",
+      "target": "allay_deposit_memory",
+      "label": "音符ブロックイベントに対応する配送先記憶",
+      "hypothesis": false,
+      "researchSection": "v5.43 §15.275"
+    },
+    {
+      "id": "edge_r543_012",
+      "source": "ancient_city_ice_box_supplies",
+      "target": "icebox_loot_correlation",
+      "label": "同一抽選プールの物資カテゴリ競合",
+      "hypothesis": false,
+      "researchSection": "v5.43 §15.275"
+    },
+    {
+      "id": "edge_r543_013",
+      "source": "noteblock_silent_event",
+      "target": "vibration_event",
+      "label": "NOTE_BLOCK_PLAY発行（受信は別条件）",
+      "hypothesis": false,
+      "researchSection": "v5.43 §15.275"
+    },
+    {
+      "id": "edge_r543_014",
+      "source": "noteblock_silent_event",
+      "target": "allay_deposit_memory",
+      "label": "受理・到達時に配送先記憶を設定し得る（実機未検証）",
+      "hypothesis": true,
+      "researchSection": "v5.43 §15.275"
     }
   ]
 }
