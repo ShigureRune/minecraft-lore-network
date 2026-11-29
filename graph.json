@@ -1,6 +1,6 @@
 {
-  "version": "2.24",
-  "loreVersion": "5.35",
+  "version": "2.25",
+  "loreVersion": "5.40",
   "nodes": [
     {
       "id": "soul",
@@ -6308,6 +6308,126 @@
       ],
       "origin": "",
       "originNote": "§15.267：公式20w49a/23w12aの抽出9例中8例変更。音響Hzとは別。"
+    },
+    {
+      "id": "portal_lava_basin",
+      "label": "要塞ポータル下部の溶岩槽",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.268：中央3×3、外枠より2ブロック下。洋館の橙羊毛と相対座標が一致。"
+    },
+    {
+      "id": "blaze_powder_main",
+      "label": "ブレイズパウダー",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N",
+        "O",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "§15.269–270：現行レシピと醸造燃料。イリジャーの保有は未証明。"
+    },
+    {
+      "id": "witch_potion_supply",
+      "label": "ウィッチの薬品供給",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.270：26.3の直接生成と襲撃者回復。通常醸造・燃料消費とは別。"
+    },
+    {
+      "id": "soggy_swamp_d",
+      "label": "湿っぽい沼（Dungeons）",
+      "color": "#475569",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.271：薬品供給を阻止するミッション。ゲーム内映像未確認。"
+    },
+    {
+      "id": "corrupted_cauldron_d",
+      "label": "堕落した大釜（Dungeons）",
+      "color": "#b44436",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.271：召喚・召喚個体利用の回復は攻略本引用の二次資料。魂消費未証明。"
+    },
+    {
+      "id": "witch_d2",
+      "label": "ウィッチ（Dungeons II）",
+      "color": "#287449",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.272：通常個体もスライム召喚・自己回復を行うとのWiki記述。"
+    },
+    {
+      "id": "soul_corrupted_witch_d2",
+      "label": "魂汚染ウィッチ（Dungeons II）",
+      "color": "#b44436",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.272：クエスト転記では最高位エヴォーカーによる魂汚染。実機未確認。"
+    },
+    {
+      "id": "howling_woods_witch_hut_d2",
+      "label": "Howling Woodsのウィッチの小屋",
+      "color": "#475569",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.272：Corruption in the Woodsのクエストに大釜調査が登場。"
+    },
+    {
+      "id": "witch_brew_d2",
+      "label": "Witch Brew（Dungeons II）",
+      "color": "#1859a0",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "O",
+        "S"
+      ],
+      "origin": "",
+      "originNote": "§15.271：魂20消費との二次データ。ウィッチ固有の動力とは未証明。"
     }
   ],
   "edges": [
@@ -14745,6 +14865,241 @@
       "label": "版別比較で分類番号に注意",
       "hypothesis": false,
       "researchSection": "v5.35 §15.267"
+    },
+    {
+      "id": "edge_r540_001",
+      "source": "stronghold",
+      "target": "portal_lava_basin",
+      "label": "中央3×3の溶岩槽はフレームより2下（26.3原コード）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.268"
+    },
+    {
+      "id": "edge_r540_002",
+      "source": "fake_end_portal_mansion",
+      "target": "portal_lava_basin",
+      "label": "橙羊毛9個の相対水平・垂直配置と一致（両版原NBT）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.268"
+    },
+    {
+      "id": "edge_r540_003",
+      "source": "fake_end_portal_mansion",
+      "target": "knowledge",
+      "label": "H33/H61：下部構造の知識まで再現した可能性（入手経路未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.40 §15.268"
+    },
+    {
+      "id": "edge_r540_004",
+      "source": "blaze_rod_main",
+      "target": "blaze_powder_main",
+      "label": "現行レシピ1本→2個（両版原JAR）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.269"
+    },
+    {
+      "id": "edge_r540_005",
+      "source": "blaze_powder_main",
+      "target": "ender_eye",
+      "label": "現行レシピ：粉1＋パール1",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.269"
+    },
+    {
+      "id": "edge_r540_006",
+      "source": "blaze_rod_main",
+      "target": "brewing_stand_main",
+      "label": "現行レシピ材料",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.269"
+    },
+    {
+      "id": "edge_r540_007",
+      "source": "fake_end_portal_mansion",
+      "target": "blaze_powder_main",
+      "label": "H29/H33：固定パール2個に追加供給があれば製造可能（供給未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.40 §15.269"
+    },
+    {
+      "id": "edge_r540_008",
+      "source": "witch_main",
+      "target": "witch_potion_supply",
+      "label": "9種の効果を直接生成（26.3原コード）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.270"
+    },
+    {
+      "id": "edge_r540_009",
+      "source": "witch_potion_supply",
+      "target": "illagers",
+      "label": "襲撃中のRaiderへの即時回復・再生支援",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.270"
+    },
+    {
+      "id": "edge_r540_010",
+      "source": "blaze_powder_main",
+      "target": "brewing_stand_main",
+      "label": "標準燃料、既定20回（26.3コンポーネント）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.270"
+    },
+    {
+      "id": "edge_r540_011",
+      "source": "witch_potion_supply",
+      "target": "brewing_stand_main",
+      "label": "通常醸造と直接生成を区別（AIの燃料消費参照なし）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.270"
+    },
+    {
+      "id": "edge_r540_012",
+      "source": "witch_potion_supply",
+      "target": "blaze_powder_main",
+      "label": "ユーザー提案：通常醸造なら供給候補、実際の保有・共有は未証明",
+      "hypothesis": true,
+      "researchSection": "v5.40 §15.270"
+    },
+    {
+      "id": "edge_r540_013",
+      "source": "swamp_hut_main",
+      "target": "cauldron",
+      "label": "公式記事：ウィッチの大釜による醸造",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.271",
+      "sourceUrl": "https://www.minecraft.net/pt-br/article/swamp-hut"
+    },
+    {
+      "id": "edge_r540_014",
+      "source": "soggy_swamp_d",
+      "target": "arch_illager",
+      "label": "薬品供給を阻止するミッション（二次資料）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.271",
+      "sourceUrl": "https://minecraft.wiki/w/Dungeons%3ASoggy_Swamp"
+    },
+    {
+      "id": "edge_r540_015",
+      "source": "soggy_swamp_d",
+      "target": "corrupted_cauldron_d",
+      "label": "終盤に大釜が登場",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.271",
+      "sourceUrl": "https://www.dungeons.tools/missions/soggy-swamp"
+    },
+    {
+      "id": "edge_r540_016",
+      "source": "orb",
+      "target": "corrupted_cauldron_d",
+      "label": "オーブによる意識付与説（二次資料、原典未確認）",
+      "hypothesis": true,
+      "researchSection": "v5.40 §15.271",
+      "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Dungeons%3AOrb_of_Dominance"
+    },
+    {
+      "id": "edge_r540_017",
+      "source": "corrupted_cauldron_d",
+      "target": "cauldron",
+      "label": "通常器具との形態・名称比較",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.271"
+    },
+    {
+      "id": "edge_r540_018",
+      "source": "corrupted_cauldron_d",
+      "target": "corrupt_beacon",
+      "label": "H56：装置汚染の共通基盤？（大釜の魂消費は未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.40 §15.271"
+    },
+    {
+      "id": "edge_r540_019",
+      "source": "corrupted_cauldron_d",
+      "target": "redstone_monstrosity",
+      "label": "H55/H56：無生物の自律化との比較（共通機構未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.40 §15.271"
+    },
+    {
+      "id": "edge_r540_020",
+      "source": "witch_brew_d2",
+      "target": "soul",
+      "label": "魂20消費との二次データ（原資産未検証）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.271",
+      "sourceUrl": "https://mcfun.cc/minecraft-dungeons-2/database/artifacts/witchesbrew-56c07236b5/"
+    },
+    {
+      "id": "edge_r540_021",
+      "source": "supreme_evoker",
+      "target": "soul_corrupted_witch_d2",
+      "label": "クエスト転記：魂の力でウィッチを汚染",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.272",
+      "sourceUrl": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods"
+    },
+    {
+      "id": "edge_r540_022",
+      "source": "soulblock",
+      "target": "soul_corrupted_witch_d2",
+      "label": "Wikiのソウルブロック使用記述（実機未確認）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.272",
+      "sourceUrl": "https://minecraft.wiki/w/Dungeons_II%3ASoul_Corrupted_Witch"
+    },
+    {
+      "id": "edge_r540_023",
+      "source": "corruption",
+      "target": "soul_corrupted_witch_d2",
+      "label": "公式更新に名称・HP変更1200→1000",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.272",
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/50378149513485-Minecraft-Dungeons-II-November-2026-Balance-Update"
+    },
+    {
+      "id": "edge_r540_024",
+      "source": "howling_woods_witch_hut_d2",
+      "target": "cauldron",
+      "label": "クエスト目標に大釜調査",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.272",
+      "sourceUrl": "https://minecraftdungeons2.th.gl/db/quest_log/quest_ca02_b"
+    },
+    {
+      "id": "edge_r540_025",
+      "source": "howling_woods_witch_hut_d2",
+      "target": "soul_corrupted_witch_d2",
+      "label": "小屋付近に登場（クエスト転記）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.272",
+      "sourceUrl": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods"
+    },
+    {
+      "id": "edge_r540_026",
+      "source": "witch_d2",
+      "target": "soul_corrupted_witch_d2",
+      "label": "通常個体も召喚・飲用回復を行う（二次資料）",
+      "hypothesis": false,
+      "researchSection": "v5.40 §15.272",
+      "sourceUrl": "https://minecraft.wiki/w/Dungeons_II%3AWitch"
+    },
+    {
+      "id": "edge_r540_027",
+      "source": "corrupted_cauldron_d",
+      "target": "soul_corrupted_witch_d2",
+      "label": "H56：汚染対象が器具と生物で異なる。共通機構は未証明",
+      "hypothesis": true,
+      "researchSection": "v5.40 §15.272"
+    },
+    {
+      "id": "edge_r540_028",
+      "source": "orb",
+      "target": "soulblock",
+      "label": "H56：初代の汚染候補と続編の汚染媒介を比較（同一原理未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.40 §15.272"
     }
   ]
 }

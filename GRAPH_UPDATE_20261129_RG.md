@@ -1,0 +1,31 @@
+# /RG 相関図 v2.25 / site v0.8.1
+2026-11-29 JST。v5.36–5.40 §15.268–272の選択的反映。483→492項目、1014→1042辺。既存項目・辺を維持。新規8仮説辺。実機・原資産・公開描画は未確認。二次資料の記述と歴史因果の推測を区別。
+
+- edge_r540_001: stronghold → portal_lava_basin / 中央3×3の溶岩槽はフレームより2下（26.3原コード） / v5.40 §15.268 / 記録・比較
+- edge_r540_002: fake_end_portal_mansion → portal_lava_basin / 橙羊毛9個の相対水平・垂直配置と一致（両版原NBT） / v5.40 §15.268 / 記録・比較
+- edge_r540_003: fake_end_portal_mansion → knowledge / H33/H61：下部構造の知識まで再現した可能性（入手経路未証明） / v5.40 §15.268 / 仮説
+- edge_r540_004: blaze_rod_main → blaze_powder_main / 現行レシピ1本→2個（両版原JAR） / v5.40 §15.269 / 記録・比較
+- edge_r540_005: blaze_powder_main → ender_eye / 現行レシピ：粉1＋パール1 / v5.40 §15.269 / 記録・比較
+- edge_r540_006: blaze_rod_main → brewing_stand_main / 現行レシピ材料 / v5.40 §15.269 / 記録・比較
+- edge_r540_007: fake_end_portal_mansion → blaze_powder_main / H29/H33：固定パール2個に追加供給があれば製造可能（供給未証明） / v5.40 §15.269 / 仮説
+- edge_r540_008: witch_main → witch_potion_supply / 9種の効果を直接生成（26.3原コード） / v5.40 §15.270 / 記録・比較
+- edge_r540_009: witch_potion_supply → illagers / 襲撃中のRaiderへの即時回復・再生支援 / v5.40 §15.270 / 記録・比較
+- edge_r540_010: blaze_powder_main → brewing_stand_main / 標準燃料、既定20回（26.3コンポーネント） / v5.40 §15.270 / 記録・比較
+- edge_r540_011: witch_potion_supply → brewing_stand_main / 通常醸造と直接生成を区別（AIの燃料消費参照なし） / v5.40 §15.270 / 記録・比較
+- edge_r540_012: witch_potion_supply → blaze_powder_main / ユーザー提案：通常醸造なら供給候補、実際の保有・共有は未証明 / v5.40 §15.270 / 仮説
+- edge_r540_013: swamp_hut_main → cauldron / 公式記事：ウィッチの大釜による醸造 / v5.40 §15.271 / 記録・比較 / https://www.minecraft.net/pt-br/article/swamp-hut
+- edge_r540_014: soggy_swamp_d → arch_illager / 薬品供給を阻止するミッション（二次資料） / v5.40 §15.271 / 記録・比較 / https://minecraft.wiki/w/Dungeons%3ASoggy_Swamp
+- edge_r540_015: soggy_swamp_d → corrupted_cauldron_d / 終盤に大釜が登場 / v5.40 §15.271 / 記録・比較 / https://www.dungeons.tools/missions/soggy-swamp
+- edge_r540_016: orb → corrupted_cauldron_d / オーブによる意識付与説（二次資料、原典未確認） / v5.40 §15.271 / 仮説 / https://minecraft.fandom.com/wiki/Minecraft_Dungeons%3AOrb_of_Dominance
+- edge_r540_017: corrupted_cauldron_d → cauldron / 通常器具との形態・名称比較 / v5.40 §15.271 / 記録・比較
+- edge_r540_018: corrupted_cauldron_d → corrupt_beacon / H56：装置汚染の共通基盤？（大釜の魂消費は未証明） / v5.40 §15.271 / 仮説
+- edge_r540_019: corrupted_cauldron_d → redstone_monstrosity / H55/H56：無生物の自律化との比較（共通機構未証明） / v5.40 §15.271 / 仮説
+- edge_r540_020: witch_brew_d2 → soul / 魂20消費との二次データ（原資産未検証） / v5.40 §15.271 / 記録・比較 / https://mcfun.cc/minecraft-dungeons-2/database/artifacts/witchesbrew-56c07236b5/
+- edge_r540_021: supreme_evoker → soul_corrupted_witch_d2 / クエスト転記：魂の力でウィッチを汚染 / v5.40 §15.272 / 記録・比較 / https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods
+- edge_r540_022: soulblock → soul_corrupted_witch_d2 / Wikiのソウルブロック使用記述（実機未確認） / v5.40 §15.272 / 記録・比較 / https://minecraft.wiki/w/Dungeons_II%3ASoul_Corrupted_Witch
+- edge_r540_023: corruption → soul_corrupted_witch_d2 / 公式更新に名称・HP変更1200→1000 / v5.40 §15.272 / 記録・比較 / https://feedback.minecraft.net/hc/en-us/articles/50378149513485-Minecraft-Dungeons-II-November-2026-Balance-Update
+- edge_r540_024: howling_woods_witch_hut_d2 → cauldron / クエスト目標に大釜調査 / v5.40 §15.272 / 記録・比較 / https://minecraftdungeons2.th.gl/db/quest_log/quest_ca02_b
+- edge_r540_025: howling_woods_witch_hut_d2 → soul_corrupted_witch_d2 / 小屋付近に登場（クエスト転記） / v5.40 §15.272 / 記録・比較 / https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods
+- edge_r540_026: witch_d2 → soul_corrupted_witch_d2 / 通常個体も召喚・飲用回復を行う（二次資料） / v5.40 §15.272 / 記録・比較 / https://minecraft.wiki/w/Dungeons_II%3AWitch
+- edge_r540_027: corrupted_cauldron_d → soul_corrupted_witch_d2 / H56：汚染対象が器具と生物で異なる。共通機構は未証明 / v5.40 §15.272 / 仮説
+- edge_r540_028: orb → soulblock / H56：初代の汚染候補と続編の汚染媒介を比較（同一原理未証明） / v5.40 §15.272 / 仮説
