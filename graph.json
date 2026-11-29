@@ -1,6 +1,6 @@
 {
-  "version": "2.25",
-  "loreVersion": "5.40",
+  "version": "2.26",
+  "loreVersion": "5.41",
   "nodes": [
     {
       "id": "soul",
@@ -6428,6 +6428,85 @@
       ],
       "origin": "",
       "originNote": "§15.271：魂20消費との二次データ。ウィッチ固有の動力とは未証明。"
+    },
+    {
+      "id": "summoning_circle_d",
+      "label": "円形召喚陣（初代）",
+      "color": "#8b5cf6",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.273：ユーザー実機観察では紫色。形状と色の原映像確認未実施。動力未証明。"
+    },
+    {
+      "id": "summoning_circle_d2",
+      "label": "円形召喚陣（続編）",
+      "color": "#38bdf8",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.273：ユーザー実機観察では水色。ボス級でも同色・大型との報告。原映像確認未実施。"
+    },
+    {
+      "id": "purple_fire_cauldron_d",
+      "label": "大釜の紫炎",
+      "color": "#8b5cf6",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.273：旧Wiki・攻略資料で初代大釜の紫炎を確認。オーブ由来は未証明。"
+    },
+    {
+      "id": "conjured_slime_d",
+      "label": "Conjured Slime（初代）",
+      "color": "#8b5cf6",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.273：初代大釜が召喚する専用スライムとのWiki記述。"
+    },
+    {
+      "id": "witch_slime_d2",
+      "label": "Witch Slime（続編）",
+      "color": "#38bdf8",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.273：ウィッチが召喚するスライムとのWiki記述。大釜からの生成はユーザー観察。"
+    },
+    {
+      "id": "summoning_common_model",
+      "label": "共通召喚術・異種動力仮説",
+      "color": "#64748b",
+      "media": [
+        "D",
+        "D2"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "§15.273：術式・動力・召喚規模を分離するH56補助モデル。色のみで動力を確定しない。"
     }
   ],
   "edges": [
@@ -15100,6 +15179,130 @@
       "label": "H56：初代の汚染候補と続編の汚染媒介を比較（同一原理未証明）",
       "hypothesis": true,
       "researchSection": "v5.40 §15.272"
+    },
+    {
+      "id": "edge_r541_001",
+      "source": "corrupted_cauldron_d",
+      "target": "purple_fire_cauldron_d",
+      "label": "紫炎を生じさせる（Wiki・攻略資料）",
+      "hypothesis": false,
+      "researchSection": "v5.41 §15.273",
+      "sourceUrl": "https://www.dungeons.tools/enemies/corrupted-cauldron"
+    },
+    {
+      "id": "edge_r541_002",
+      "source": "corrupted_cauldron_d",
+      "target": "conjured_slime_d",
+      "label": "専用スライムを召喚（Wiki）",
+      "hypothesis": false,
+      "researchSection": "v5.41 §15.273",
+      "sourceUrl": "https://minecraft.wiki/w/Dungeons%3AConjured_Slime"
+    },
+    {
+      "id": "edge_r541_003",
+      "source": "soul_corrupted_witch_d2",
+      "target": "witch_slime_d2",
+      "label": "スライム召喚（Wiki）",
+      "hypothesis": false,
+      "researchSection": "v5.41 §15.273",
+      "sourceUrl": "https://minecraft.wiki/w/Dungeons_II%3ASoul_Corrupted_Witch"
+    },
+    {
+      "id": "edge_r541_004",
+      "source": "witch_d2",
+      "target": "witch_slime_d2",
+      "label": "通常ウィッチも召喚（Wiki）",
+      "hypothesis": false,
+      "researchSection": "v5.41 §15.273",
+      "sourceUrl": "https://minecraft.wiki/w/Dungeons_II%3AWitch"
+    },
+    {
+      "id": "edge_r541_005",
+      "source": "cauldron",
+      "target": "witch_slime_d2",
+      "label": "大釜から生成とのユーザー観察（独立検証待ち）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_006",
+      "source": "corrupted_cauldron_d",
+      "target": "summoning_circle_d",
+      "label": "紫の円形召喚陣とのユーザー観察（独立検証待ち）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_007",
+      "source": "soul_corrupted_witch_d2",
+      "target": "summoning_circle_d2",
+      "label": "水色の円形召喚陣とのユーザー観察（独立検証待ち）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_008",
+      "source": "orb",
+      "target": "summoning_circle_d",
+      "label": "紫陣への動力供給説（色だけでは未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_009",
+      "source": "soul",
+      "target": "summoning_circle_d2",
+      "label": "水色陣への動力供給説（色だけでは未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_010",
+      "source": "orb",
+      "target": "purple_fire_cauldron_d",
+      "label": "紫炎のオーブ由来説（未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_011",
+      "source": "summoning_circle_d",
+      "target": "summoning_common_model",
+      "label": "円形術式の共通性候補（原資産未確認）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_012",
+      "source": "summoning_circle_d2",
+      "target": "summoning_common_model",
+      "label": "同色・規模違いの陣との観察、対象サイズとの対応説",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_013",
+      "source": "conjured_slime_d",
+      "target": "witch_slime_d2",
+      "label": "大釜を介する生成の共通技術説（同一個体種・伝承未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_014",
+      "source": "corrupted_cauldron_d",
+      "target": "summoning_common_model",
+      "label": "器具自律型と術者型の比較（H56補助）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
+    },
+    {
+      "id": "edge_r541_015",
+      "source": "soul_corrupted_witch_d2",
+      "target": "summoning_common_model",
+      "label": "術者汚染型との比較（H56補助）",
+      "hypothesis": true,
+      "researchSection": "v5.41 §15.273"
     }
   ]
 }
