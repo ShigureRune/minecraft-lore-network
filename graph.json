@@ -1,6 +1,6 @@
 {
-  "version": "2.22",
-  "loreVersion": "4.93",
+  "version": "2.23",
+  "loreVersion": "5.01",
   "nodes": [
     {
       "id": "soul",
@@ -5897,6 +5897,24 @@
       ],
       "origin": "",
       "originNote": "Java 1.21.8・26.3 提供原JARの enchantment/soul_speed.json・戦利品表。技術継承方向・発明者は未証明。"
+    },
+    {
+      "id": "soul_energy_attraction_h62",
+      "label": "魂の空間浮遊・エネルギー誘引説（H62・仮）",
+      "color": "#87551c",
+      "media": [
+        "M",
+        "D",
+        "D2"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E",
+        "S"
+      ],
+      "origin": "",
+      "originNote": "ユーザー仮説。自由な魂がエネルギー源に集まるという一般則は未証明。歌・専用収集機構・自然回復などの別解を維持。"
     }
   ],
   "edges": [
@@ -13749,6 +13767,31 @@
       "label": "ピグリン交換：本5/469・鉄ブーツ8/469（原JAR）",
       "hypothesis": false,
       "researchSection": "v4.93 §15.225"
+    },
+    {
+      "id": "edge_r501_h62_1",
+      "source": "soul",
+      "target": "soul_energy_attraction_h62",
+      "label": "空間に存在しエネルギー源へ集まる？",
+      "hypothesis": true,
+      "researchSection": "v5.01 §15.233 / H62"
+    },
+    {
+      "id": "edge_r501_h62_2",
+      "source": "soul_cycle",
+      "target": "soul_energy_attraction_h62",
+      "label": "環境供給モデルへの移動方向の仮説",
+      "hypothesis": true,
+      "researchSection": "v5.01 §15.233 / H62"
+    },
+    {
+      "id": "edge_r501_h62_3",
+      "source": "singer",
+      "target": "soul_energy_attraction_h62",
+      "label": "歌による魂集合との比較（一般的エネルギー誘引は未証明）",
+      "hypothesis": true,
+      "sourceUrl": "https://minecraft.wiki/w/Dungeons_II:Singer",
+      "researchSection": "v5.01 §15.233 / H62"
     }
   ]
 }
