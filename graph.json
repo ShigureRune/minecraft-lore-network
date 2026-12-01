@@ -1,6 +1,6 @@
 {
-  "version": "2.30",
-  "loreVersion": "5.75",
+  "version": "2.31",
+  "loreVersion": "5.76",
   "nodes": [
     {
       "id": "soul",
@@ -6715,6 +6715,19 @@
       ],
       "origin": "",
       "originNote": "公式では旋律により採集・建築・解体を依頼。音列に設計図を格納するかは不明。"
+    },
+    {
+      "id": "allay_deploy_cycle_l",
+      "label": "アレイの展開・帰還（Legends）",
+      "color": "#287449",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "Mojang公開の演出イベント仕様。作業時出現・帰還時消失。格納先・生死・世界観内の召喚原理は不明。"
     }
   ],
   "edges": [
@@ -15764,6 +15777,33 @@
       "hypothesis": true,
       "sourceUrl": "https://www.minecraft.net/it-it/article/the-hero-minecraft-legends",
       "researchSection": "v5.75 §15.310"
+    },
+    {
+      "id": "edge_r576_01",
+      "source": "build_allay_l",
+      "target": "allay_deploy_cycle_l",
+      "label": "建築を含む作業時の展開・帰還イベント（演出仕様）",
+      "hypothesis": false,
+      "sourceUrl": "https://github.com/Mojang/minecraft-legends-docs/blob/main/EventTriggers.md",
+      "researchSection": "v5.76 §15.311"
+    },
+    {
+      "id": "edge_r576_02",
+      "source": "gather_allay_l",
+      "target": "allay_deploy_cycle_l",
+      "label": "採集を含む作業時の展開・帰還イベント（演出仕様）",
+      "hypothesis": false,
+      "sourceUrl": "https://github.com/Mojang/minecraft-legends-docs/blob/main/EventTriggers.md",
+      "researchSection": "v5.76 §15.311"
+    },
+    {
+      "id": "edge_r576_03",
+      "source": "legendary_lute_l",
+      "target": "allay_deploy_cycle_l",
+      "label": "指示手段への依存と本編での不在を説明する候補（世界観上未証明）",
+      "hypothesis": true,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/get-your-guide-minecraft-legends",
+      "researchSection": "v5.76 §15.311"
     }
   ]
 }
