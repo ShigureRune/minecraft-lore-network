@@ -1,6 +1,6 @@
 {
-  "version": "2.28",
-  "loreVersion": "5.73",
+  "version": "2.29",
+  "loreVersion": "5.74",
   "nodes": [
     {
       "id": "soul",
@@ -6663,6 +6663,19 @@
       ],
       "origin": "",
       "originNote": "v5.43 §15.275：26.3原JSON：4〜10抽選、重み6:3。理論数量相関約-0.2080、歴史的資源配分は未証明。"
+    },
+    {
+      "id": "jukebox_information_channels",
+      "label": "ジュークボックスの情報経路（本編）",
+      "color": "#2185a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "Java 26.3/26.4-s10原JAR：曲ID、再生イベント、比較器出力は別経路。音波・魂情報の直接伝達は未証明。"
     }
   ],
   "edges": [
@@ -15606,6 +15619,49 @@
       "label": "共通魂情報領域は仮説。Javaの座標通信はゲーム実装のみ",
       "hypothesis": true,
       "researchSection": "v5.73 §15.307–15.308"
+    },
+    {
+      "id": "edge_r574_01",
+      "source": "jukebox_information_channels",
+      "target": "comparator",
+      "label": "曲定義の数値を参照（旋律の解析ではない）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/sv-se/article/minecraft-snapshot-24w21a",
+      "researchSection": "v5.74 §15.309"
+    },
+    {
+      "id": "edge_r574_02",
+      "source": "jukebox_information_channels",
+      "target": "allay",
+      "label": "再生・停止イベントを受信（曲IDは引数に含まれない）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-snapshot-22w24a",
+      "researchSection": "v5.74 §15.309"
+    },
+    {
+      "id": "edge_r574_03",
+      "source": "otherside",
+      "target": "relic",
+      "label": "比較器出力14を共有（Java 26.3/26.4-s10）",
+      "hypothesis": false,
+      "researchSection": "v5.74 §15.309"
+    },
+    {
+      "id": "edge_r574_04",
+      "source": "jukebox_information_channels",
+      "target": "vibration_event",
+      "label": "再生・停止イベントは標準スカルク受信タグ外（両版）",
+      "hypothesis": false,
+      "researchSection": "v5.74 §15.309"
+    },
+    {
+      "id": "edge_r574_05",
+      "source": "jukebox_information_channels",
+      "target": "gift_of_song_d2",
+      "label": "音楽による状態伝達と歌の贈与の機能比較（共通符号化未証明）",
+      "hypothesis": true,
+      "sourceUrl": "https://minecraftdungeons2.th.gl/db/quest_log/quest_ca08",
+      "researchSection": "v5.74 §15.309"
     }
   ]
 }
