@@ -1,6 +1,6 @@
 {
-  "version": "2.38",
-  "loreVersion": "5.86",
+  "version": "2.39",
+  "loreVersion": "5.87",
   "nodes": [
     {
       "id": "soul",
@@ -7022,6 +7022,66 @@
       ],
       "origin": "",
       "originNote": "2版：AbstractBedBlockとBedRule.canSetSpawn、独自の候補探索。アンカー型の充填消費分岐なし。"
+    },
+    {
+      "id": "player_respawn_recreation",
+      "label": "プレイヤー実体の再生成",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "PlayerList.respawn：旧ServerPlayerを除去し新規生成。同じGameProfile、実体ID、接続を引き継ぐ。Java 26.3/26.4-s10。"
+    },
+    {
+      "id": "player_identity_uuid",
+      "label": "プレイヤーUUID・識別継承",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "PlayerコンストラクターでGameProfile.idからUUIDを設定。新旧オブジェクトの同一性とは別。"
+    },
+    {
+      "id": "player_respawn_state_policy",
+      "label": "復活時の選択的状態継承",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "restoreFrom：通常復活とエンド帰還の別分岐。通常復活の所持品・XPはkeep_inventory等に依存。エンダー収納・エンチャントseed等は合流後に継承。"
+    },
+    {
+      "id": "player_uuid_progress_records",
+      "label": "UUID別の進捗・統計",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "PlayerListでUUIDをキーとする統計・進捗オブジェクトの取得。進捗側のプレイヤー参照を更新。"
     }
   ],
   "edges": [
@@ -16483,6 +16543,78 @@
       "hypothesis": false,
       "sourceUrl": "",
       "researchSection": "v5.86 §15.322（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r587_01",
+      "source": "player_respawn_recreation",
+      "target": "player_identity_uuid",
+      "label": "同じGameProfileからUUIDを設定し実体IDも継承",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.87 §15.323（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r587_02",
+      "source": "player_respawn_recreation",
+      "target": "player_respawn_state_policy",
+      "label": "新規ServerPlayerにrestoreFromを実行",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.87 §15.323（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r587_03",
+      "source": "player_identity_uuid",
+      "target": "player_uuid_progress_records",
+      "label": "UUIDで統計・進捗を再取得",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.87 §15.323（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r587_04",
+      "source": "player_respawn_state_policy",
+      "target": "ender_inventory_record",
+      "label": "通常所持品の保持条件とは独立して旧収納参照を継承（既存調査の再照合）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.87 §15.323（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r587_05",
+      "source": "player_respawn_state_policy",
+      "target": "xp",
+      "label": "生存帰還またはkeep_inventory等の条件で転送",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.87 §15.323（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r587_06",
+      "source": "player_respawn_state_policy",
+      "target": "enchant",
+      "label": "enchantmentSeedを条件分岐合流後に継承",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.87 §15.323（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r587_07",
+      "source": "player_respawn_state_policy",
+      "target": "warden_warning_tracker",
+      "label": "警告トラッカー参照を継承",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.87 §15.323（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r587_08",
+      "source": "player_respawn_recreation",
+      "target": "player_respawn_record",
+      "label": "missingRespawnBlockでない場合に地点記録をコピー",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.87 §15.323（提供Java 26.3／26.4-s10原JAR静的解析）"
     }
   ]
 }
