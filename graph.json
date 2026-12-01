@@ -1,6 +1,6 @@
 {
-  "version": "2.37",
-  "loreVersion": "5.85",
+  "version": "2.38",
+  "loreVersion": "5.86",
   "nodes": [
     {
       "id": "soul",
@@ -6962,6 +6962,66 @@
       ],
       "origin": "",
       "originNote": "既存画像の再観察とプレイ報告。天体や光源の実体・位置は未観測。ゲーム照明・環境遮蔽・局所光源の別解あり。"
+    },
+    {
+      "id": "anchor_charge_state",
+      "label": "アンカーの充填状態（0～4）",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "26.3／26.4-s10：CHARGEブロック状態。充填と地点設定は別。コンパレーター出力floor(15c/4)。"
+    },
+    {
+      "id": "anchor_respawn_search",
+      "label": "アンカーの復活候補探索",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "2版のServerPlayer：地点の環境属性、充填または強制指定、候補探索の成功、消費許可を区別。通常消費は成功後。"
+    },
+    {
+      "id": "anchor_environment_attribute",
+      "label": "復活アンカーの環境属性",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "2版：座標別RESPAWN_ANCHOR_WORKSの参照。標準次元設定はネザーtrue、現世・エンドfalse。"
+    },
+    {
+      "id": "bed_respawn_rule",
+      "label": "ベッドの復活地点判定",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "2版：AbstractBedBlockとBedRule.canSetSpawn、独自の候補探索。アンカー型の充填消費分岐なし。"
     }
   ],
   "edges": [
@@ -16360,6 +16420,69 @@
       "hypothesis": true,
       "sourceUrl": "",
       "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r586_01",
+      "source": "anchor",
+      "target": "anchor_charge_state",
+      "label": "装置側の整数充填値（原JAR）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.86 §15.322（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r586_02",
+      "source": "glowstone",
+      "target": "anchor_charge_state",
+      "label": "燃料を1個消費して充填+1（通常の資材消費条件）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.86 §15.322（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r586_03",
+      "source": "anchor_charge_state",
+      "target": "anchor_respawn_search",
+      "label": "通常は充填>0、候補成功かつ消費許可時に−1",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.86 §15.322（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r586_04",
+      "source": "player_respawn_record",
+      "target": "anchor_respawn_search",
+      "label": "保存次元・座標・強制フラグを読み出して復活を判定",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.86 §15.322（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r586_05",
+      "source": "anchor_environment_attribute",
+      "target": "anchor_respawn_search",
+      "label": "対象座標の環境属性による許可",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.86 §15.322（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r586_06",
+      "source": "anchor_environment_attribute",
+      "target": "anchor",
+      "label": "地点設定時も同じ環境属性を参照",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.86 §15.322（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r586_07",
+      "source": "bed_respawn_rule",
+      "target": "player_respawn_record",
+      "label": "同じ復活地点記録を利用する別の装置判定",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.86 §15.322（提供Java 26.3／26.4-s10原JAR静的解析）"
     }
   ]
 }
