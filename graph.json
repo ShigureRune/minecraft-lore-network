@@ -1,6 +1,6 @@
 {
-  "version": "2.40",
-  "loreVersion": "5.88",
+  "version": "2.41",
+  "loreVersion": "5.89",
   "nodes": [
     {
       "id": "soul",
@@ -7127,6 +7127,58 @@
       ],
       "origin": "",
       "originNote": "hurtServerで死亡保護が成功するとdie呼出を飛ばす。新ServerPlayer生成とは別の実装経路。作中の魂の物理的同一性は未証明。"
+    },
+    {
+      "id": "dragon_respawn_new_entity",
+      "label": "ドラゴン再召喚時の新実体・UUID",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "提供Java 26.3/26.4-s10：createNewDragonはEntityType.create(EVENT)を呼び、新個体のUUIDを戦闘管理へ登録。旧UUID・個体状態をコピーする処理なし。"
+    },
+    {
+      "id": "dragon_fight_history",
+      "label": "ドラゴン戦の履歴・個体追跡",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "EnderDragonFightのdragonUUID・hasPreviouslyKilledDragon等。個体追跡と戦闘履歴は別。初回卵・経験値の条件に使用。"
+    },
+    {
+      "id": "dragon_crystal_healing",
+      "label": "クリスタルによる既存ドラゴンの回復",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "checkCrystals：追跡結晶が未除去、10tick周期、体力が最大未満なら+1HP。再検索は乱数1/10、拡張AABB内の最短候補。"
+    },
+    {
+      "id": "dragon_respawn_stages",
+      "label": "ドラゴン再召喚の段階管理",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "START→PREPARING_TO_SUMMON_PILLARS→SUMMONING_PILLARS→SUMMONING_DRAGON→END。柱再生成と個体生成を別段階で処理。"
     }
   ],
   "edges": [
@@ -16714,6 +16766,87 @@
       "hypothesis": false,
       "sourceUrl": "",
       "researchSection": "v5.88 §15.324（提供Java原JAR静的解析）"
+    },
+    {
+      "id": "edge_r589_01",
+      "source": "end_crystal",
+      "target": "dragon_crystal_healing",
+      "label": "生存中の既存個体の体力を加算（原JAR）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
+    },
+    {
+      "id": "edge_r589_02",
+      "source": "dragon_crystal_healing",
+      "target": "dragon",
+      "label": "同一実体の回復、UUID再生成なし",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
+    },
+    {
+      "id": "edge_r589_03",
+      "source": "end_crystal",
+      "target": "dragon_respawn_stages",
+      "label": "出口周囲4方向の存在判定から段階処理を開始",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
+    },
+    {
+      "id": "edge_r589_04",
+      "source": "dragon_respawn_stages",
+      "target": "dragon_respawn_new_entity",
+      "label": "END段階で新規実体を生成",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
+    },
+    {
+      "id": "edge_r589_05",
+      "source": "dragon_respawn_new_entity",
+      "target": "dragon_fight_history",
+      "label": "新個体UUIDを戦闘管理側へ登録",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
+    },
+    {
+      "id": "edge_r589_06",
+      "source": "dragon_fight_history",
+      "target": "dragon_egg_main",
+      "label": "初回討伐フラグに基づく卵生成（卵は再召喚条件ではない）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
+    },
+    {
+      "id": "edge_r589_07",
+      "source": "dragon_fight_history",
+      "target": "xp",
+      "label": "初回12000・以降500の報酬分岐（通常条件）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
+    },
+    {
+      "id": "edge_r589_08",
+      "source": "player_respawn_recreation",
+      "target": "dragon_respawn_new_entity",
+      "label": "新実体生成は共通、旧UUIDの継承経路は異なる",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
+    },
+    {
+      "id": "edge_r589_09",
+      "source": "totem_entity_continuity",
+      "target": "dragon_crystal_healing",
+      "label": "既存実体の維持・回復という実装分類の比較",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
     }
   ]
 }
