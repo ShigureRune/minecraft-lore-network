@@ -1,6 +1,6 @@
 {
-  "version": "2.41",
-  "loreVersion": "5.89",
+  "version": "2.42",
+  "loreVersion": "5.90",
   "nodes": [
     {
       "id": "soul",
@@ -7179,6 +7179,96 @@
       ],
       "origin": "",
       "originNote": "START→PREPARING_TO_SUMMON_PILLARS→SUMMONING_PILLARS→SUMMONING_DRAGON→END。柱再生成と個体生成を別段階で処理。"
+    },
+    {
+      "id": "golden_apple_main",
+      "label": "金のリンゴ",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "8金インゴット＋リンゴ。摂食効果と村人ゾンビ治療の専用アイテム判定を区別。"
+    },
+    {
+      "id": "zombie_villager_conversion",
+      "label": "村人ゾンビの治療・実体変換",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "弱体化＋通常金リンゴで開始。新規村人実体を生成し旧実体を除去。"
+    },
+    {
+      "id": "villager_conversion_records",
+      "label": "村人の変換時の情報継承",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "職業等VillagerData、取引、評判、村人XPの継承。旧UUIDの明示コピーは確認されない。"
+    },
+    {
+      "id": "golden_dandelion_main",
+      "label": "金のタンポポ",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "金塊8個＋タンポポ。対象制限付き成長停止・再開。"
+    },
+    {
+      "id": "golden_carrot_main",
+      "label": "金のニンジン",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "金塊8個＋ニンジン。食料と暗視醸造材料。"
+    },
+    {
+      "id": "glistering_melon_main",
+      "label": "きらめくスイカの薄切り",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "金塊8個＋スイカ。治癒醸造材料。"
     }
   ],
   "edges": [
@@ -16847,6 +16937,96 @@
       "hypothesis": false,
       "sourceUrl": "",
       "researchSection": "v5.89 §15.325（提供Java 26.3／26.4-s10 静的解析・機能比較）"
+    },
+    {
+      "id": "edge_r590_01",
+      "source": "gold",
+      "target": "golden_apple_main",
+      "label": "金インゴット8個を使うレシピ",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r590_02",
+      "source": "golden_apple_main",
+      "target": "zombie_villager_conversion",
+      "label": "通常金リンゴIDと弱体化の専用開始判定",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r590_03",
+      "source": "zombie_villager_conversion",
+      "target": "villager_conversion_records",
+      "label": "変換完了時の情報引継ぎ",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r590_04",
+      "source": "villagers",
+      "target": "villager_conversion_records",
+      "label": "ゾンビ化時にも取引・評判・職業・XPを移す",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r590_05",
+      "source": "gold",
+      "target": "golden_dandelion_main",
+      "label": "金塊8個を使うレシピ",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r590_06",
+      "source": "gold",
+      "target": "golden_carrot_main",
+      "label": "金塊8個を使うレシピ",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r590_07",
+      "source": "gold",
+      "target": "glistering_melon_main",
+      "label": "金塊8個を使うレシピ",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r590_08",
+      "source": "enchanted_apple",
+      "target": "zombie_villager_conversion",
+      "label": "通常金リンゴの専用判定に合致しない（機能差）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r590_09",
+      "source": "zombie_villager_conversion",
+      "target": "player_respawn_recreation",
+      "label": "新実体と情報継承の機能比較、UUID継承は異なる",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r590_10",
+      "source": "gold",
+      "target": "enchant",
+      "label": "金製道具の高いエンチャント適性22（26.3）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
     }
   ]
 }
