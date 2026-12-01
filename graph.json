@@ -1,6 +1,6 @@
 {
-  "version": "2.35",
-  "loreVersion": "5.80",
+  "version": "2.36",
+  "loreVersion": "5.82",
   "nodes": [
     {
       "id": "soul",
@@ -6806,6 +6806,110 @@
       ],
       "origin": "",
       "originNote": "公式：占領で資源アクセスを失う。Wiki：噴水修復で機能復帰。改善時の既存残高の扱いは未実測。"
+    },
+    {
+      "id": "dlc_fungal_stone",
+      "label": "菌石（DII DLC）",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "霊血供給とソウルッシュルーム発芽の関係を字幕で確認。"
+    },
+    {
+      "id": "dlc_soulshroom",
+      "label": "ソウルッシュルーム",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "成熟度と子守歌増幅の関係を字幕で確認。3地点ともイコルの島とプレイ報告。"
+    },
+    {
+      "id": "dlc_singer_chorus",
+      "label": "Singerの強化合唱",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "摂取後の多色音符と合唱。音波・魂の変換機構は未確定。"
+    },
+    {
+      "id": "dlc_behemoth_sleep",
+      "label": "ベヒーモス・英雄の睡眠",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "カットシーンとプレイ報告。通常時のSinger能力・有効範囲不明。"
+    },
+    {
+      "id": "dlc_white_cubes",
+      "label": "白い半透明立方体（材質未同定）",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "鎖で固定、静止した氷状外観、接触で発火しないとのプレイ報告。"
+    },
+    {
+      "id": "dlc_reciprocating_machine",
+      "label": "6基の往復運動装置",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "異なるタイミングで上下動、空気バネ様の音とのプレイ報告。圧縮用途未確定。"
+    },
+    {
+      "id": "dlc_rail_transport",
+      "label": "洞窟のレール輸送設備",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "白い立方体の移動と衝突判定のプレイ報告。"
+    },
+    {
+      "id": "dlc_rift_note_marker",
+      "label": "Riftの音符による経路識別",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "3択の正解に音符、不正解は戻されるとのプレイ報告。音による制御は未確認。"
     }
   ],
   "edges": [
@@ -16006,6 +16110,114 @@
       "hypothesis": true,
       "sourceUrl": "https://www.minecraft.net/sv-se/article/ender-chest",
       "researchSection": "v5.80 §15.315"
+    },
+    {
+      "id": "edge_r582_01",
+      "source": "ichor_liquid",
+      "target": "dlc_fungal_stone",
+      "label": "霊血（イコル）を菌石に届ける（字幕・プレイ報告）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_02",
+      "source": "dlc_fungal_stone",
+      "target": "dlc_soulshroom",
+      "label": "霊血供給後に発芽（字幕）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_03",
+      "source": "dlc_soulshroom",
+      "target": "dlc_singer_chorus",
+      "label": "成熟した素材による子守歌増幅（字幕・映像）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_04",
+      "source": "singer",
+      "target": "dlc_singer_chorus",
+      "label": "Singerの強化合唱（カットシーン）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_05",
+      "source": "dlc_singer_chorus",
+      "target": "dlc_behemoth_sleep",
+      "label": "ベヒーモスと英雄の睡眠（映像・報告）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_06",
+      "source": "ichor_liquid",
+      "target": "dlc_soulshroom",
+      "label": "3地点ともイコルの島に生育との観察（必須条件ではない）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_07",
+      "source": "dlc_rail_transport",
+      "target": "dlc_white_cubes",
+      "label": "白い立方体を運ぶ（プレイ報告）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_08",
+      "source": "ichor_liquid",
+      "target": "dlc_white_cubes",
+      "label": "固体化・精製物の候補（別素材の可能性あり）",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_09",
+      "source": "dlc_reciprocating_machine",
+      "target": "dlc_white_cubes",
+      "label": "加工・圧縮との関係候補（工程未確認）",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_10",
+      "source": "dlc_reciprocating_machine",
+      "target": "dlc_rail_transport",
+      "label": "同じ施設内の加工・輸送工程候補（接続未確認）",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_11",
+      "source": "rift",
+      "target": "dlc_rift_note_marker",
+      "label": "正解経路に音符パーティクル（プレイ報告）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r582_12",
+      "source": "dlc_rift_note_marker",
+      "target": "sift",
+      "label": "同一次元内の転移とのプレイ報告（内部実装未確認）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
     }
   ]
 }
