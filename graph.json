@@ -1,6 +1,6 @@
 {
-  "version": "2.31",
-  "loreVersion": "5.76",
+  "version": "2.32",
+  "loreVersion": "5.77",
   "nodes": [
     {
       "id": "soul",
@@ -6728,6 +6728,32 @@
       ],
       "origin": "",
       "originNote": "Mojang公開の演出イベント仕様。作業時出現・帰還時消失。格納先・生死・世界観内の召喚原理は不明。"
+    },
+    {
+      "id": "allay_individual_inventory_m",
+      "label": "アレイの個体別収納（本編）",
+      "color": "#2185a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "Java 26.3/26.4-s10のAllayはSimpleContainer(1)、InventoryCarrierによる保存・復元。物理的収納空間は不明。"
+    },
+    {
+      "id": "allay_team_resources_l",
+      "label": "共有資源管理（Legends PvP）",
+      "color": "#287449",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "公式2023-02-07・04-18記事でチーム共有資源を確認。物理的な格納場所・帰還時の加算は不明。"
     }
   ],
   "edges": [
@@ -15804,6 +15830,50 @@
       "hypothesis": true,
       "sourceUrl": "https://www.minecraft.net/en-us/article/get-your-guide-minecraft-legends",
       "researchSection": "v5.76 §15.311"
+    },
+    {
+      "id": "edge_r577_01",
+      "source": "allay",
+      "target": "allay_individual_inventory_m",
+      "label": "Java原JAR：個体別1スロットをInventoryとして保存",
+      "hypothesis": false,
+      "researchSection": "v5.77 §15.312"
+    },
+    {
+      "id": "edge_r577_02",
+      "source": "gather_allay_l",
+      "target": "allay_team_resources_l",
+      "label": "PvPで採集資源をチーム共有",
+      "hypothesis": false,
+      "sourceUrl": "https://news.xbox.com/en-us/2023/02/07/minecraft-legends-pvp-ping-cross-platform-fast-travel/",
+      "researchSection": "v5.77 §15.312"
+    },
+    {
+      "id": "edge_r577_03",
+      "source": "build_allay_l",
+      "target": "allay_team_resources_l",
+      "label": "共有資源を用いる建築（PvP）",
+      "hypothesis": false,
+      "sourceUrl": "https://news.xbox.com/en-us/2023/02/07/minecraft-legends-pvp-ping-cross-platform-fast-travel/",
+      "researchSection": "v5.77 §15.312"
+    },
+    {
+      "id": "edge_r577_04",
+      "source": "allay_individual_inventory_m",
+      "target": "allay_team_resources_l",
+      "label": "保存単位の実装比較：個体とチーム",
+      "hypothesis": false,
+      "sourceUrl": "https://news.xbox.com/en-us/2023/02/07/minecraft-legends-pvp-ping-cross-platform-fast-travel/",
+      "researchSection": "v5.77 §15.312"
+    },
+    {
+      "id": "edge_r577_05",
+      "source": "allay_deploy_cycle_l",
+      "target": "allay_team_resources_l",
+      "label": "帰還と共有資源への加算の関係は検証候補",
+      "hypothesis": true,
+      "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Legends:Journal",
+      "researchSection": "v5.77 §15.312"
     }
   ]
 }
