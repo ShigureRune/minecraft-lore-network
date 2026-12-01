@@ -1,6 +1,6 @@
 {
-  "version": "2.29",
-  "loreVersion": "5.74",
+  "version": "2.30",
+  "loreVersion": "5.75",
   "nodes": [
     {
       "id": "soul",
@@ -6676,6 +6676,45 @@
       ],
       "origin": "",
       "originNote": "Java 26.3/26.4-s10原JAR：曲ID、再生イベント、比較器出力は別経路。音波・魂情報の直接伝達は未証明。"
+    },
+    {
+      "id": "build_allay_l",
+      "label": "黄色い建築アレイ（Legends）",
+      "color": "#c99b32",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "建築担当。青との固定的な生物学的差、浄化担当の範囲は未確定。"
+    },
+    {
+      "id": "gather_allay_l",
+      "label": "青い採集アレイ（Legends）",
+      "color": "#2185a5",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "採集担当。Cure Netherrackの説明は採集担当を指定する。黄色にも可能かは資料不一致。"
+    },
+    {
+      "id": "legendary_lute_l",
+      "label": "伝説のリュート（Legends）",
+      "color": "#287449",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "公式では旋律により採集・建築・解体を依頼。音列に設計図を格納するかは不明。"
     }
   ],
   "edges": [
@@ -15662,6 +15701,69 @@
       "hypothesis": true,
       "sourceUrl": "https://minecraftdungeons2.th.gl/db/quest_log/quest_ca08",
       "researchSection": "v5.74 §15.309"
+    },
+    {
+      "id": "edge_r575_01",
+      "source": "allay",
+      "target": "build_allay_l",
+      "label": "Legendsでの建築担当",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Legends:Journal",
+      "researchSection": "v5.75 §15.310"
+    },
+    {
+      "id": "edge_r575_02",
+      "source": "allay",
+      "target": "gather_allay_l",
+      "label": "Legendsでの採集担当",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Legends:Journal",
+      "researchSection": "v5.75 §15.310"
+    },
+    {
+      "id": "edge_r575_03",
+      "source": "legendary_lute_l",
+      "target": "build_allay_l",
+      "label": "旋律による建設・解体の依頼",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/it-it/article/the-hero-minecraft-legends",
+      "researchSection": "v5.75 §15.310"
+    },
+    {
+      "id": "edge_r575_04",
+      "source": "legendary_lute_l",
+      "target": "gather_allay_l",
+      "label": "旋律による資源採集の依頼",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/it-it/article/the-hero-minecraft-legends",
+      "researchSection": "v5.75 §15.310"
+    },
+    {
+      "id": "edge_r575_05",
+      "source": "well",
+      "target": "legendary_lute_l",
+      "label": "改善で同時指示能力を増加（個体生成未証明）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Legends:Improvement_Abundant_Allays",
+      "researchSection": "v5.75 §15.310"
+    },
+    {
+      "id": "edge_r575_06",
+      "source": "build_allay_l",
+      "target": "gather_allay_l",
+      "label": "分業：改善で各+1、色の変換・共通起源は未証明",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Legends:Improvement_Abundant_Allays",
+      "researchSection": "v5.75 §15.310"
+    },
+    {
+      "id": "edge_r575_07",
+      "source": "legendary_lute_l",
+      "target": "jukebox_information_channels",
+      "label": "音による指示と状態反応の比較（符号化方式の同一性未証明）",
+      "hypothesis": true,
+      "sourceUrl": "https://www.minecraft.net/it-it/article/the-hero-minecraft-legends",
+      "researchSection": "v5.75 §15.310"
     }
   ]
 }
