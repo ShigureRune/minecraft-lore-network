@@ -1,6 +1,6 @@
 {
-  "version": "2.39",
-  "loreVersion": "5.87",
+  "version": "2.40",
+  "loreVersion": "5.88",
   "nodes": [
     {
       "id": "soul",
@@ -7082,6 +7082,51 @@
       ],
       "origin": "",
       "originNote": "PlayerListでUUIDをキーとする統計・進捗オブジェクトの取得。進捗側のプレイヤー参照を更新。"
+    },
+    {
+      "id": "totem_death_protection_component",
+      "label": "死亡保護コンポーネント",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "提供Java 26.3／26.4-s10。手に持つアイテムのDEATH_PROTECTIONを検査。発動時1個消費、同実体に体力1設定。アイテム一般のデータ駆動機構。"
+    },
+    {
+      "id": "totem_effect_replacement",
+      "label": "トーテムの状態効果更新",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "既存MobEffect解除後、再生II 900tick・衝撃吸収II 100tick・火炎耐性I 800tickを付与する定義。"
+    },
+    {
+      "id": "totem_entity_continuity",
+      "label": "死亡保護による実体維持",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "hurtServerで死亡保護が成功するとdie呼出を飛ばす。新ServerPlayer生成とは別の実装経路。作中の魂の物理的同一性は未証明。"
     }
   ],
   "edges": [
@@ -16615,6 +16660,60 @@
       "hypothesis": false,
       "sourceUrl": "",
       "researchSection": "v5.87 §15.323（提供Java 26.3／26.4-s10原JAR静的解析）"
+    },
+    {
+      "id": "edge_r588_01",
+      "source": "totem",
+      "target": "totem_death_protection_component",
+      "label": "アイテム登録時に専用の死亡保護定義を設定",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.88 §15.324（提供Java原JAR静的解析）"
+    },
+    {
+      "id": "edge_r588_02",
+      "source": "totem_death_protection_component",
+      "target": "totem_entity_continuity",
+      "label": "死亡保護成功時に同実体の体力を1に設定、dieを回避",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.88 §15.324（提供Java原JAR静的解析）"
+    },
+    {
+      "id": "edge_r588_03",
+      "source": "totem_death_protection_component",
+      "target": "totem_effect_replacement",
+      "label": "保護時の効果一覧を順次適用",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.88 §15.324（提供Java原JAR静的解析）"
+    },
+    {
+      "id": "edge_r588_04",
+      "source": "totem_entity_continuity",
+      "target": "player_respawn_recreation",
+      "label": "既存実体の維持と新実体生成の異なる実装経路を比較",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.88 §15.324（提供Java原JAR静的解析）"
+    },
+    {
+      "id": "edge_r588_05",
+      "source": "totem_entity_continuity",
+      "target": "player_identity_uuid",
+      "label": "同実体を使用するため復活時の識別子コピーを経由しない",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.88 §15.324（提供Java原JAR静的解析）"
+    },
+    {
+      "id": "edge_r588_06",
+      "source": "totem_death_protection_component",
+      "target": "vibration_event",
+      "label": "ServerPlayer発動時にITEM_INTERACT_FINISHの発行処理を呼ぶ（伝播結果未測定）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.88 §15.324（提供Java原JAR静的解析）"
     }
   ]
 }
