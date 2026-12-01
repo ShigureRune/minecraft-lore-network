@@ -1,6 +1,6 @@
 {
-  "version": "2.33",
-  "loreVersion": "5.78",
+  "version": "2.34",
+  "loreVersion": "5.79",
   "nodes": [
     {
       "id": "soul",
@@ -6780,6 +6780,19 @@
       ],
       "origin": "",
       "originNote": "Java 26.3/26.4-s10 BlockItem.place：設置成功経路でBLOCK_PLACE発行後にconsume(1)。無限資材時は減算なし。"
+    },
+    {
+      "id": "shared_village_chests_l",
+      "label": "共有村チェスト改善（Legends）",
+      "color": "#287449",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "Wiki掲載仕様：アクセス可能な全村の備蓄を1か所から回収。物理的転送経路は不明。"
     }
   ],
   "edges": [
@@ -15935,6 +15948,24 @@
       "label": "設置と消費の処理単位を比較（世界観上の共通原理未証明）",
       "hypothesis": true,
       "researchSection": "v5.78 §15.313"
+    },
+    {
+      "id": "edge_r579_01",
+      "source": "shared_village_chests_l",
+      "target": "village_supply_l",
+      "label": "改善後にアクセス可能な村の備蓄を一括回収",
+      "hypothesis": false,
+      "sourceUrl": "https://wiki.ronlab.site/content/minecraftwiki_en_all_maxi_2025-11/Legends%3AImprovement_Shared_Village_Chests",
+      "researchSection": "v5.79 §15.314"
+    },
+    {
+      "id": "edge_r579_02",
+      "source": "shared_village_chests_l",
+      "target": "allay_team_resources_l",
+      "label": "遠隔一括回収とチーム資源共有の機能比較（同一機構未証明）",
+      "hypothesis": true,
+      "sourceUrl": "https://wiki.ronlab.site/content/minecraftwiki_en_all_maxi_2025-11/Legends%3AImprovement_Shared_Village_Chests",
+      "researchSection": "v5.79 §15.314"
     }
   ]
 }
