@@ -1,6 +1,6 @@
 {
-  "version": "2.32",
-  "loreVersion": "5.77",
+  "version": "2.33",
+  "loreVersion": "5.78",
   "nodes": [
     {
       "id": "soul",
@@ -6754,6 +6754,32 @@
       ],
       "origin": "",
       "originNote": "公式2023-02-07・04-18記事でチーム共有資源を確認。物理的な格納場所・帰還時の加算は不明。"
+    },
+    {
+      "id": "allay_build_stages_l",
+      "label": "建築指示と実行段階（Legends）",
+      "color": "#c99b32",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "Mojang公開演出イベント：配置プレビュー、配置、建築開始、ブロック設置、完了は別。残高更新時刻や設計データ保存先は不明。"
+    },
+    {
+      "id": "blockitem_placement_m",
+      "label": "ブロック設置と消費（本編）",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "Java 26.3/26.4-s10 BlockItem.place：設置成功経路でBLOCK_PLACE発行後にconsume(1)。無限資材時は減算なし。"
     }
   ],
   "edges": [
@@ -15874,6 +15900,41 @@
       "hypothesis": true,
       "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Legends:Journal",
       "researchSection": "v5.77 §15.312"
+    },
+    {
+      "id": "edge_r578_01",
+      "source": "build_allay_l",
+      "target": "allay_build_stages_l",
+      "label": "建築開始・ブロック設置・完了の別イベント",
+      "hypothesis": false,
+      "sourceUrl": "https://github.com/Mojang/minecraft-legends-docs/blob/main/EventTriggers.md",
+      "researchSection": "v5.78 §15.313"
+    },
+    {
+      "id": "edge_r578_02",
+      "source": "legendary_lute_l",
+      "target": "allay_build_stages_l",
+      "label": "歌集で建築を選択し配置を指示",
+      "hypothesis": false,
+      "sourceUrl": "https://www.gamesradar.com/minecraft-legends-build/",
+      "researchSection": "v5.78 §15.313"
+    },
+    {
+      "id": "edge_r578_03",
+      "source": "allay_team_resources_l",
+      "target": "allay_build_stages_l",
+      "label": "必要資源と建築作業の関係（引き落とし時刻未確認）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Legends:Resource",
+      "researchSection": "v5.78 §15.313"
+    },
+    {
+      "id": "edge_r578_04",
+      "source": "blockitem_placement_m",
+      "target": "allay_build_stages_l",
+      "label": "設置と消費の処理単位を比較（世界観上の共通原理未証明）",
+      "hypothesis": true,
+      "researchSection": "v5.78 §15.313"
     }
   ]
 }
