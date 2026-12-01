@@ -1,6 +1,6 @@
 {
-  "version": "2.36",
-  "loreVersion": "5.82",
+  "version": "2.37",
+  "loreVersion": "5.85",
   "nodes": [
     {
       "id": "soul",
@@ -6910,6 +6910,58 @@
       ],
       "origin": "",
       "originNote": "3択の正解に音符、不正解は戻されるとのプレイ報告。音による制御は未確認。"
+    },
+    {
+      "id": "soul_soil",
+      "label": "ソウルソイル",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "本編。魂の炎・ウィザー・魂の速度の共通タグと、焚き火の戦利品を既存原JAR研究で確認。灰による砂の変質は既存公式記事の記録。"
+    },
+    {
+      "id": "sift_natural_soulshale",
+      "label": "天然ソウルシェール（DII・ユーザー同定）",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "DLC追加地域の地表に広く存在とのプレイ報告。正式資産ID・母岩・成因は未確認。模様入りブロックとの同一性未証明。"
+    },
+    {
+      "id": "sift_soul_sea_model",
+      "label": "シフト＝魂の海モデル（仮説）",
+      "color": "#64748b",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "魂の潮汐・地質・生態を媒質の循環で説明する候補。海水や魂の実際の流向・濃度・全域の分布は未証明。"
+    },
+    {
+      "id": "sift_directional_shading",
+      "label": "シフトの影・方向性のある照明候補",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "既存画像の再観察とプレイ報告。天体や光源の実体・位置は未観測。ゲーム照明・環境遮蔽・局所光源の別解あり。"
     }
   ],
   "edges": [
@@ -16218,6 +16270,96 @@
       "hypothesis": false,
       "sourceUrl": "",
       "researchSection": "v5.82 §15.317–318（2026-12-01 DLC実機資料）"
+    },
+    {
+      "id": "edge_r585_01",
+      "source": "soul_sand",
+      "target": "soul_soil",
+      "label": "魂の炎の灰による変化（既存公式記事記録・物理過程未検証）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/ja-jp/article/block-week--soul-soil",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r585_02",
+      "source": "soul_sand",
+      "target": "soul_soil",
+      "label": "堆積・変質による形成経路候補（灰経路とは別）",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r585_03",
+      "source": "soul_soil",
+      "target": "sift_natural_soulshale",
+      "label": "圧密・固結による岩石化候補（次元間の物質移動未証明）",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r585_04",
+      "source": "sift_natural_soulshale",
+      "target": "ichor_liquid",
+      "label": "DLC地表の共存とのプレイ報告（因果未確認）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r585_05",
+      "source": "sift_natural_soulshale",
+      "target": "sculk_chiseled",
+      "label": "天然素材と模様入りブロックの比較候補（材質同一性未証明）",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r585_06",
+      "source": "sift",
+      "target": "sift_soul_sea_model",
+      "label": "魂の媒質に満たされた次元という候補",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r585_07",
+      "source": "sift_tides",
+      "target": "sift_soul_sea_model",
+      "label": "潮汐を媒質の循環と解釈する候補",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r585_08",
+      "source": "ichor_liquid",
+      "target": "sift_soul_sea_model",
+      "label": "流体・貯蔵相としての比較候補",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r585_09",
+      "source": "sift",
+      "target": "sift_directional_shading",
+      "label": "地表の影・明暗差の観察（天体の存在は未確認）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
+    },
+    {
+      "id": "edge_r585_10",
+      "source": "sift_directional_shading",
+      "target": "sift_tides",
+      "label": "天体または照明と潮汐の関係候補（変化・原因未確認）",
+      "hypothesis": true,
+      "sourceUrl": "",
+      "researchSection": "v5.85 §15.321（S008追補・既存MD照合）"
     }
   ]
 }
