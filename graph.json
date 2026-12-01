@@ -1,6 +1,6 @@
 {
-  "version": "2.34",
-  "loreVersion": "5.79",
+  "version": "2.35",
+  "loreVersion": "5.80",
   "nodes": [
     {
       "id": "soul",
@@ -6793,6 +6793,19 @@
       ],
       "origin": "",
       "originNote": "Wiki掲載仕様：アクセス可能な全村の備蓄を1か所から回収。物理的転送経路は不明。"
+    },
+    {
+      "id": "village_chest_access_l",
+      "label": "村の備蓄アクセス条件（Legends）",
+      "color": "#287449",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "公式：占領で資源アクセスを失う。Wiki：噴水修復で機能復帰。改善時の既存残高の扱いは未実測。"
     }
   ],
   "edges": [
@@ -15966,6 +15979,33 @@
       "hypothesis": true,
       "sourceUrl": "https://wiki.ronlab.site/content/minecraftwiki_en_all_maxi_2025-11/Legends%3AImprovement_Shared_Village_Chests",
       "researchSection": "v5.79 §15.314"
+    },
+    {
+      "id": "edge_r580_01",
+      "source": "village_supply_l",
+      "target": "village_chest_access_l",
+      "label": "村の占領・噴水状態に応じた利用制限",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/da-dk/article/the-overworld-minecraft-legends",
+      "researchSection": "v5.80 §15.315"
+    },
+    {
+      "id": "edge_r580_02",
+      "source": "shared_village_chests_l",
+      "target": "village_chest_access_l",
+      "label": "アクセス可能な村から一括回収（占領村の残高は未実測）",
+      "hypothesis": false,
+      "sourceUrl": "https://wiki.ronlab.site/content/minecraftwiki_en_all_maxi_2025-11/Legends%3AImprovement_Shared_Village_Chests",
+      "researchSection": "v5.80 §15.315"
+    },
+    {
+      "id": "edge_r580_03",
+      "source": "shared_village_chests_l",
+      "target": "ender_inventory_record",
+      "label": "複数の備蓄の集約と単一個人収納の参照を比較（同一起源未証明）",
+      "hypothesis": true,
+      "sourceUrl": "https://www.minecraft.net/sv-se/article/ender-chest",
+      "researchSection": "v5.80 §15.315"
     }
   ]
 }
