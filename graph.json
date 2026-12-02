@@ -1,6 +1,6 @@
 {
-  "version": "2.44",
-  "loreVersion": "6.09",
+  "version": "2.45",
+  "loreVersion": "6.10",
   "nodes": [
     {
       "id": "soul",
@@ -7269,6 +7269,36 @@
       ],
       "origin": "",
       "originNote": "金塊8個＋スイカ。治癒醸造材料。"
+    },
+    {
+      "id": "regeneration_potion_main",
+      "label": "再生のポーション（本編）",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "再生IIは450tick、25tickごとに1HP。適用可能な生物に限る。"
+    },
+    {
+      "id": "instant_health_potion_main",
+      "label": "治癒のポーション（本編）",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "治癒IIは通常対象に8HP。対象タグで効果が反転。"
     }
   ],
   "edges": [
@@ -17063,6 +17093,33 @@
       "hypothesis": false,
       "sourceUrl": "https://minecraft.wiki/w/End_City",
       "researchSection": "v6.09 §15.345（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r610_ancient_main_regeneration_potion_main",
+      "source": "ancient_main",
+      "target": "regeneration_potion_main",
+      "label": "戦利品に再生II（26.3:36.54%、26.4-s10:35.52%、名目確率）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Potion_of_Regeneration",
+      "researchSection": "v6.10 §15.346（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r610_endcity_instant_health_potion_main",
+      "source": "endcity",
+      "target": "instant_health_potion_main",
+      "label": "船の醸造台に治癒IIが固定2本",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Potion_of_Healing",
+      "researchSection": "v6.10 §15.346（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r610_igloo_main_zombie_villager_conversion",
+      "source": "igloo_main",
+      "target": "zombie_villager_conversion",
+      "label": "地下施設の弱化薬・通常金リンゴは治療を示す構成",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/nl-nl/article/igloo",
+      "researchSection": "v6.10 §15.346（提供Java 26.3・26.4-snapshot-10原JAR）"
     }
   ]
 }
