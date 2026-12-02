@@ -1,6 +1,6 @@
 {
-  "version": "2.45",
-  "loreVersion": "6.10",
+  "version": "2.46",
+  "loreVersion": "6.11",
   "nodes": [
     {
       "id": "soul",
@@ -7299,6 +7299,36 @@
       ],
       "origin": "",
       "originNote": "治癒IIは通常対象に8HP。対象タグで効果が反転。"
+    },
+    {
+      "id": "undead_class_main",
+      "label": "アンデッド分類（本編）",
+      "color": "#58766a",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "提供26.3では17種、26.4-s10ではFrostbiteを加え18種。治癒反転・再生耐性タグと同集合。魂の有無は不明。"
+    },
+    {
+      "id": "natural_health_recovery_main",
+      "label": "自然体力回復（本編）",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "26.4-s10のhealNaturallyは通常のhealと別経路。アンデッド分類を直接参照しない。"
     }
   ],
   "edges": [
@@ -17120,6 +17150,51 @@
       "hypothesis": false,
       "sourceUrl": "https://www.minecraft.net/nl-nl/article/igloo",
       "researchSection": "v6.10 §15.346（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r611_undead_class_main_instant_health_potion_main",
+      "source": "undead_class_main",
+      "target": "instant_health_potion_main",
+      "label": "治癒・負傷の選択的反転（inverted_healing_and_harm）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/zh-hans/article/how-brew-and-use-splash-potions",
+      "researchSection": "v6.11 §15.347（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r611_undead_class_main_regeneration_potion_main",
+      "source": "undead_class_main",
+      "target": "regeneration_potion_main",
+      "label": "再生状態効果への耐性（自然回復とは別）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v6.11 §15.347（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r611_zombie_horse_main_natural_health_recovery_main",
+      "source": "zombie_horse_main",
+      "target": "natural_health_recovery_main",
+      "label": "馬系統の確率的自然回復と赤色キノコの回復経路",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-snapshot-25w41a",
+      "researchSection": "v6.11 §15.347（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r611_wither_natural_health_recovery_main",
+      "source": "wither",
+      "target": "natural_health_recovery_main",
+      "label": "通常活動中20tick周期の1HP自然回復",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v6.11 §15.347（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r611_zombie_horse_main_undead_class_main",
+      "source": "zombie_horse_main",
+      "target": "undead_class_main",
+      "label": "原JARのアンデッドタグに所属",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v6.11 §15.347（提供Java 26.3・26.4-snapshot-10原JAR）"
     }
   ]
 }
