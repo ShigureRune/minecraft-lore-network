@@ -1,6 +1,6 @@
 {
-  "version": "2.46",
-  "loreVersion": "6.11",
+  "version": "2.47",
+  "loreVersion": "6.12",
   "nodes": [
     {
       "id": "soul",
@@ -17195,6 +17195,42 @@
       "hypothesis": false,
       "sourceUrl": "",
       "researchSection": "v6.11 §15.347（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r612_golem_main_xp",
+      "source": "golem_main",
+      "target": "xp",
+      "label": "鉄・雪・銅ゴーレムの死亡時基礎XPは0（魂の不存在を意味しない）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Experience",
+      "researchSection": "v6.12 §15.348（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r612_allay_xp",
+      "source": "allay",
+      "target": "xp",
+      "label": "死亡時基礎XPは0（生命活動と報酬を区別）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Experience",
+      "researchSection": "v6.12 §15.348（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r612_vex_xp",
+      "source": "vex",
+      "target": "xp",
+      "label": "召喚個体にも基礎XP3が設定される（装備補正別）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Experience",
+      "researchSection": "v6.12 §15.348（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r612_villagers_xp",
+      "source": "villagers",
+      "target": "xp",
+      "label": "死亡時基礎XP0（交易によるXPとは別）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Experience",
+      "researchSection": "v6.12 §15.348（提供Java 26.3・26.4-snapshot-10原JAR）"
     }
   ]
 }
