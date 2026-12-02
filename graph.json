@@ -1,6 +1,6 @@
 {
-  "version": "2.47",
-  "loreVersion": "6.12",
+  "version": "2.48",
+  "loreVersion": "6.13",
   "nodes": [
     {
       "id": "soul",
@@ -7329,6 +7329,20 @@
       ],
       "origin": "",
       "originNote": "26.4-s10のhealNaturallyは通常のhealと別経路。アンデッド分類を直接参照しない。"
+    },
+    {
+      "id": "fishing_main",
+      "label": "釣り・宝釣り（本編）",
+      "color": "#367E9E",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "開放水域で宝抽選。戦利品生成と経験値報酬は別処理。遺物の実在位置を探索する機能ではない。"
     }
   ],
   "edges": [
@@ -17231,6 +17245,42 @@
       "hypothesis": false,
       "sourceUrl": "https://minecraft.wiki/w/Experience",
       "researchSection": "v6.12 §15.348（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r613_fishing_xp",
+      "source": "fishing_main",
+      "target": "xp",
+      "label": "戦利品スタックごとに1〜6 XP生成（魚・ゴミ・宝共通）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Fishing",
+      "researchSection": "v6.13 §15.349（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r613_fishing_enchant",
+      "source": "fishing_main",
+      "target": "enchant",
+      "label": "宝の付呪本・釣り竿等はon_random_loot、レベル30の生成処理",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.net/en-us/article/fishing-rod",
+      "researchSection": "v6.13 §15.349（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r613_fishing_nautilus_shell",
+      "source": "fishing_main",
+      "target": "nautilus_shell",
+      "label": "宝釣りの6候補のうち1種",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Fishing",
+      "researchSection": "v6.13 §15.349（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r613_fishing_searuins",
+      "source": "fishing_main",
+      "target": "searuins",
+      "label": "海底遺跡と付呪済み釣り竿・本が共通（実際の遺物回収や製造者は未証明）",
+      "hypothesis": false,
+      "sourceUrl": "",
+      "researchSection": "v6.13 §15.349（提供Java 26.3・26.4-snapshot-10原JAR）"
     }
   ]
 }
