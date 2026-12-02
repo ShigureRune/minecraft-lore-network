@@ -1,6 +1,6 @@
 {
-  "version": "2.43",
-  "loreVersion": "6.06",
+  "version": "2.44",
+  "loreVersion": "6.09",
   "nodes": [
     {
       "id": "soul",
@@ -17036,6 +17036,33 @@
       "hypothesis": false,
       "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-snapshot-23w31a",
       "researchSection": "v6.06 §15.342（提供26.3・26.4-snapshot-10、実験データ）"
+    },
+    {
+      "id": "edge_r609_stronghold_enchant",
+      "source": "stronghold",
+      "target": "enchant",
+      "label": "地下要塞の図書室：付呪本（on_random_loot候補40種、通常の司書tradeableと同集合）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Stronghold",
+      "researchSection": "v6.09 §15.345（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r609_ancient_main_enchant",
+      "source": "ancient_main",
+      "target": "enchant",
+      "label": "古代都市の戦利品：一般付呪と専用付呪swift_sneak（製造者は不明）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Ancient_City",
+      "researchSection": "v6.09 §15.345（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r609_endcity_enchant",
+      "source": "endcity",
+      "target": "enchant",
+      "label": "エンドシティの戦利品：付呪装備（on_random_loot候補から適合するもの）",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/End_City",
+      "researchSection": "v6.09 §15.345（提供Java 26.3・26.4-snapshot-10原JAR）"
     }
   ]
 }
