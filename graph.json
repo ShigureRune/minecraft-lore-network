@@ -1,5 +1,5 @@
 {
-  "version": "2.50",
+  "version": "2.51",
   "loreVersion": "6.14",
   "nodes": [
     {
@@ -7395,6 +7395,36 @@
       "dimensions": [],
       "origin": "",
       "originNote": "未検証の比較仮説。地図・旗・コンパスの機能を位置の登録・保持・参照・検証に分ける。実装上の共通性は世界内の共通技術・魂・レッドストーンの作用を証明しない。"
+    },
+    {
+      "id": "mob_persistence_flag",
+      "label": "Mob永続化フラグ",
+      "color": "#7973ac",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "clean203 N021：PersistenceRequiredはCustomName、UUIDとは別の保存項目。通常の距離・無活動による消滅を抑制するが、全消滅経路を防ぐわけではない。"
+    },
+    {
+      "id": "mob_custom_name",
+      "label": "Mobの名称情報",
+      "color": "#7973ac",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "clean203 N021：Entity.setCustomNameは名前データを設定する。名称の一意性、名前だけによる通常永続化、魂への作用は未証明。"
     }
   ],
   "edges": [
@@ -17417,6 +17447,46 @@
       "label": "個人側の死亡地点参照との比較",
       "hypothesis": true,
       "researchSection": "clean202 N017（提供Java 26.3・26.4-snapshot-10原JAR静的解析）"
+    },
+    {
+      "id": "edge_clean203_name_flag",
+      "source": "name_tag",
+      "target": "mob_persistence_flag",
+      "label": "名札使用時に永続化フラグをtrueにする",
+      "hypothesis": false,
+      "researchSection": "clean203 N021（26.3原JAR静的解析・26.4-snapshot-10比較）"
+    },
+    {
+      "id": "edge_clean203_name_info",
+      "source": "name_tag",
+      "target": "mob_custom_name",
+      "label": "名札使用時に名称を別に設定する",
+      "hypothesis": false,
+      "researchSection": "clean203 N021（26.3原JAR静的解析・26.4-snapshot-10比較）"
+    },
+    {
+      "id": "edge_clean203_flag_mite",
+      "source": "mob_persistence_flag",
+      "target": "endermite",
+      "label": "寿命カウンター停止（既存§15.219の再確認）",
+      "hypothesis": false,
+      "researchSection": "clean203 N021（26.3原JAR静的解析・26.4-snapshot-10比較）"
+    },
+    {
+      "id": "edge_clean203_trader_exception",
+      "source": "wandering_trader",
+      "target": "mob_persistence_flag",
+      "label": "独立した消滅タイマーは永続化フラグを参照しない",
+      "hypothesis": false,
+      "researchSection": "clean203 N021（26.3原JAR静的解析・26.4-snapshot-10比較）"
+    },
+    {
+      "id": "edge_clean203_name_info_compare",
+      "source": "mob_custom_name",
+      "target": "spatial_reference_n017",
+      "label": "名称登録と情報保持の比較。共通する世界内技術は未証明",
+      "hypothesis": true,
+      "researchSection": "clean203 N021（26.3原JAR静的解析・26.4-snapshot-10比較）"
     }
   ]
 }
