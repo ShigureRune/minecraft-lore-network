@@ -1,6 +1,6 @@
 {
-  "version": "2.48",
-  "loreVersion": "6.13",
+  "version": "2.49",
+  "loreVersion": "6.14",
   "nodes": [
     {
       "id": "soul",
@@ -7343,6 +7343,19 @@
       ],
       "origin": "",
       "originNote": "開放水域で宝抽選。戦利品生成と経験値報酬は別処理。遺物の実在位置を探索する機能ではない。"
+    },
+    {
+      "id": "fisherman_villager_main",
+      "label": "釣り人（本編）",
+      "color": "#367E9E",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "通常交易16定義、漁業施設5地域。付呪竿の候補は宝釣り・入れ食い・耐久力の3種。古代海洋文明からの継承は未証明。"
     }
   ],
   "edges": [
@@ -17281,6 +17294,33 @@
       "hypothesis": false,
       "sourceUrl": "",
       "researchSection": "v6.13 §15.349（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r614_fisherman_villagers",
+      "source": "fisherman_villager_main",
+      "target": "villagers",
+      "label": "村人の職業、樽を仕事場とする",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/ja-jp/article/block-week--barrel",
+      "researchSection": "v6.14 §15.350（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r614_fisherman_fishing_main",
+      "source": "fisherman_villager_main",
+      "target": "fishing_main",
+      "label": "熟練度3で付呪済み釣り竿を販売。実際の釣り行動を示す証拠ではない",
+      "hypothesis": false,
+      "sourceUrl": "https://minecraft.wiki/w/Fisherman",
+      "researchSection": "v6.14 §15.350（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_r614_fisherman_searuins",
+      "source": "fisherman_villager_main",
+      "target": "searuins",
+      "label": "付呪済み釣り竿が共通。交易3候補／遺跡5候補（技術の継承は未証明）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/ocean-ruins",
+      "researchSection": "v6.14 §15.350（提供Java 26.3・26.4-snapshot-10原JAR）"
     }
   ]
 }
