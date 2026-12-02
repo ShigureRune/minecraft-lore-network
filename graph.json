@@ -1,6 +1,6 @@
 {
-  "version": "2.42",
-  "loreVersion": "5.90",
+  "version": "2.43",
+  "loreVersion": "6.06",
   "nodes": [
     {
       "id": "soul",
@@ -17027,6 +17027,15 @@
       "hypothesis": false,
       "sourceUrl": "",
       "researchSection": "v5.90 §15.326（提供Java 26.3／26.4-s10原JAR）"
+    },
+    {
+      "id": "edge_r606_villager_enchant",
+      "source": "villagers",
+      "target": "enchant",
+      "label": "司書の付呪本交易：通常40種／実験7地域28種（地域史の手掛かりという開発意図、実際の継承経路は未確認）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-snapshot-23w31a",
+      "researchSection": "v6.06 §15.342（提供26.3・26.4-snapshot-10、実験データ）"
     }
   ]
 }
