@@ -1,5 +1,5 @@
 {
-  "version": "2.49",
+  "version": "2.50",
   "loreVersion": "6.14",
   "nodes": [
     {
@@ -7356,6 +7356,45 @@
       ],
       "origin": "",
       "originNote": "通常交易16定義、漁業施設5地域。付呪竿の候補は宝釣り・入れ食い・耐久力の3種。古代海洋文明からの継承は未証明。"
+    },
+    {
+      "id": "filled_map_main",
+      "label": "地図（記入済み）",
+      "color": "#7973ac",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "clean202 N017：map_idでワールドの地図データを参照。地図の次元・中心座標・縮尺・色・旗・額縁等を保存。空間情報の世界観上の実体は未確認。"
+    },
+    {
+      "id": "banner_marker_main",
+      "label": "旗マーカー",
+      "color": "#7973ac",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "clean202 N017：MapBannerはXYZ・地色・任意の名称を保持。模様は保存しない。通常の地図更新で現物との不一致を検査。"
+    },
+    {
+      "id": "spatial_reference_n017",
+      "label": "空間情報記録技術（N017・仮）",
+      "color": "#87551c",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "未検証の比較仮説。地図・旗・コンパスの機能を位置の登録・保持・参照・検証に分ける。実装上の共通性は世界内の共通技術・魂・レッドストーンの作用を証明しない。"
     }
   ],
   "edges": [
@@ -17321,6 +17360,63 @@
       "hypothesis": false,
       "sourceUrl": "https://www.minecraft.net/en-us/article/ocean-ruins",
       "researchSection": "v6.14 §15.350（提供Java 26.3・26.4-snapshot-10原JAR）"
+    },
+    {
+      "id": "edge_clean202_banner_map",
+      "source": "banner_marker_main",
+      "target": "filled_map_main",
+      "label": "位置・地色・名称の登録／通常更新時の現物照合",
+      "hypothesis": false,
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/360004167851-Minecraft-Java-Edition-Snapshot-18W10D",
+      "researchSection": "clean202 N017（提供Java 26.3・26.4-snapshot-10原JAR静的解析）"
+    },
+    {
+      "id": "edge_clean202_compass_map",
+      "source": "compass_main",
+      "target": "filled_map_main",
+      "label": "空の地図の材料：コンパス1＋紙8",
+      "hypothesis": false,
+      "researchSection": "clean202 N017（提供Java 26.3・26.4-snapshot-10原JAR静的解析）"
+    },
+    {
+      "id": "edge_clean202_map_explorer",
+      "source": "filled_map_main",
+      "target": "explorer_map",
+      "label": "地図データに探索対象の装飾を追加（既存製図家研究と接続）",
+      "hypothesis": false,
+      "researchSection": "clean202 N017（提供Java 26.3・26.4-snapshot-10原JAR静的解析）"
+    },
+    {
+      "id": "edge_clean202_map_hyp",
+      "source": "filled_map_main",
+      "target": "spatial_reference_n017",
+      "label": "登録・保持・参照の機能比較",
+      "hypothesis": true,
+      "researchSection": "clean202 N017（提供Java 26.3・26.4-snapshot-10原JAR静的解析）"
+    },
+    {
+      "id": "edge_clean202_compass_hyp",
+      "source": "compass_main",
+      "target": "spatial_reference_n017",
+      "label": "基準地点の方向参照との比較",
+      "hypothesis": true,
+      "researchSection": "clean202 N017（提供Java 26.3・26.4-snapshot-10原JAR静的解析）"
+    },
+    {
+      "id": "edge_clean202_lodestone_hyp",
+      "source": "lodestone",
+      "target": "spatial_reference_n017",
+      "label": "任意地点の登録・検証との比較",
+      "hypothesis": true,
+      "researchSection": "clean202 N017（提供Java 26.3・26.4-snapshot-10原JAR静的解析）"
+    },
+    {
+      "id": "edge_clean202_recovery_hyp",
+      "source": "recovery_compass",
+      "target": "spatial_reference_n017",
+      "label": "個人側の死亡地点参照との比較",
+      "hypothesis": true,
+      "researchSection": "clean202 N017（提供Java 26.3・26.4-snapshot-10原JAR静的解析）"
     }
   ]
 }
