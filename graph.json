@@ -1,6 +1,6 @@
 {
-  "version": "2.61",
-  "loreVersion": "6.54",
+  "version": "2.62",
+  "loreVersion": "6.55",
   "nodes": [
     {
       "id": "soul",
@@ -528,7 +528,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": ""
+      "originNote": " 2024-12-27公式記事では村人起源・魔力の獲得・初期の敵対性を未解決の問いとして提示。2017年の開発者発言と世界内史実を区別。"
     },
     {
       "id": "adventurers",
@@ -9540,6 +9540,19 @@
       "dimensions": [],
       "origin": "",
       "originNote": "2023-01-05公式記事は当初から地下に建てた可能性と地質作用による埋没の可能性を並記。埋没自体・時期・放棄との因果は未確認。"
+    },
+    {
+      "id": "raid_captain_main",
+      "label": "襲撃隊長（本編）",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "2024-12-27公式記事はイリジャーの指揮系統と上級指揮官としての襲撃隊長を記述。最高評議会との制度的継承は不明。"
     }
   ],
   "edges": [
@@ -21613,6 +21626,24 @@
       "hypothesis": true,
       "sourceUrl": "https://www.minecraft.net/en-us/article/around-block--deep-dark",
       "researchSection": "clean250 古代都市史"
+    },
+    {
+      "id": "edge_clean251_illager_captain",
+      "source": "illagers",
+      "target": "raid_captain_main",
+      "label": "組織内の上級指揮官（公式）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/ominous-bottle",
+      "researchSection": "clean251 イリジャー文明史"
+    },
+    {
+      "id": "edge_clean251_villager_origin",
+      "source": "villagers",
+      "target": "illagers",
+      "label": "村人由来の可能性（公式も未解決）",
+      "hypothesis": true,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/ominous-bottle",
+      "researchSection": "clean251 イリジャー文明史"
     }
   ],
   "researchSupplement": "clean229（本編v6.40の選択反映。全面同期ではない）",
