@@ -1,6 +1,6 @@
 {
-  "version": "2.60",
-  "loreVersion": "6.53",
+  "version": "2.61",
+  "loreVersion": "6.54",
   "nodes": [
     {
       "id": "soul",
@@ -9518,6 +9518,28 @@
       ],
       "origin": "",
       "originNote": "倒れた冒険者に由来するアンデッド。蘇生した主体・時期・元住民との同一性は不明。"
+    },
+    {
+      "id": "ancient_city_former_inhabitants",
+      "label": "古代都市の旧住民",
+      "color": "#87551c",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "2025-04-25公式記事は旧住民と住居の放棄を記述。種族・建設者との同一性・行き先・生死は不明。"
+    },
+    {
+      "id": "ancient_city_geological_burial_hyp",
+      "label": "古代都市の地質的埋没説（仮）",
+      "color": "#475569",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "2023-01-05公式記事は当初から地下に建てた可能性と地質作用による埋没の可能性を並記。埋没自体・時期・放棄との因果は未確認。"
     }
   ],
   "edges": [
@@ -21573,6 +21595,24 @@
       "hypothesis": false,
       "sourceUrl": "https://www.minecraft.net/en-us/article/abyssal-monument",
       "researchSection": "clean249 海洋文明史"
+    },
+    {
+      "id": "edge_clean250_city_inhabitants",
+      "source": "ancient_city_former_inhabitants",
+      "target": "ancient_main",
+      "label": "かつて居住・住居を放棄（公式）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/ancient-city",
+      "researchSection": "clean250 古代都市史"
+    },
+    {
+      "id": "edge_clean250_city_burial",
+      "source": "ancient_city_geological_burial_hyp",
+      "target": "ancient_main",
+      "label": "地質作用で埋没した可能性（公式未確定）",
+      "hypothesis": true,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/around-block--deep-dark",
+      "researchSection": "clean250 古代都市史"
     }
   ],
   "researchSupplement": "clean229（本編v6.40の選択反映。全面同期ではない）",
