@@ -1,6 +1,6 @@
 {
-  "version": "2.56",
-  "loreVersion": "6.37",
+  "version": "2.57",
+  "loreVersion": "6.38",
   "nodes": [
     {
       "id": "soul",
@@ -6897,7 +6897,7 @@
         "S"
       ],
       "origin": "",
-      "originNote": "白い立方体の移動と衝突判定のプレイ報告。"
+      "originNote": "白い立方体の移動と衝突判定のプレイ報告。 / clean227: 再提出画像は12/1保存画像とSHA-256一致。12/3の第三者X投稿は銅レール・シフト材枕木と同定するが、材質は未確定。"
     },
     {
       "id": "dlc_rift_note_marker",
@@ -9397,6 +9397,47 @@
       ],
       "origin": "",
       "originNote": "clean225: 26.3と26.4-s10のChargeCursor javap一致。条件・乱数により消費・減衰。固体変換と可動チャージを区別。半減期や放射性崩壊は未証明。"
+    },
+    {
+      "id": "sift_rail_material_candidate",
+      "label": "シフトの銅レール・木材枕木（材質候補）",
+      "color": "#947453",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "12/3 @NovaWostraの投稿スクリーンショット。橙色軌条・青緑色枕木状構造を視認。原投稿URL、原資産・材質未確認。"
+    },
+    {
+      "id": "sift_minecart_stations",
+      "label": "シフトのトロッコ駅",
+      "color": "#475569",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "攻略地図は9駅または13駅と掲載。Ichor Pondsは共通。DLC線路との直接接続は未証明。"
+    },
+    {
+      "id": "rail_material_main_comparison",
+      "label": "本編レール4種の材質比較",
+      "color": "#947453",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "提供Java 1.21.8・26.3・26.4-s10のレシピ、タグ一致。鉄3種・金1種。銅レール名資産なし。"
     }
   ],
   "edges": [
@@ -21263,9 +21304,74 @@
       "label": "結晶化候補・同一性未証明",
       "hypothesis": true,
       "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean227_1",
+      "source": "dlc_rail_transport",
+      "target": "sift_rail_material_candidate",
+      "label": "銅・シフト木材とする第三者同定（未確定）",
+      "hypothesis": true,
+      "researchSection": "clean227 / 本編v6.38"
+    },
+    {
+      "id": "edge_clean227_2",
+      "source": "sift_rail_material_candidate",
+      "target": "copper_material",
+      "label": "銅材利用の作品間比較（材質未確定）",
+      "hypothesis": true,
+      "researchSection": "clean227 / 本編v6.38"
+    },
+    {
+      "id": "edge_clean227_3",
+      "source": "sift_rail_material_candidate",
+      "target": "biomaterial_industry_n053",
+      "label": "現地生体素材の工業利用候補",
+      "hypothesis": true,
+      "researchSection": "clean227 / 本編v6.38"
+    },
+    {
+      "id": "edge_clean227_4",
+      "source": "sift_rail_material_candidate",
+      "target": "rail_material_main_comparison",
+      "label": "鉄・金の本編レシピとの材質比較（D2側未確定）",
+      "hypothesis": true,
+      "researchSection": "clean227 / 本編v6.38"
+    },
+    {
+      "id": "edge_clean227_5",
+      "source": "sift_minecart_stations",
+      "target": "ichor_ponds",
+      "label": "攻略地図掲載の駅（第三者資料）",
+      "hypothesis": false,
+      "researchSection": "clean227 / 本編v6.38",
+      "sourceUrl": "https://metabot.gg/en/minecraft-dungeons-2/map/sift/minecart-stations"
+    },
+    {
+      "id": "edge_clean227_6",
+      "source": "sift_minecart_stations",
+      "target": "dlc_rail_transport",
+      "label": "旅客駅と工業線の接続候補（直接接続不明）",
+      "hypothesis": true,
+      "researchSection": "clean227 / 本編v6.38"
+    },
+    {
+      "id": "edge_clean227_7",
+      "source": "dlc_rail_transport",
+      "target": "h36_geology_cycle_20261203",
+      "label": "魂系資源輸送の比較候補（積荷未同定）",
+      "hypothesis": true,
+      "researchSection": "clean227 / 本編v6.38"
+    },
+    {
+      "id": "edge_clean227_8",
+      "source": "rail_material_main_comparison",
+      "target": "chest_minecart_main",
+      "label": "本編の物資輸送との機能比較",
+      "hypothesis": false,
+      "researchSection": "clean227 / 本編v6.38"
     }
   ],
-  "researchSupplement": "clean226（本編v6.37からclean222–225の選択反映。v6.15以降の全面同期ではない）",
+  "researchSupplement": "clean227（本編v6.38の選択反映。全面同期ではない）",
   "advancementIndex": {
     "source": "Java 26.4-snapshot-10 original JAR",
     "baseline": "26.3",
