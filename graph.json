@@ -1,5 +1,5 @@
 {
-  "version": "2.54",
+  "version": "2.55",
   "loreVersion": "6.14",
   "nodes": [
     {
@@ -9271,6 +9271,47 @@
       "origin": "Java 26.4-snapshot-10",
       "originNote": "原JARの進捗ID：husbandry/whole_pack。進捗の親子関係はUI上の構造であり、世界内の因果関係ではない。",
       "advancement": "husbandry/whole_pack"
+    },
+    {
+      "id": "ichor_cycle_loss_nether_hyp_20261203",
+      "label": "イコル循環崩壊・ソウル系地質残留説（仮）",
+      "color": "#b44436",
+      "media": [
+        "M",
+        "D2"
+      ],
+      "dimensions": [
+        "N",
+        "S"
+      ],
+      "origin": "2026-12-03比較仮説",
+      "originNote": "液体の消失と非揮発性成分の堆積というモデル。ネザーでのイコル存在、気化、ソウル系地質への変換、ハンブラー同定はすべて未確認。"
+    },
+    {
+      "id": "soul_valley_fog_20261203",
+      "label": "ソウルサンドの谷の霧・灰（別設定）",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "Java 26.3 / 26.4-snapshot-10",
+      "originNote": "fog_color #1b4745、ash生成判定0.00625。霧と粒子の設定は別。物質濃度・組成ではない。"
+    },
+    {
+      "id": "nether_fossil_ghast_placement_20261203",
+      "label": "化石の乾燥ガスト追加配置処理",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "Java 26.3 / 26.4-snapshot-10",
+      "originNote": "NetherFossilPiece.placeDriedGhast：0.5未満の乱数判定後、化石範囲の底面の候補が空気で処理範囲内なら配置。実出現率・生物学的関係ではない。"
     }
   ],
   "edges": [
@@ -20852,6 +20893,76 @@
       "target": "dried_ghast",
       "label": "進捗条件・対象に関する参照（因果ではない）",
       "hypothesis": false
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_1",
+      "source": "soul_sand_valley",
+      "target": "soul_valley_fog_20261203",
+      "label": "原JAR：霧色と灰の独立設定",
+      "hypothesis": false
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_2",
+      "source": "nether_fossil",
+      "target": "nether_fossil_ghast_placement_20261203",
+      "label": "原JAR：化石の後処理",
+      "hypothesis": false
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_3",
+      "source": "nether_fossil_ghast_placement_20261203",
+      "target": "dried_ghast",
+      "label": "原JAR：条件付き配置",
+      "hypothesis": false
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_4",
+      "source": "ichor_liquid",
+      "target": "dlc_fungal_stone",
+      "label": "ゲーム内スクショ：霊血の供給先（菌石）",
+      "hypothesis": false
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_5",
+      "source": "ichor_liquid",
+      "target": "ichor_cycle_loss_nether_hyp_20261203",
+      "label": "液体循環の候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_6",
+      "source": "ichor_crust",
+      "target": "ichor_cycle_loss_nether_hyp_20261203",
+      "label": "固結物と残留物の比較（形成経路不明）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_7",
+      "source": "ichor_cycle_loss_nether_hyp_20261203",
+      "target": "soul_sand",
+      "label": "乾燥残留物への変質？",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_8",
+      "source": "ichor_cycle_loss_nether_hyp_20261203",
+      "target": "soul_sand_valley",
+      "label": "生態系崩壊による地形形成？",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_9",
+      "source": "ichor_cycle_loss_nether_hyp_20261203",
+      "target": "soul_valley_fog_20261203",
+      "label": "虹色背景と青緑霧の比較（組成不明）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_ichor_cycle_20261203_10",
+      "source": "humbler_huskland",
+      "target": "nether_fossil",
+      "label": "巨大生物の遺骸比較（同種性不明）",
+      "hypothesis": true
     }
   ],
   "researchSupplement": "clean217（本編6.29の選択反映、全面同期ではない）",
