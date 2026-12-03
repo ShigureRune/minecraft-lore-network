@@ -1,6 +1,6 @@
 {
-  "version": "2.64",
-  "loreVersion": "6.57",
+  "version": "2.65",
+  "loreVersion": "6.58",
   "nodes": [
     {
       "id": "soul",
@@ -417,7 +417,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": ""
+      "originNote": " clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
     },
     {
       "id": "storm",
@@ -668,7 +668,7 @@
         "N"
       ],
       "origin": "",
-      "originNote": ""
+      "originNote": " clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
     },
     {
       "id": "golem_main",
@@ -3382,7 +3382,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": "1.21抽出JSON：Guster旗・Bolt鍛冶型。公式記事の旗入手先には食い違い。"
+      "originNote": "1.21抽出JSON：Guster旗・Bolt鍛冶型。公式記事の旗入手先には食い違い。 clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
     },
     {
       "id": "trial_ominous_vault",
@@ -3395,7 +3395,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": "1.21抽出JSON：Flow旗・Flow鍛冶型。通常より固有報酬抽選率が高い。"
+      "originNote": "1.21抽出JSON：Flow旗・Flow鍛冶型。通常より固有報酬抽選率が高い。 clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
     },
     {
       "id": "trial_bolt_motif",
@@ -4941,7 +4941,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": "Java1.21公式：新規参加者に応じて難易度・報酬増加、視線判定、通常30分の休止。Wiki検索抜粋ではregistered_playersにUUID集合。"
+      "originNote": "Java1.21公式：新規参加者に応じて難易度・報酬増加、視線判定、通常30分の休止。Wiki検索抜粋ではregistered_playersにUUID集合。 clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
     },
     {
       "id": "vault_reward_history",
@@ -9579,6 +9579,32 @@
       ],
       "origin": "",
       "originNote": "Return of the Piglinsに登場する有力なピグリン。Krittenが顧問を務める。Legendsの三軍勢との制度継承・本編全体での地位は不明。"
+    },
+    {
+      "id": "reinforced_deepslate_main",
+      "label": "強化された深層岩",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "2024-12-20公式記事：古代都市建設者の製法は失われたと説明。ダイヤと深層岩・火山活動という筆者の推測は未確定。提供26.3/26.4-s10の中央3NBT各55配置（生成後数とは別）、空loot。中央枠の実動作未証明。"
+    },
+    {
+      "id": "end_portal_frame_main",
+      "label": "エンドポータルフレーム",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "2021-12-02公式記事：地下要塞ポータル室に自然生成。通常サバイバル回収・製造不能。現行のエンダーアイによる起動と古代の製造方法は別。提供2JARにブロックloot定義なし。"
     }
   ],
   "edges": [
@@ -21733,6 +21759,33 @@
       "hypothesis": false,
       "sourceUrl": "https://www.minecraft.net/en-us/article/ender-pearl",
       "researchSection": "clean253 地下要塞・エンド文明史"
+    },
+    {
+      "id": "edge_clean254_rd_city",
+      "source": "ancient_main",
+      "target": "reinforced_deepslate_main",
+      "label": "建設者の製法は失われた（公式記事）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/reinforced-deepslate",
+      "researchSection": "clean254 オーパーツ台帳"
+    },
+    {
+      "id": "edge_clean254_frame_stronghold",
+      "source": "stronghold",
+      "target": "end_portal_frame_main",
+      "label": "ポータル室の構成材（公式）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/block-week--end-portal-frame",
+      "researchSection": "clean254 オーパーツ台帳"
+    },
+    {
+      "id": "edge_clean254_frame_eye",
+      "source": "ender_eye",
+      "target": "end_portal_frame_main",
+      "label": "アイを装着して起動（現行仕様）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/block-week--end-portal-frame",
+      "researchSection": "clean254 オーパーツ台帳"
     }
   ],
   "researchSupplement": "clean229（本編v6.40の選択反映。全面同期ではない）",
