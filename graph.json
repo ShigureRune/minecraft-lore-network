@@ -1,6 +1,6 @@
 {
-  "version": "2.63",
-  "loreVersion": "6.56",
+  "version": "2.64",
+  "loreVersion": "6.57",
   "nodes": [
     {
       "id": "soul",
@@ -4058,7 +4058,7 @@
         "E"
       ],
       "origin": "",
-      "originNote": "本編の移動アイテム、エンダーアイの材料。洋館偽ポータル部屋に固定2個、16w39aからとのWiki履歴。入手経路・イリジャーによる使用は未確認。 / 転移時の精神・身体負荷説は暫定。26.3原JARは転移後の固定ダメージを示すが世界内原因を明示しない。"
+      "originNote": "本編の移動アイテム、エンダーアイの材料。洋館偽ポータル部屋に固定2個、16w39aからとのWiki履歴。入手経路・イリジャーによる使用は未確認。 / 転移時の精神・身体負荷説は暫定。26.3原JARは転移後の固定ダメージを示すが世界内原因を明示しない。 2024-07-04公式Stronghold記事はエンド由来と説明。現行の入手経路はドロップ・交易・遺構戦利品。初回次元接触時の供給源・移住時期・種族起源は未確定。"
     },
     {
       "id": "camp_former_users",
@@ -21697,6 +21697,42 @@
       "hypothesis": false,
       "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-legends-return-piglins",
       "researchSection": "clean252 ピグリン文明史・小説層"
+    },
+    {
+      "id": "edge_clean253_pearl_0",
+      "source": "end",
+      "target": "ender_pearl_main",
+      "label": "パールの由来はエンド（公式記事）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/stronghold",
+      "researchSection": "clean253 地下要塞・エンド文明史"
+    },
+    {
+      "id": "edge_clean253_pearl_1",
+      "source": "enderman",
+      "target": "ender_pearl_main",
+      "label": "現行のドロップによる供給（公式）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/ender-pearl",
+      "researchSection": "clean253 地下要塞・エンド文明史"
+    },
+    {
+      "id": "edge_clean253_pearl_2",
+      "source": "villagers",
+      "target": "ender_pearl_main",
+      "label": "聖職者との交易による入手（現行・公式）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/ender-pearl",
+      "researchSection": "clean253 地下要塞・エンド文明史"
+    },
+    {
+      "id": "edge_clean253_pearl_3",
+      "source": "piglin",
+      "target": "ender_pearl_main",
+      "label": "ピグリンとの物々交換による入手（現行・公式）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/ender-pearl",
+      "researchSection": "clean253 地下要塞・エンド文明史"
     }
   ],
   "researchSupplement": "clean229（本編v6.40の選択反映。全面同期ではない）",
