@@ -1,6 +1,6 @@
 {
-  "version": "2.57",
-  "loreVersion": "6.38",
+  "version": "2.58",
+  "loreVersion": "6.39",
   "nodes": [
     {
       "id": "soul",
@@ -1045,7 +1045,7 @@
         "N"
       ],
       "origin": "",
-      "originNote": ""
+      "originNote": " / clean228: 26.3・26.4-s10の醸造30 JSON一致、9効果系統＋濃厚なポーション、天然生成開始基質3種。魂との同一性未証明。"
     },
     {
       "id": "amethyst",
@@ -9438,6 +9438,47 @@
       ],
       "origin": "",
       "originNote": "提供Java 1.21.8・26.3・26.4-s10のレシピ、タグ一致。鉄3種・金1種。銅レール名資産なし。"
+    },
+    {
+      "id": "glowstone_brewing_selectivity_20261203",
+      "label": "グロウストーンの選択的醸造変換",
+      "color": "#947453",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N"
+      ],
+      "origin": "",
+      "originNote": "26.3/26.4-s10: ダスト使用30レシピ（通常・スプラッシュ・残留各10）。9強化系統と水→濃厚なポーション。亀使いは400tick維持。万能増幅・保存則は未証明。"
+    },
+    {
+      "id": "glowstone_geology_20261203",
+      "label": "グロウストーンの天然生成基質",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "26系の開始位置は空気、直上はネザーラック・玄武岩・ブラックストーン。random_neighbor_spread、1500試行、上下オフセット-11〜0。試行数は生成個数ではない。自然史は未証明。"
+    },
+    {
+      "id": "glowstone_role_partition_20261203",
+      "label": "H31 グロウストーンの機能別資源モデル（仮）",
+      "color": "#7945a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N"
+      ],
+      "origin": "",
+      "originNote": "H31追補：選択的効果変換・装置充填・発光を分離。H36と比較するが共通エネルギー実体・魂・化学組成は未証明。"
     }
   ],
   "edges": [
@@ -21369,9 +21410,90 @@
       "label": "本編の物資輸送との機能比較",
       "hypothesis": false,
       "researchSection": "clean227 / 本編v6.38"
+    },
+    {
+      "id": "edge_clean228_1",
+      "source": "glowstone",
+      "target": "glowstone_geology_20261203",
+      "label": "26系の生成開始条件・集塊拡張",
+      "hypothesis": false,
+      "researchSection": "clean228 / 本編v6.39"
+    },
+    {
+      "id": "edge_clean228_2",
+      "source": "basalt",
+      "target": "glowstone_geology_20261203",
+      "label": "生成開始点の直上基質の一つ",
+      "hypothesis": false,
+      "researchSection": "clean228 / 本編v6.39"
+    },
+    {
+      "id": "edge_clean228_3",
+      "source": "soul_soil",
+      "target": "glowstone_geology_20261203",
+      "label": "開始点の直上基質に含まれない",
+      "hypothesis": false,
+      "researchSection": "clean228 / 本編v6.39"
+    },
+    {
+      "id": "edge_clean228_4",
+      "source": "glowstone",
+      "target": "glowstone_brewing_selectivity_20261203",
+      "label": "26系の選択的レシピ30件",
+      "hypothesis": false,
+      "researchSection": "clean228 / 本編v6.39"
+    },
+    {
+      "id": "edge_clean228_5",
+      "source": "glowstone_brewing_selectivity_20261203",
+      "target": "regeneration_potion_main",
+      "label": "通常900tick・強化450tick（26系）",
+      "hypothesis": false,
+      "researchSection": "clean228 / 本編v6.39"
+    },
+    {
+      "id": "edge_clean228_6",
+      "source": "glowstone_brewing_selectivity_20261203",
+      "target": "turtle_master_main",
+      "label": "強化後も400tick、両効果の強度変更",
+      "hypothesis": false,
+      "researchSection": "clean228 / 本編v6.39"
+    },
+    {
+      "id": "edge_clean228_7",
+      "source": "glowstone_brewing_selectivity_20261203",
+      "target": "redstone_potions",
+      "label": "強度変更と持続時間変更を比較",
+      "hypothesis": false,
+      "researchSection": "clean228 / 本編v6.39",
+      "sourceUrl": "https://www.minecraft.net/ja-jp/article/ten-rare-recipes"
+    },
+    {
+      "id": "edge_clean228_8",
+      "source": "glowstone_role_partition_20261203",
+      "target": "glowstone_brewing_selectivity_20261203",
+      "label": "効果変換を担う資源候補",
+      "hypothesis": true,
+      "researchSection": "clean228 / 本編v6.39"
+    },
+    {
+      "id": "edge_clean228_9",
+      "source": "glowstone_role_partition_20261203",
+      "target": "anchor_charge_state",
+      "label": "装置の充填資源との機能比較",
+      "hypothesis": true,
+      "researchSection": "clean228 / 本編v6.39"
+    },
+    {
+      "id": "edge_clean228_10",
+      "source": "glowstone_role_partition_20261203",
+      "target": "h36_geology_cycle_20261203",
+      "label": "発光・変換・貯蔵の機能別比較（同一物質未証明）",
+      "hypothesis": true,
+      "researchSection": "clean228 / 本編v6.39"
     }
   ],
-  "researchSupplement": "clean227（本編v6.38の選択反映。全面同期ではない）",
+  "researchSupplement": "clean228（本編v6.39の選択反映。全面同期ではない）",
   "advancementIndex": {
     "source": "Java 26.4-snapshot-10 original JAR",
     "baseline": "26.3",
