@@ -1,6 +1,6 @@
 {
-  "version": "2.62",
-  "loreVersion": "6.55",
+  "version": "2.63",
+  "loreVersion": "6.56",
   "nodes": [
     {
       "id": "soul",
@@ -9553,6 +9553,32 @@
       ],
       "origin": "",
       "originNote": "2024-12-27公式記事はイリジャーの指揮系統と上級指揮官としての襲撃隊長を記述。最高評議会との制度的継承は不明。"
+    },
+    {
+      "id": "kritten_novel",
+      "label": "Kritten（公式小説）",
+      "color": "#87551c",
+      "media": [
+        "N"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "Return of the Piglinsのピグリン顧問。出版社紹介では複数の有力者に助言してきた。集団の新しい土地を求める。小説内の記述であり本編の全社会には一般化しない。"
+    },
+    {
+      "id": "great_bungus_novel",
+      "label": "Great Bungus（公式小説）",
+      "color": "#87551c",
+      "media": [
+        "N"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "Return of the Piglinsに登場する有力なピグリン。Krittenが顧問を務める。Legendsの三軍勢との制度継承・本編全体での地位は不明。"
     }
   ],
   "edges": [
@@ -21644,6 +21670,33 @@
       "hypothesis": true,
       "sourceUrl": "https://www.minecraft.net/en-us/article/ominous-bottle",
       "researchSection": "clean251 イリジャー文明史"
+    },
+    {
+      "id": "edge_clean252_novel_kritten",
+      "source": "return_piglins",
+      "target": "kritten_novel",
+      "label": "登場人物・土地を求める（公式紹介）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-legends-return-piglins",
+      "researchSection": "clean252 ピグリン文明史・小説層"
+    },
+    {
+      "id": "edge_clean252_novel_bungus",
+      "source": "return_piglins",
+      "target": "great_bungus_novel",
+      "label": "有力なピグリン（出版社紹介）",
+      "hypothesis": false,
+      "sourceUrl": "https://penguinrandomhousehighereducation.com/book/?isbn=9780593393765",
+      "researchSection": "clean252 ピグリン文明史・小説層"
+    },
+    {
+      "id": "edge_clean252_kritten_bungus",
+      "source": "kritten_novel",
+      "target": "great_bungus_novel",
+      "label": "顧問を務める（公式紹介・小説内）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/minecraft-legends-return-piglins",
+      "researchSection": "clean252 ピグリン文明史・小説層"
     }
   ],
   "researchSupplement": "clean229（本編v6.40の選択反映。全面同期ではない）",
