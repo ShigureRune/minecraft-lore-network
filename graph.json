@@ -1,6 +1,6 @@
 {
-  "version": "2.59",
-  "loreVersion": "6.40",
+  "version": "2.60",
+  "loreVersion": "6.53",
   "nodes": [
     {
       "id": "soul",
@@ -9492,6 +9492,32 @@
       ],
       "origin": "",
       "originNote": "1.21.8と26系の静的比較：孤立した初期1ブロックから、面隣接する既存グロウストーンがちょうど1個の場合のみ追加。単独集塊の隣接グラフは木。理想化500回試行（Python乱数、実機ではない）平均28.834ブロック、平均深さ3.352。複数集塊・障害物・実機は未検証。"
+    },
+    {
+      "id": "sunken_adventurers_d",
+      "label": "倒れた冒険者（Dungeons）",
+      "color": "#87551c",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "公式記事では水没スケルトンの由来を倒れた冒険者と説明。神殿の建設者・旧住民かは不明。"
+    },
+    {
+      "id": "sunken_skeleton_d",
+      "label": "Sunken Skeleton（Dungeons）",
+      "color": "#287449",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "倒れた冒険者に由来するアンデッド。蘇生した主体・時期・元住民との同一性は不明。"
     }
   ],
   "edges": [
@@ -21529,6 +21555,24 @@
       "label": "3版で両配置定義を共有。実生成頻度は母岩・地形に依存",
       "hypothesis": false,
       "researchSection": "clean229 / 本編v6.40"
+    },
+    {
+      "id": "edge_clean249_adventurer_sunken",
+      "source": "sunken_adventurers_d",
+      "target": "sunken_skeleton_d",
+      "label": "由来（公式説明）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/abyssal-monument",
+      "researchSection": "clean249 海洋文明史"
+    },
+    {
+      "id": "edge_clean249_abyssal_sunken",
+      "source": "abyssal_monument",
+      "target": "sunken_skeleton_d",
+      "label": "神殿で出現（公式）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/abyssal-monument",
+      "researchSection": "clean249 海洋文明史"
     }
   ],
   "researchSupplement": "clean229（本編v6.40の選択反映。全面同期ではない）",
