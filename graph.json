@@ -1,5 +1,5 @@
 {
-  "version": "2.51",
+  "version": "2.52",
   "loreVersion": "6.14",
   "nodes": [
     {
@@ -7425,6 +7425,264 @@
       ],
       "origin": "",
       "originNote": "clean203 N021：Entity.setCustomNameは名前データを設定する。名称の一意性、名前だけによる通常永続化、魂への作用は未証明。"
+    },
+    {
+      "id": "wellhouse_legends",
+      "label": "ウェルハウス",
+      "color": "#475569",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "clean212 N079・機能接続を検討"
+    },
+    {
+      "id": "village_fountain_legends",
+      "label": "村の噴水（Legends）",
+      "color": "#475569",
+      "media": [
+        "L"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "clean212 N079・供給関係は資料照合、継承は未証明"
+    },
+    {
+      "id": "end_return_spawn_reference",
+      "label": "エンド帰還時の復活位置参照",
+      "color": "#7945a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "clean212・実装比較"
+    },
+    {
+      "id": "mineral_summon_resource_roles_n091",
+      "label": "N091 召喚資源の役割分離（仮）",
+      "color": "#1859a0",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean213・ラピスとXPの共通原理は未証明"
+    },
+    {
+      "id": "ore_xp_operation_n091",
+      "label": "採掘・製錬XPの処理別発生",
+      "color": "#1859a0",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N"
+      ],
+      "origin": "",
+      "originNote": "clean213・機能比較"
+    },
+    {
+      "id": "humbler_behemoth_d2",
+      "label": "Humbler Behemoth（二次資料）",
+      "color": "#287449",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "clean214・発売前資料、古代都市への侵入未証明"
+    },
+    {
+      "id": "humbler_ancient_incursion_hypothesis",
+      "label": "N096 ハンブラー侵入・Singer防衛説（仮）",
+      "color": "#b44436",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean214・侵入、古代の防衛とも未証明"
+    },
+    {
+      "id": "healthy_sculk_d2_candidate",
+      "label": "健康なスカルク（II・資料候補）",
+      "color": "#287449",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "clean215・二次資料、原資産未照合"
+    },
+    {
+      "id": "sculk_disease_d2_candidate",
+      "label": "スカルクの病気（II・二次資料）",
+      "color": "#b44436",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "clean215・病気と本編汚染の同一性未証明"
+    },
+    {
+      "id": "singer_infection_n097",
+      "label": "N097 Singer感染・スカルク化説（仮）",
+      "color": "#b44436",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean215・変質前後の同一性・感染源は未証明"
+    },
+    {
+      "id": "monarch_d2",
+      "label": "モナーク（Monarch）",
+      "color": "#287449",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "clean217・公開二次資料、原モデル未検証"
+    },
+    {
+      "id": "monarch_echo_d2",
+      "label": "モナークエコー（Monarch Echo）",
+      "color": "#7945a5",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "clean217・公開二次資料、個別ドロップ条件未検証"
+    },
+    {
+      "id": "wrath_sculkers_d2",
+      "label": "Wrath of the Sculkers（II・二次資料）",
+      "color": "#b44436",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "S"
+      ],
+      "origin": "",
+      "originNote": "clean217・イコル採取とチューナー捕獲を含むとされるクエスト、古代事件と別"
+    },
+    {
+      "id": "monarch_incursion_n098",
+      "label": "N098 モナーク侵入説（仮）",
+      "color": "#b44436",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean217・古代都市への越境・侵入未証明"
+    },
+    {
+      "id": "echo_crystallization_n099",
+      "label": "N099 魂残響結晶化説（仮）",
+      "color": "#1859a0",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean217・生成機構未証明、エコー専用起源は不支持"
+    },
+    {
+      "id": "echo_shard_multi_source_d2",
+      "label": "残響のかけらの複数供給元（II・二次資料）",
+      "color": "#1859a0",
+      "media": [
+        "D2"
+      ],
+      "dimensions": [
+        "O",
+        "S"
+      ],
+      "origin": "",
+      "originNote": "clean217・ボスや魂汚染モブの戦利品一覧、原データ未照合"
+    },
+    {
+      "id": "echo_shard_loot_audit_263",
+      "label": "残響のかけら抽選（26.3 / 26.4 snap10）",
+      "color": "#1859a0",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "clean217・実JAR、重み4維持、総重み84→87、通常古代都市チェスト約30.40%→29.52%"
+    },
+    {
+      "id": "sift_resource_disturbance_n098",
+      "label": "資源採取によるシフト生態系攪乱説（仮）",
+      "color": "#b44436",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean217・過去の古代文明に適用する類推"
+    },
+    {
+      "id": "fungal_substrate_n076",
+      "label": "N076 菌類の基質占有・繁殖環境形成説（仮）",
+      "color": "#287449",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean211・菌類の地表占有、生態系支配全般は未証明"
+    },
+    {
+      "id": "fungal_humbler_n078",
+      "label": "N078 ハンブラー由来菌類生態系説（仮）",
+      "color": "#287449",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean216候補台帳・宿主や死骸との同一性未検証"
+    },
+    {
+      "id": "biomaterial_industry_n053",
+      "label": "N053 イリジャーの生体素材工業化説（仮）",
+      "color": "#87551c",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean210・採掘と用途を検討、量産・加工工程未証明"
+    },
+    {
+      "id": "well_connection_n079",
+      "label": "N079 運命の泉の空間接続説（仮）",
+      "color": "#7945a5",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean212・遠隔施設の機能接続、転移経路・媒体未証明"
+    },
+    {
+      "id": "zombie_information_policy_n207",
+      "label": "ゾンビ化の選択的情報保存説（仮）",
+      "color": "#7945a5",
+      "media": [],
+      "dimensions": [],
+      "origin": "",
+      "originNote": "clean207・番号未割当、同一性や世界内の機構は未証明"
     }
   ],
   "edges": [
@@ -17487,6 +17745,420 @@
       "label": "名称登録と情報保持の比較。共通する世界内技術は未証明",
       "hypothesis": true,
       "researchSection": "clean203 N021（26.3原JAR静的解析・26.4-snapshot-10比較）"
+    },
+    {
+      "id": "edge_c217_001",
+      "source": "well",
+      "target": "wellhouse_legends",
+      "label": "N079 資料上の施設間接続（要原典照合）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_002",
+      "source": "well",
+      "target": "village_fountain_legends",
+      "label": "N079 水の供給関係（資料候補）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_003",
+      "source": "end_return_spawn_reference",
+      "target": "player_respawn_record",
+      "label": "復活位置参照の機能比較",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_004",
+      "source": "wellhouse_legends",
+      "target": "end_return_spawn_reference",
+      "label": "N079 遠隔参照の機能比較",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_005",
+      "source": "lapis_main_legends",
+      "target": "mineral_summon_resource_roles_n091",
+      "label": "N091 召喚資源としての利用",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_006",
+      "source": "spawner",
+      "target": "mineral_summon_resource_roles_n091",
+      "label": "N091 召喚資源消費",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_007",
+      "source": "enchant",
+      "target": "ore_xp_operation_n091",
+      "label": "N091 XP利用との比較",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_008",
+      "source": "ore_xp_operation_n091",
+      "target": "mineral_summon_resource_roles_n091",
+      "label": "N091 共通原理未証明",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_009",
+      "source": "dlc_singer_chorus",
+      "target": "humbler_behemoth_d2",
+      "label": "N096 休眠へ導くとされる（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_010",
+      "source": "humbler_ancient_incursion_hypothesis",
+      "target": "ancient_city_center",
+      "label": "N096 侵入経路候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_011",
+      "source": "humbler_ancient_incursion_hypothesis",
+      "target": "singer",
+      "label": "N096 防衛役候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_012",
+      "source": "humbler_ancient_incursion_hypothesis",
+      "target": "humbler_imago",
+      "label": "N096 通過候補個体",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_013",
+      "source": "sculk_disease_d2_candidate",
+      "target": "sift",
+      "label": "N097 発生地とされる（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_014",
+      "source": "sculk_disease_d2_candidate",
+      "target": "sculk",
+      "label": "N097 汚染型との関連候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_015",
+      "source": "healthy_sculk_d2_candidate",
+      "target": "sculk_disease_d2_candidate",
+      "label": "N097 健康型との比較",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_016",
+      "source": "singer_infection_n097",
+      "target": "singer",
+      "label": "N097 変質前候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_017",
+      "source": "singer_infection_n097",
+      "target": "warden",
+      "label": "N097 変質後候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_018",
+      "source": "singer_infection_n097",
+      "target": "sculk_disease_d2_candidate",
+      "label": "N097 原因候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_019",
+      "source": "monarch_d2",
+      "target": "monarch_echo_d2",
+      "label": "二次資料上の霊的複製（原資産未照合）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_020",
+      "source": "monarch_d2",
+      "target": "sculker",
+      "label": "スカルカーとの関連（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_021",
+      "source": "wrath_sculkers_d2",
+      "target": "monarch_d2",
+      "label": "クエストでの関連（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_022",
+      "source": "wrath_sculkers_d2",
+      "target": "ichor_liquid",
+      "label": "イコル採取（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_023",
+      "source": "wrath_sculkers_d2",
+      "target": "tuner_d2",
+      "label": "捕獲との関係（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_024",
+      "source": "wrath_sculkers_d2",
+      "target": "illagers",
+      "label": "資源干渉の主体（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_025",
+      "source": "monarch_incursion_n098",
+      "target": "monarch_d2",
+      "label": "N098 侵入候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_026",
+      "source": "monarch_incursion_n098",
+      "target": "ancient_city_center",
+      "label": "N098 侵入経路候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_027",
+      "source": "monarch_incursion_n098",
+      "target": "humbler_ancient_incursion_hypothesis",
+      "label": "N096/N098 競合仮説",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_028",
+      "source": "monarch_incursion_n098",
+      "target": "singer",
+      "label": "N098 防衛役候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_029",
+      "source": "monarch_incursion_n098",
+      "target": "sift_resource_disturbance_n098",
+      "label": "N098 敵対化の原因候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_030",
+      "source": "sift_resource_disturbance_n098",
+      "target": "ichor_liquid",
+      "label": "N098 資源採取候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_031",
+      "source": "sift_resource_disturbance_n098",
+      "target": "wrath_sculkers_d2",
+      "label": "N098 別事件からの類推",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_032",
+      "source": "sift_resource_disturbance_n098",
+      "target": "builders",
+      "label": "N098 古代文明への適用は未証明",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_033",
+      "source": "monarch_echo_d2",
+      "target": "echo_shard_d",
+      "label": "N099 戦利品一覧（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_034",
+      "source": "echo_shard_multi_source_d2",
+      "target": "echo_shard_d",
+      "label": "N099 複数供給元（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_035",
+      "source": "echo_shard_multi_source_d2",
+      "target": "corruption",
+      "label": "N099 魂汚染モブとの関連（二次資料）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_036",
+      "source": "echo_crystallization_n099",
+      "target": "monarch_echo_d2",
+      "label": "N099 発生現象候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_037",
+      "source": "echo_crystallization_n099",
+      "target": "echo_shard_multi_source_d2",
+      "label": "N099 単一起源に対する競合証拠",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_038",
+      "source": "echo_crystallization_n099",
+      "target": "soul",
+      "label": "N099 物質化の仮説",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_039",
+      "source": "echo_crystallization_n099",
+      "target": "recovery_compass",
+      "label": "N099 死亡位置情報との機能比較",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_040",
+      "source": "echo_crystallization_n099",
+      "target": "echo_shard_m",
+      "label": "N099 本編の生成機構は未証明",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_041",
+      "source": "echo_shard_loot_audit_263",
+      "target": "echo_shard_m",
+      "label": "実JAR：抽選重み4を維持",
+      "hypothesis": false
+    },
+    {
+      "id": "edge_c217_042",
+      "source": "echo_shard_loot_audit_263",
+      "target": "sculk_chiseled",
+      "label": "実JAR：追加項目により総重み84→87",
+      "hypothesis": false
+    },
+    {
+      "id": "edge_c217_043",
+      "source": "echo_shard_loot_audit_263",
+      "target": "ancient_city_center",
+      "label": "古代都市のチェスト抽選（中央建築との固有関係は未証明）",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_044",
+      "source": "echo_shard_loot_audit_263",
+      "target": "warden",
+      "label": "実JAR：欠片ドロップなし",
+      "hypothesis": false
+    },
+    {
+      "id": "edge_c217_045",
+      "source": "fungal_substrate_n076",
+      "target": "mycelium",
+      "label": "N076 基質利用",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_046",
+      "source": "fungal_substrate_n076",
+      "target": "fungal_network",
+      "label": "N076 資源占有モデル",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_047",
+      "source": "fungal_substrate_n076",
+      "target": "fungal_sporefields",
+      "label": "N076 異次元環境との比較",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_048",
+      "source": "fungal_humbler_n078",
+      "target": "humbler_huskland",
+      "label": "N078 生息環境候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_049",
+      "source": "fungal_humbler_n078",
+      "target": "fungal_sporefields",
+      "label": "N078 菌類生態系候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_050",
+      "source": "fungal_humbler_n078",
+      "target": "fungal_substrate_n076",
+      "label": "N076/N078 仮説接続",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_051",
+      "source": "biomaterial_industry_n053",
+      "target": "illagers",
+      "label": "N053 加工主体候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_052",
+      "source": "biomaterial_industry_n053",
+      "target": "humbler_carapace",
+      "label": "N053 生体素材候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_053",
+      "source": "biomaterial_industry_n053",
+      "target": "ichor_liquid",
+      "label": "N053 資源利用候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_054",
+      "source": "well_connection_n079",
+      "target": "well",
+      "label": "N079 接続元",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_055",
+      "source": "well_connection_n079",
+      "target": "wellhouse_legends",
+      "label": "N079 接続先候補",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_056",
+      "source": "well_connection_n079",
+      "target": "end_return_spawn_reference",
+      "label": "N079 比較対象",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_057",
+      "source": "zombie_information_policy_n207",
+      "target": "zombie_villager_conversion",
+      "label": "情報継承の比較",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_058",
+      "source": "zombie_information_policy_n207",
+      "target": "villager_conversion_records",
+      "label": "選択的状態保存の比較",
+      "hypothesis": true
+    },
+    {
+      "id": "edge_c217_059",
+      "source": "zombie_information_policy_n207",
+      "target": "player_respawn_record",
+      "label": "別機構との比較",
+      "hypothesis": true
     }
-  ]
+  ],
+  "researchSupplement": "clean217（本編6.29の選択反映、全面同期ではない）"
 }
