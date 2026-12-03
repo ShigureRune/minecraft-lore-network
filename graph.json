@@ -1,6 +1,6 @@
 {
-  "version": "2.66",
-  "loreVersion": "6.59",
+  "version": "2.67",
+  "loreVersion": "6.60",
   "nodes": [
     {
       "id": "soul",
@@ -681,7 +681,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": ""
+      "originNote": " clean256：CarvedPumpkinBlockでは雪・鉄・銅の生成理由TRIGGERED。村の自然生成は別経路。"
     },
     {
       "id": "knowledge",
@@ -1085,7 +1085,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": ""
+      "originNote": " clean256：複製は音楽によるダンス・duplicates_allaysタグ（アメジストの欠片）・複製可否の条件を確認。新規生成と人格複製を区別。"
     },
     {
       "id": "vex",
@@ -1098,7 +1098,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": ""
+      "originNote": " clean256：エヴォーカーによるMOB_SUMMONED生成とアレイのBREEDING複製は異なる。両種の変換・共通起源は未証明。"
     },
     {
       "id": "wisp",
@@ -6237,7 +6237,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": "§15.266：召喚者・基準座標・寿命を別々に保存。"
+      "originNote": "§15.266：召喚者・基準座標・寿命を別々に保存。 clean256：600〜2380tickの初期値は消滅時刻ではなく、0以下で20tickに再設定しstarveダメージ1を処理。召喚者・基準位置・制限時間は別フィールド。魂の消耗は未証明。"
     },
     {
       "id": "chorus_flower_main",
@@ -9633,6 +9633,32 @@
       ],
       "origin": "",
       "originNote": "clean255：提供2版のBlocks登録値は硬度−1・爆発耐性3600000。エンドポータルフレームと同値だが同素材とは限らない。"
+    },
+    {
+      "id": "allay_duplication_lifecycle_main",
+      "label": "アレイの複製・生成後の状態",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "clean256：提供2版ではBREEDINGで新規個体を生成、新個体の永続化、親子双方に6000tickの複製休止。選択メソッドは親の収納・配送先を明示コピーしない。全間接処理・世界内人格は未証明。"
+    },
+    {
+      "id": "soul_lantern_artifact_d",
+      "label": "ソウルランタン（Dungeonsのアーティファクト）",
+      "color": "#7945a5",
+      "media": [
+        "D"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "2020年9月公式開発ブログ：魂を消費して遠距離攻撃をする存在を召喚。既存研究の相関図補完。魂がその存在の人格・肉体に変化することは未証明。本編の照明用ソウルランタンとは別。"
     }
   ],
   "edges": [
@@ -21838,6 +21864,23 @@
       "label": "硬度・爆発耐性50/50が一致（原JAR）",
       "hypothesis": false,
       "researchSection": "clean255 提供Java26.3/26.4-s10原JAR・資産/登録値比較（実材質未証明）"
+    },
+    {
+      "id": "edge_clean256_allay_lifecycle",
+      "source": "allay",
+      "target": "allay_duplication_lifecycle_main",
+      "label": "新個体生成・双方6000tick休止（提供2JAR）",
+      "hypothesis": false,
+      "researchSection": "clean256 原JAR静的比較"
+    },
+    {
+      "id": "edge_clean256_lantern_soul",
+      "source": "soul",
+      "target": "soul_lantern_artifact_d",
+      "label": "魂消費で召喚（公式開発ブログ）",
+      "hypothesis": false,
+      "sourceUrl": "https://www.minecraft.net/en-us/article/dungeons-september-dev-blog",
+      "researchSection": "clean256 既存研究の相関図補完"
     }
   ],
   "researchSupplement": "clean229（本編v6.40の選択反映。全面同期ではない）",
