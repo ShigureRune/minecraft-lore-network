@@ -1,0 +1,3 @@
+# Graph v2.54 / site v0.10.1
+
+Replace indented advancement dialog with full-screen horizontally branching icon tree, category tabs, scroll/pan, zoom and docked selection details. Preserve all 715 nodes / 1418 edges and two-way graph links. Icon item IDs and task/goal/challenge frames checked against both supplied Java JARs. Some block/entity icons use texture approximations or fallback symbols. Version-specific public asset mirror primary, official asset index fallback, local JSON fallback. Japanese title/description key coverage checked: 26.3 126/126, 26.4-snapshot-10 127/127. No copied locale strings bundled. Browser/device runtime not tested here.
