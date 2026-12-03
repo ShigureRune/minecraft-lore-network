@@ -1,6 +1,6 @@
 {
-  "version": "2.55",
-  "loreVersion": "6.14",
+  "version": "2.56",
+  "loreVersion": "6.37",
   "nodes": [
     {
       "id": "soul",
@@ -2923,7 +2923,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": "公式記事は絶滅した大型生物の痕跡と説明。頭蓋骨・背骨型。"
+      "originNote": "公式記事は絶滅した大型生物の痕跡と説明。頭蓋骨・背骨型。 / clean222: 骨格・鉱石用8型。spine_3の鉱石用テンプレートには骨格にない7座標。化学過程は不明。"
     },
     {
       "id": "nether_fossil",
@@ -2936,7 +2936,7 @@
         "N"
       ],
       "origin": "",
-      "originNote": "ソウルサンドの谷に生成。公式記事はかつての巨大生物と豊かな生態系を推測。"
+      "originNote": "ソウルサンドの谷に生成。公式記事はかつての巨大生物と豊かな生態系を推測。 / clean222: 提供3版の14型固定NBTを比較、骨と空気のみ。乾燥ガストは別配置処理。"
     },
     {
       "id": "prehistoric_giants",
@@ -4458,10 +4458,11 @@
         "M"
       ],
       "dimensions": [
-        "O"
+        "O",
+        "N"
       ],
       "origin": "",
-      "originNote": "夜間合同査読 v4.08 §15.140、M班最終MD。報告時の版・出典確認範囲に限定。世界内年代・同一文明・実機未確認。"
+      "originNote": "夜間合同査読 v4.08 §15.140、M班最終MD。報告時の版・出典確認範囲に限定。世界内年代・同一文明・実機未確認。 / clean223: 自然生成4機構と青氷＋ソウルソイルによる液体反応を区別。自然生成から古代寒冷環境を断定不可。"
     },
     {
       "id": "terracotta",
@@ -6922,7 +6923,7 @@
         "N"
       ],
       "origin": "",
-      "originNote": "本編。魂の炎・ウィザー・魂の速度の共通タグと、焚き火の戦利品を既存原JAR研究で確認。灰による砂の変質は既存公式記事の記録。"
+      "originNote": "本編。魂の炎・ウィザー・魂の速度の共通タグと、焚き火の戦利品を既存原JAR研究で確認。灰による砂の変質は既存公式記事の記録。 / clean224: 原JARの砂/土の直接参照タグ・レシピ差。土限定の歪んだ根・菌類・ネザースプラウト支持、砂限定の気泡柱・ウォート・乾燥ガスト材料。間接条件と実機は未検証。"
     },
     {
       "id": "sift_natural_soulshale",
@@ -9312,6 +9313,90 @@
       ],
       "origin": "Java 26.3 / 26.4-snapshot-10",
       "originNote": "NetherFossilPiece.placeDriedGhast：0.5未満の乱数判定後、化石範囲の底面の候補が空気で処理範囲内なら配置。実出現率・生物学的関係ではない。"
+    },
+    {
+      "id": "basalt_liquid_reaction_20261203",
+      "label": "青氷・ソウルソイルの玄武岩生成反応",
+      "color": "#947453",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N"
+      ],
+      "origin": "",
+      "originNote": "clean223: 26.3 LiquidBlockで溶岩位置を玄武岩へ置換。土・青氷の消費処理なし。自然生成と別機構、化学触媒は未証明。"
+    },
+    {
+      "id": "amethyst_geode_shell_20261203",
+      "label": "アメジスト晶洞の三層構造",
+      "color": "#947453",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "提供3版: 滑らかな玄武岩・方解石・アメジスト。精錬レシピと自然史は区別。"
+    },
+    {
+      "id": "soul_soil_vegetation_20261203",
+      "label": "砂・土の植生適性差",
+      "color": "#287449",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "N"
+      ],
+      "origin": "",
+      "originNote": "clean224: 26系直接タグ比較。砂はウォート、土は歪んだ菌類・根・スプラウト。間接条件・成長実機は未検証。"
+    },
+    {
+      "id": "soul_sand_bubbles_20261203",
+      "label": "ソウルサンドの上昇気泡柱",
+      "color": "#007c83",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N"
+      ],
+      "origin": "",
+      "originNote": "clean224: 26系 enables_bubble_column_push_up の直接列挙は砂のみ。魂の放出や化学組成は未証明。"
+    },
+    {
+      "id": "h36_geology_cycle_20261203",
+      "label": "H36 魂資源・地質循環モデル（仮）",
+      "color": "#7945a5",
+      "media": [
+        "M",
+        "D",
+        "D2"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "S"
+      ],
+      "origin": "",
+      "originNote": "clean225: 基質・可動資源・生体情報・状態を分離した比較仮説。現実の放射性物質・放射性崩壊と同一ではない。イコルのネザー存在・固結は未証明。"
+    },
+    {
+      "id": "sculk_charge_decay_20261203",
+      "label": "スカルクのチャージ減衰と地形変換",
+      "color": "#7945a5",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O"
+      ],
+      "origin": "",
+      "originNote": "clean225: 26.3と26.4-s10のChargeCursor javap一致。条件・乱数により消費・減衰。固体変換と可動チャージを区別。半減期や放射性崩壊は未証明。"
     }
   ],
   "edges": [
@@ -20963,9 +21048,224 @@
       "target": "nether_fossil",
       "label": "巨大生物の遺骸比較（同種性不明）",
       "hypothesis": true
+    },
+    {
+      "id": "edge_clean226_01",
+      "source": "soul_soil",
+      "target": "basalt_liquid_reaction_20261203",
+      "label": "直下の基質条件・消費なし（26.3静的解析）",
+      "hypothesis": false,
+      "researchSection": "本編v6.35 / clean223",
+      "sourceUrl": "https://www.minecraft.net/en-us/article/block-week--soul-soil"
+    },
+    {
+      "id": "edge_clean226_02",
+      "source": "ice_material_main",
+      "target": "basalt_liquid_reaction_20261203",
+      "label": "隣接する青氷が必要",
+      "hypothesis": false,
+      "researchSection": "本編v6.35 / clean223",
+      "sourceUrl": "https://www.minecraft.net/en-us/article/block-week--basalt"
+    },
+    {
+      "id": "edge_clean226_03",
+      "source": "basalt_liquid_reaction_20261203",
+      "target": "basalt",
+      "label": "溶岩を玄武岩へ置換・自然生成と別",
+      "hypothesis": false,
+      "researchSection": "本編v6.35 / clean223",
+      "sourceUrl": "https://www.minecraft.net/en-us/article/block-week--basalt"
+    },
+    {
+      "id": "edge_clean226_04",
+      "source": "basalt",
+      "target": "amethyst_geode_shell_20261203",
+      "label": "滑らかな玄武岩が外殻（3版）",
+      "hypothesis": false,
+      "researchSection": "本編v6.35 / clean223"
+    },
+    {
+      "id": "edge_clean226_05",
+      "source": "amethyst_geode_shell_20261203",
+      "target": "amethyst",
+      "label": "方解石の内側にアメジスト層",
+      "hypothesis": false,
+      "researchSection": "本編v6.35 / clean223"
+    },
+    {
+      "id": "edge_clean226_06",
+      "source": "soul_sand",
+      "target": "soul_soil_vegetation_20261203",
+      "label": "ウォート支持の直接タグ",
+      "hypothesis": false,
+      "researchSection": "本編v6.36 / clean224"
+    },
+    {
+      "id": "edge_clean226_07",
+      "source": "soul_soil",
+      "target": "soul_soil_vegetation_20261203",
+      "label": "歪んだ菌類・根・スプラウト支持の直接タグ",
+      "hypothesis": false,
+      "researchSection": "本編v6.36 / clean224"
+    },
+    {
+      "id": "edge_clean226_08",
+      "source": "soul_soil_vegetation_20261203",
+      "target": "warped_fungus",
+      "label": "土側の支持条件（26系）",
+      "hypothesis": false,
+      "researchSection": "本編v6.36 / clean224"
+    },
+    {
+      "id": "edge_clean226_09",
+      "source": "soul_sand",
+      "target": "soul_sand_bubbles_20261203",
+      "label": "砂限定の上昇気泡柱タグ",
+      "hypothesis": false,
+      "researchSection": "本編v6.36 / clean224",
+      "sourceUrl": "https://www.minecraft.net/en-us/article/block-week--soul-soil"
+    },
+    {
+      "id": "edge_clean226_10",
+      "source": "soul_soil",
+      "target": "soul_sand_bubbles_20261203",
+      "label": "土は気泡柱を作らない（公式）",
+      "hypothesis": false,
+      "researchSection": "本編v6.36 / clean224",
+      "sourceUrl": "https://www.minecraft.net/en-us/article/block-week--soul-soil"
+    },
+    {
+      "id": "edge_clean226_11",
+      "source": "soul_soil",
+      "target": "dried_ghast",
+      "label": "周囲環境音タグ共通・レシピ材料ではない（3版）",
+      "hypothesis": false,
+      "researchSection": "本編v6.36 / clean224"
+    },
+    {
+      "id": "edge_clean226_12",
+      "source": "overworld_fossil",
+      "target": "fossil_minerals",
+      "label": "spine_3の鉱石用NBTに追加7座標（3版）",
+      "hypothesis": false,
+      "researchSection": "本編v6.34 / clean222"
+    },
+    {
+      "id": "edge_clean226_13",
+      "source": "sculk_catalyst",
+      "target": "sculk_charge_decay_20261203",
+      "label": "チャージ移動・距離依存減衰",
+      "hypothesis": false,
+      "researchSection": "本編v6.37 / clean225",
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/6731464524941-Minecraft-Java-Edition-1-19"
+    },
+    {
+      "id": "edge_clean226_14",
+      "source": "sculk_charge_decay_20261203",
+      "target": "sculk",
+      "label": "チャージ消費による地形変換・減衰と残留を区別",
+      "hypothesis": false,
+      "researchSection": "本編v6.37 / clean225",
+      "sourceUrl": "https://feedback.minecraft.net/hc/en-us/articles/6731464524941-Minecraft-Java-Edition-1-19"
+    },
+    {
+      "id": "edge_clean226_15",
+      "source": "h36_geology_cycle_20261203",
+      "target": "soul",
+      "label": "可動資源としての比較",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_16",
+      "source": "h36_geology_cycle_20261203",
+      "target": "soul_sand",
+      "label": "魂系成分を含む堆積基質候補",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_17",
+      "source": "h36_geology_cycle_20261203",
+      "target": "soul_soil",
+      "label": "灰による変質と固定化の比較",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_18",
+      "source": "h36_geology_cycle_20261203",
+      "target": "sift_natural_soulshale",
+      "label": "固結体候補・形成経路未証明",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_19",
+      "source": "h36_geology_cycle_20261203",
+      "target": "ichor_liquid",
+      "label": "流動性資源との比較・同一性未証明",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_20",
+      "source": "h36_geology_cycle_20261203",
+      "target": "ichor_cycle_loss_nether_hyp_20261203",
+      "label": "古代生態系の循環崩壊モデルとの統合",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_21",
+      "source": "h36_geology_cycle_20261203",
+      "target": "sculk_charge_decay_20261203",
+      "label": "可動チャージ減衰と固体残留の類比",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_22",
+      "source": "h36_geology_cycle_20261203",
+      "target": "soulblock",
+      "label": "貯蔵・動力供給の比較",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_23",
+      "source": "h36_geology_cycle_20261203",
+      "target": "corruption",
+      "label": "資源と汚染状態を区別",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_24",
+      "source": "h36_geology_cycle_20261203",
+      "target": "dried_ghast",
+      "label": "生体情報・基質・エネルギー分離モデル",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_25",
+      "source": "h36_geology_cycle_20261203",
+      "target": "ghast_tear",
+      "label": "生体情報を担う可能性・未証明",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
+    },
+    {
+      "id": "edge_clean226_26",
+      "source": "h36_geology_cycle_20261203",
+      "target": "prismarine",
+      "label": "結晶化候補・同一性未証明",
+      "hypothesis": true,
+      "researchSection": "本編v6.37 / clean225"
     }
   ],
-  "researchSupplement": "clean217（本編6.29の選択反映、全面同期ではない）",
+  "researchSupplement": "clean226（本編v6.37からclean222–225の選択反映。v6.15以降の全面同期ではない）",
   "advancementIndex": {
     "source": "Java 26.4-snapshot-10 original JAR",
     "baseline": "26.3",
