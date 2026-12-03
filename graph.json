@@ -1,6 +1,6 @@
 {
-  "version": "2.65",
-  "loreVersion": "6.58",
+  "version": "2.66",
+  "loreVersion": "6.59",
   "nodes": [
     {
       "id": "soul",
@@ -417,7 +417,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": " clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
+      "originNote": " clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。 clean255：通常状態と共通のブロック・状態機構。炎色を魂エネルギーの証拠としない。"
     },
     {
       "id": "storm",
@@ -668,7 +668,7 @@
         "N"
       ],
       "origin": "",
-      "originNote": " clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
+      "originNote": " clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。 clean255：26.3 BaseSpawnerは既定20tick初期、200〜800tick間隔、4試行、近隣6上限、検知16、生成範囲4。実体ロード・追加を行う。世界内の生命生成原理や動力は不明。"
     },
     {
       "id": "golem_main",
@@ -3382,7 +3382,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": "1.21抽出JSON：Guster旗・Bolt鍛冶型。公式記事の旗入手先には食い違い。 clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
+      "originNote": "1.21抽出JSON：Guster旗・Bolt鍛冶型。公式記事の旗入手先には食い違い。 clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。 clean255：両版の硬度・耐性50/50。VaultConfig既定検知4、離脱4.5。Serverは鍵のアイテム/コンポーネント一致と個数・取得履歴を独立に判定。"
     },
     {
       "id": "trial_ominous_vault",
@@ -3395,7 +3395,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": "1.21抽出JSON：Flow旗・Flow鍛冶型。通常より固有報酬抽選率が高い。 clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
+      "originNote": "1.21抽出JSON：Flow旗・Flow鍛冶型。通常より固有報酬抽選率が高い。 clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。 clean255：通常型と共通の照合機構、専用の鍵・loot設定。世界内の認証・動力は不明。"
     },
     {
       "id": "trial_bolt_motif",
@@ -4941,7 +4941,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": "Java1.21公式：新規参加者に応じて難易度・報酬増加、視線判定、通常30分の休止。Wiki検索抜粋ではregistered_playersにUUID集合。 clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。"
+      "originNote": "Java1.21公式：新規参加者に応じて難易度・報酬増加、視線判定、通常30分の休止。Wiki検索抜粋ではregistered_playersにUUID集合。 clean254：26.3/26.4-s10両提供JARの該当ブロックlootは空、通常サバイバルで装置アイテムの回収・製造不可。不吉な変種は独立ブロックIDではない。発明者・製法・世界内年代は不明。 clean255：両版の硬度・耐性50/50。FullConfigの既定検知14、休止36000tick。26.3で実体ロード・追加を確認。"
     },
     {
       "id": "vault_reward_history",
@@ -9591,7 +9591,7 @@
         "O"
       ],
       "origin": "",
-      "originNote": "2024-12-20公式記事：古代都市建設者の製法は失われたと説明。ダイヤと深層岩・火山活動という筆者の推測は未確定。提供26.3/26.4-s10の中央3NBT各55配置（生成後数とは別）、空loot。中央枠の実動作未証明。"
+      "originNote": "2024-12-20公式記事：古代都市建設者の製法は失われたと説明。ダイヤと深層岩・火山活動という筆者の推測は未確定。提供26.3/26.4-s10の中央3NBT各55配置（生成後数とは別）、空loot。中央枠の実動作未証明。 clean255：両版の硬度55・耐性1200、通常深層岩3/6、黒曜石50/1200。深層岩と地図色・音セットが同じ。材料の比率・加工機構は不明。"
     },
     {
       "id": "end_portal_frame_main",
@@ -9604,7 +9604,35 @@
         "O"
       ],
       "origin": "",
-      "originNote": "2021-12-02公式記事：地下要塞ポータル室に自然生成。通常サバイバル回収・製造不能。現行のエンダーアイによる起動と古代の製造方法は別。提供2JARにブロックloot定義なし。"
+      "originNote": "2021-12-02公式記事：地下要塞ポータル室に自然生成。通常サバイバル回収・製造不能。現行のエンダーアイによる起動と古代の製造方法は別。提供2JARにブロックloot定義なし。 clean255：両版の硬度−1・耐性3600000。底面はend_stoneテクスチャ参照、ガラス音セット。アイの有無を比較器15/0に出力（既出）。供給エネルギーの測定値ではない。"
+    },
+    {
+      "id": "end_stone_main",
+      "label": "エンドストーン（本編）",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "E"
+      ],
+      "origin": "",
+      "originNote": "clean255：提供Java26.3/26.4-s10のエンドポータルフレーム底面モデルがend_stoneテクスチャを直接参照。実材料・調達経路は未証明。"
+    },
+    {
+      "id": "bedrock_main",
+      "label": "岩盤（本編）",
+      "color": "#475569",
+      "media": [
+        "M"
+      ],
+      "dimensions": [
+        "O",
+        "N",
+        "E"
+      ],
+      "origin": "",
+      "originNote": "clean255：提供2版のBlocks登録値は硬度−1・爆発耐性3600000。エンドポータルフレームと同値だが同素材とは限らない。"
     }
   ],
   "edges": [
@@ -21786,6 +21814,30 @@
       "hypothesis": false,
       "sourceUrl": "https://www.minecraft.net/en-us/article/block-week--end-portal-frame",
       "researchSection": "clean254 オーパーツ台帳"
+    },
+    {
+      "id": "edge_clean255_material_0",
+      "source": "end_stone_main",
+      "target": "end_portal_frame_main",
+      "label": "底面に同一テクスチャを参照（原JAR）",
+      "hypothesis": false,
+      "researchSection": "clean255 提供Java26.3/26.4-s10原JAR・資産/登録値比較（実材質未証明）"
+    },
+    {
+      "id": "edge_clean255_material_1",
+      "source": "bedrock_main",
+      "target": "end_portal_frame_main",
+      "label": "硬度−1・耐性3600000が一致（原JAR）",
+      "hypothesis": false,
+      "researchSection": "clean255 提供Java26.3/26.4-s10原JAR・資産/登録値比較（実材質未証明）"
+    },
+    {
+      "id": "edge_clean255_material_2",
+      "source": "trial_spawner_normal",
+      "target": "trial_vault",
+      "label": "硬度・爆発耐性50/50が一致（原JAR）",
+      "hypothesis": false,
+      "researchSection": "clean255 提供Java26.3/26.4-s10原JAR・資産/登録値比較（実材質未証明）"
     }
   ],
   "researchSupplement": "clean229（本編v6.40の選択反映。全面同期ではない）",
