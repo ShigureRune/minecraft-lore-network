@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "dimensionOrder": [
     "O",
     "N",
@@ -451,11 +451,476 @@
         "全組織の統一や成立年代は不明。",
         "clean251 IL01/04 / 相関図：raid_captain_main"
       ]
+    },
+    {
+      "id": "N-D-FOSSIL",
+      "dimension": "N",
+      "row": 0,
+      "x": 350,
+      "parent": "N-T01",
+      "graphId": "nether_fossil",
+      "data": [
+        "ネザーの巨大化石",
+        "関連資料・仮配置",
+        "化石とハンブラーの殻を比較。",
+        "化石の種・生息年代・同一性は未証明。",
+        "本編H42・§15.62–66 / clean274 / 相関図の関連項目：nether_fossil"
+      ]
+    },
+    {
+      "id": "N-D-ORIGECO",
+      "dimension": "N",
+      "row": 0,
+      "x": 1044,
+      "parent": "N-T01",
+      "graphId": "humbler_huskland",
+      "data": [
+        "ハンブラー的生態系説",
+        "関連資料・仮配置",
+        "ハンブラー・菌類と原始ネザーの比較。",
+        "シフトとの連続性・当時の気候は未証明。",
+        "本編H42・H43 / clean274 / 相関図の関連項目：humbler_huskland"
+      ]
+    },
+    {
+      "id": "N-D-FORTLOOT",
+      "dimension": "N",
+      "row": 1,
+      "x": 350,
+      "parent": "N-T02",
+      "graphId": "nether_ruins",
+      "data": [
+        "要塞の補給物資",
+        "関連資料・仮配置",
+        "要塞チェストの鞍・馬鎧・金属・着火具・黒曜石・ウォート。",
+        "補給基地説は競合仮説。建設者と利用者は別。",
+        "本編§15.335 / 相関図の関連項目：nether_ruins"
+      ]
+    },
+    {
+      "id": "N-D-WART",
+      "dimension": "N",
+      "row": 2,
+      "x": 350,
+      "parent": "N-T03",
+      "graphId": "nether_fortress_wart",
+      "data": [
+        "要塞のウォート栽培",
+        "関連資料・仮配置",
+        "栽培部屋に既定状態のウォート20株を配置するコード記録。",
+        "建設者・年代・生産規模は不明。",
+        "本編§15.336–337 / 相関図の関連項目：nether_fortress_wart"
+      ]
+    },
+    {
+      "id": "N-D-BLAZE",
+      "dimension": "N",
+      "row": 2,
+      "x": 1044,
+      "parent": "N-T03",
+      "graphId": "blaze_rod_main",
+      "data": [
+        "ブレイズと醸造素材",
+        "関連資料・仮配置",
+        "ブレイズスポナーとウォートは醸造素材供給説の材料。",
+        "要塞内の醸造台は直接確認されていない。",
+        "本編§15.336 / 相関図の関連項目：blaze_rod_main"
+      ]
+    },
+    {
+      "id": "N-D-PIGORIGIN",
+      "dimension": "N",
+      "row": 3,
+      "x": 350,
+      "parent": "N-T04",
+      "graphId": "piglin",
+      "data": [
+        "家畜持ち込みの競合説",
+        "関連資料・仮配置",
+        "ブタ輸送と長期適応の採用仮説。",
+        "公式のホグリン原産説明・Legends初ゲート伝承と競合。落雷変換は進化の証明でない。",
+        "本編H44 / 相関図の関連項目：piglin"
+      ]
+    },
+    {
+      "id": "N-D-WITHERSK",
+      "dimension": "N",
+      "row": 5,
+      "x": 80,
+      "parent": "N-T06",
+      "graphId": "wither_skeleton",
+      "data": [
+        "ウィザースケルトンとの敵対",
+        "関連資料・仮配置",
+        "公式資料のピグリンとの歴史的敵対と要塞出現リスト。",
+        "ビルダー壊滅の原因・起源・敵対開始年代は不明。",
+        "clean252 PG01 / 本編§15.336 / 相関図の関連項目：wither_skeleton"
+      ]
+    },
+    {
+      "id": "N-D-HUNT",
+      "dimension": "N",
+      "row": 6,
+      "x": 350,
+      "parent": "N-T07",
+      "graphId": "hoglin_hunt_state",
+      "data": [
+        "ホグリン狩猟と管理",
+        "関連資料・仮配置",
+        "狩猟・砦の飼育小屋・配置個体の狩猟免除。",
+        "家畜化と古代の生産制度は未証明。",
+        "clean252 PG02–03 / 相関図の関連項目：hoglin_hunt_state"
+      ]
+    },
+    {
+      "id": "N-D-BARTER",
+      "dimension": "N",
+      "row": 6,
+      "x": 1044,
+      "parent": "N-T07",
+      "graphId": "gold",
+      "data": [
+        "金を介した物々交換",
+        "関連資料・仮配置",
+        "金の財産意識と物々交換は社会の資料。",
+        "統一通貨・制度の成立時期は不明。",
+        "clean252 PG02 / 相関図の関連項目：gold"
+      ]
+    },
+    {
+      "id": "N-D-BASTION",
+      "dimension": "N",
+      "row": 7,
+      "x": 350,
+      "parent": "N-T08",
+      "graphId": "nether_ruins",
+      "data": [
+        "砦の居住・飼育・貯蔵",
+        "関連資料・仮配置",
+        "橋・住居・飼育小屋・宝物庫の4系統。",
+        "建設者・破損原因・全盛期は不明。",
+        "clean252 PG03–04 / 相関図の関連項目：nether_ruins"
+      ]
+    },
+    {
+      "id": "N-D-HOUSING",
+      "dimension": "N",
+      "row": 7,
+      "x": 1044,
+      "parent": "N-T08",
+      "graphId": "bastion_housing_wart",
+      "data": [
+        "砦のウォート栽培",
+        "関連資料・仮配置",
+        "居住区3テンプレートに成熟ウォート合計12株。",
+        "テンプレート総和であり実生成数・年代ではない。",
+        "本編§15.337 / clean252 / 相関図の関連項目：bastion_housing_wart"
+      ]
+    },
+    {
+      "id": "N-D-DEBRIS",
+      "dimension": "N",
+      "row": 8,
+      "x": 350,
+      "parent": "N-T09",
+      "graphId": "adv_nether_obtain_ancient_debris",
+      "data": [
+        "古代の残骸と金属産業",
+        "関連資料・仮配置",
+        "公式の腐食金属板説明と砦収納・ネザライト含有。",
+        "腐食・埋没時期・産業汚染は未証明。",
+        "clean273 O/I / 相関図の関連項目：adv_nether_obtain_ancient_debris"
+      ]
+    },
+    {
+      "id": "N-D-STORAGE",
+      "dimension": "N",
+      "row": 8,
+      "x": 1044,
+      "parent": "N-T09",
+      "graphId": "bastion_general_chest",
+      "data": [
+        "砦の資源・加工品",
+        "関連資料・仮配置",
+        "チェストの金属・骨・魔法製品等の資源記録。",
+        "自製技術や建設者は不明。",
+        "本編§15.337 / clean252 / 相関図の関連項目：bastion_general_chest"
+      ]
+    },
+    {
+      "id": "N-D-NYLIUM",
+      "dimension": "N",
+      "row": 9,
+      "x": 350,
+      "parent": "N-T10",
+      "graphId": "nylium",
+      "data": [
+        "ナイリウムの退化・再生",
+        "関連資料・仮配置",
+        "直上条件によりネザーラックに戻り、骨粉と近隣ナイリウムで再生可能。",
+        "古代森林消失や金属汚染との因果は未証明。",
+        "clean271 / 相関図の関連項目：nylium"
+      ]
+    },
+    {
+      "id": "N-D-FUNGI",
+      "dimension": "N",
+      "row": 9,
+      "x": 1044,
+      "parent": "N-T10",
+      "graphId": "warped_fungus",
+      "data": [
+        "真紅・歪んだ菌類の変遷",
+        "関連資料・仮配置",
+        "菌類未到達域・退化・独立生成の競合モデル。",
+        "荒地全域が元の森林とは限らない。",
+        "clean270–271 / clean273 / 相関図の関連項目：warped_fungus"
+      ]
+    },
+    {
+      "id": "N-D-SOIL",
+      "dimension": "N",
+      "row": 10,
+      "x": 350,
+      "parent": "N-T11",
+      "graphId": "soul_soil",
+      "data": [
+        "魂砂・魂土の形成",
+        "関連資料・仮配置",
+        "魂炎の灰による砂の改質という公式説明。",
+        "産業廃棄物説・成分・堆積年代は未証明。",
+        "clean273 O/I / 相関図の関連項目：soul_soil"
+      ]
+    },
+    {
+      "id": "N-D-VALLEYAUDIO",
+      "dimension": "N",
+      "row": 10,
+      "x": 1044,
+      "parent": "N-T11",
+      "graphId": "soul_sand_valley",
+      "data": [
+        "魂砂の谷の環境音",
+        "関連資料・仮配置",
+        "公開定義の風・声・ささやき・with1等。",
+        "原音未取得。ウィザー・ハンブラーとの音源共通性は未証明。",
+        "clean274 / 相関図の関連項目：soul_sand_valley"
+      ]
+    },
+    {
+      "id": "N-D-DRIED",
+      "dimension": "N",
+      "row": 11,
+      "x": 350,
+      "parent": "N-T12",
+      "graphId": "dried_ghast",
+      "data": [
+        "乾燥したガスト",
+        "関連資料・仮配置",
+        "化石での配置と水による発育再開を比較。",
+        "休眠・卵・別発育段階が競合。乾燥原因は不明。",
+        "本編H43 / 相関図の関連項目：dried_ghast"
+      ]
+    },
+    {
+      "id": "N-D-HAPPY",
+      "dimension": "N",
+      "row": 11,
+      "x": 1044,
+      "parent": "N-T12",
+      "graphId": "happy_ghast",
+      "data": [
+        "ハッピーガストの生態",
+        "関連資料・仮配置",
+        "通常ガストと近縁で現世に適した生態という公式説明。",
+        "祖先形態・古代の湿潤環境は未証明。",
+        "本編H43 / 相関図の関連項目：happy_ghast"
+      ]
+    },
+    {
+      "id": "N-D-LAND",
+      "dimension": "N",
+      "row": 12,
+      "x": 350,
+      "parent": "N-T13",
+      "graphId": "return_piglins",
+      "data": [
+        "土地を求めるピグリン",
+        "関連資料・仮配置",
+        "小説の集団は新しい土地を探す。",
+        "侵攻動機や小説の年代をこの高さに確定しない。",
+        "clean252 PG06 / 相関図の関連項目：return_piglins"
+      ]
+    },
+    {
+      "id": "N-D-EXTRACT",
+      "dimension": "N",
+      "row": 13,
+      "x": 80,
+      "parent": "N-T14",
+      "graphId": "gold",
+      "data": [
+        "金抽出・設備の分業",
+        "記録・関連資料",
+        "LegendsのGold Extractor。地下採掘は二次記録。",
+        "原ガイド・動力・産業網は未確認。",
+        "clean268 E2–3 / 相関図の関連項目：gold"
+      ]
+    },
+    {
+      "id": "N-D-SPREADER",
+      "dimension": "N",
+      "row": 13,
+      "x": 385,
+      "parent": "N-T14",
+      "graphId": "nether_corruption_l",
+      "data": [
+        "ネザースプレッダー",
+        "記録・関連資料",
+        "地表のネザー化設備。",
+        "動力・古代ネザー内部の用途は不明。",
+        "clean268 E4 / 相関図の関連項目：nether_corruption_l"
+      ]
+    },
+    {
+      "id": "N-D-AIR",
+      "dimension": "N",
+      "row": 13,
+      "x": 1008,
+      "parent": "N-T14",
+      "graphId": "nether_wart",
+      "data": [
+        "胞子散布・大気調整",
+        "記録・関連資料",
+        "Air Chopperの気流・胞子散布と呼吸用ウォート胞子の描写。",
+        "胞子の同一性・酸素生成・ゾンビ化予防は未証明。",
+        "clean268 E1/E6 / clean266 / 相関図の関連項目：nether_wart"
+      ]
+    },
+    {
+      "id": "N-D-BEACON",
+      "dimension": "N",
+      "row": 13,
+      "x": 1313,
+      "parent": "N-T14",
+      "graphId": "night_beacon",
+      "data": [
+        "ナイトビーコン",
+        "記録・関連資料",
+        "核の汚染と太陽エネルギーの奪取。",
+        "蓄積先・輸送・他設備への供給は不明。",
+        "clean267 E1–9 / 相関図の関連項目：night_beacon"
+      ]
+    },
+    {
+      "id": "N-D-BASALT",
+      "dimension": "N",
+      "row": 16,
+      "x": 350,
+      "parent": "N-T16",
+      "graphId": "basalt_deltas",
+      "data": [
+        "玄武岩デルタの形成",
+        "関連資料・仮配置",
+        "火山噴火の残存地形という公式説明の保存記録。",
+        "規模・時期・文明衰退や水没との因果は未確定。",
+        "clean273 O/I / 相関図の関連項目：basalt_deltas"
+      ]
+    },
+    {
+      "id": "N-D-GEOLOGY",
+      "dimension": "N",
+      "row": 16,
+      "x": 1044,
+      "parent": "N-T16",
+      "graphId": "basalt",
+      "data": [
+        "鉱物と母岩の生成差",
+        "関連資料・仮配置",
+        "5バイオームの先行生成と母岩適格性の比較。",
+        "ワールド実測・過去採掘量は未確認。",
+        "clean273 J/C / 相関図の関連項目：basalt"
+      ]
+    },
+    {
+      "id": "N-D-ZOMBIE",
+      "dimension": "N",
+      "row": 17,
+      "x": 350,
+      "parent": "N-T17",
+      "graphId": "zombified_piglin",
+      "data": [
+        "遠征帰還・環境変動説",
+        "関連資料・仮配置",
+        "現世変換後の帰還、過去環境変動、独立経路を比較。",
+        "現行ネザーは変換抑制。自然集団の起源は不明。",
+        "clean269 / 相関図の関連項目：zombified_piglin"
+      ]
+    },
+    {
+      "id": "N-D-SPAWN",
+      "dimension": "N",
+      "row": 17,
+      "x": 1044,
+      "parent": "N-T17",
+      "graphId": "piglin_environment_attribute",
+      "data": [
+        "ゾンビピグリンの分布差",
+        "関連資料・仮配置",
+        "両種限定の抽選重みで荒地86.96%、真紅16.67%。",
+        "実人口・変換率ではなく、古代災害の証明でもない。",
+        "clean269–270 / 相関図の関連項目：piglin_environment_attribute"
+      ]
+    },
+    {
+      "id": "N-D-ENERGY",
+      "dimension": "N",
+      "row": 26,
+      "x": 350,
+      "parent": "N-T20",
+      "graphId": "night_beacon",
+      "data": [
+        "古代・現代の設備比較",
+        "関連資料・仮配置",
+        "Legendsの設備と現代の現存素材を比較。",
+        "技術喪失・集団継承・動力は未証明。",
+        "clean266–268 / 相関図の関連項目：night_beacon"
+      ]
+    },
+    {
+      "id": "N-D-REPEL",
+      "dimension": "N",
+      "row": 27,
+      "x": 350,
+      "parent": "N-T21",
+      "graphId": "soul_sand",
+      "data": [
+        "魂系設備への忌避",
+        "記録・関連資料",
+        "忌避タグ・点火・拾得拒否を区別。砦167型で対象設備0。",
+        "恐怖の起源・年代は不明。",
+        "clean265–266 / 相関図の関連項目：soul_sand"
+      ]
+    },
+    {
+      "id": "N-D-CONVERT",
+      "dimension": "N",
+      "row": 27,
+      "x": 1044,
+      "parent": "N-T21",
+      "graphId": "piglin_environment_attribute",
+      "data": [
+        "次元によるゾンビ化",
+        "記録・関連資料",
+        "環境属性と免疫・NoAI・時間条件を区別。ネザー属性false。",
+        "自然生成・ポータル生成・落雷変換は別。古代の原因は不明。",
+        "clean269–270 / 相関図の関連項目：piglin_environment_attribute"
+      ]
     }
   ],
   "extraSequence": [],
   "detailLinks": [],
-  "note": "v0.10.36: Overworld detail evidence branches from clean248–251; 66 prior cards/64 prior links preserved. Detail links are undirected, not chronological claims. No separate undated area.",
+  "note": "v0.10.38: Nether evidence branches; preserve all previous nodes and links. No historical date or causal claim added.",
   "relations": [
     {
       "a": "O-T01",
@@ -1111,6 +1576,254 @@
       "type": "record",
       "label": "関連資料：イリジャーの指揮系統",
       "source": "clean251 IL01/04（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T01",
+      "b": "N-D-FOSSIL",
+      "type": "hyp",
+      "label": "関連資料：ネザーの巨大化石",
+      "source": "本編H42・§15.62–66 / clean274（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T01",
+      "b": "N-D-ORIGECO",
+      "type": "hyp",
+      "label": "関連資料：ハンブラー的生態系説",
+      "source": "本編H42・H43 / clean274（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T02",
+      "b": "N-D-FORTLOOT",
+      "type": "hyp",
+      "label": "関連資料：要塞の補給物資",
+      "source": "本編§15.335（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T03",
+      "b": "N-D-WART",
+      "type": "hyp",
+      "label": "関連資料：要塞のウォート栽培",
+      "source": "本編§15.336–337（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T03",
+      "b": "N-D-BLAZE",
+      "type": "hyp",
+      "label": "関連資料：ブレイズと醸造素材",
+      "source": "本編§15.336（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T04",
+      "b": "N-D-PIGORIGIN",
+      "type": "hyp",
+      "label": "関連資料：家畜持ち込みの競合説",
+      "source": "本編H44（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T06",
+      "b": "N-D-WITHERSK",
+      "type": "hyp",
+      "label": "関連資料：ウィザースケルトンとの敵対",
+      "source": "clean252 PG01 / 本編§15.336（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T07",
+      "b": "N-D-HUNT",
+      "type": "hyp",
+      "label": "関連資料：ホグリン狩猟と管理",
+      "source": "clean252 PG02–03（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T07",
+      "b": "N-D-BARTER",
+      "type": "hyp",
+      "label": "関連資料：金を介した物々交換",
+      "source": "clean252 PG02（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T08",
+      "b": "N-D-BASTION",
+      "type": "hyp",
+      "label": "関連資料：砦の居住・飼育・貯蔵",
+      "source": "clean252 PG03–04（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T08",
+      "b": "N-D-HOUSING",
+      "type": "hyp",
+      "label": "関連資料：砦のウォート栽培",
+      "source": "本編§15.337 / clean252（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T09",
+      "b": "N-D-DEBRIS",
+      "type": "hyp",
+      "label": "関連資料：古代の残骸と金属産業",
+      "source": "clean273 O/I（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T09",
+      "b": "N-D-STORAGE",
+      "type": "hyp",
+      "label": "関連資料：砦の資源・加工品",
+      "source": "本編§15.337 / clean252（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T10",
+      "b": "N-D-NYLIUM",
+      "type": "hyp",
+      "label": "関連資料：ナイリウムの退化・再生",
+      "source": "clean271（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T10",
+      "b": "N-D-FUNGI",
+      "type": "hyp",
+      "label": "関連資料：真紅・歪んだ菌類の変遷",
+      "source": "clean270–271 / clean273（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T11",
+      "b": "N-D-SOIL",
+      "type": "hyp",
+      "label": "関連資料：魂砂・魂土の形成",
+      "source": "clean273 O/I（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T11",
+      "b": "N-D-VALLEYAUDIO",
+      "type": "hyp",
+      "label": "関連資料：魂砂の谷の環境音",
+      "source": "clean274（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T12",
+      "b": "N-D-DRIED",
+      "type": "hyp",
+      "label": "関連資料：乾燥したガスト",
+      "source": "本編H43（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T12",
+      "b": "N-D-HAPPY",
+      "type": "hyp",
+      "label": "関連資料：ハッピーガストの生態",
+      "source": "本編H43（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T13",
+      "b": "N-D-LAND",
+      "type": "hyp",
+      "label": "関連資料：土地を求めるピグリン",
+      "source": "clean252 PG06（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T14",
+      "b": "N-D-EXTRACT",
+      "type": "record",
+      "label": "関連資料：金抽出・設備の分業",
+      "source": "clean268 E2–3（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T14",
+      "b": "N-D-SPREADER",
+      "type": "record",
+      "label": "関連資料：ネザースプレッダー",
+      "source": "clean268 E4（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T14",
+      "b": "N-D-AIR",
+      "type": "record",
+      "label": "関連資料：胞子散布・大気調整",
+      "source": "clean268 E1/E6 / clean266（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T14",
+      "b": "N-D-BEACON",
+      "type": "record",
+      "label": "関連資料：ナイトビーコン",
+      "source": "clean267 E1–9（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T16",
+      "b": "N-D-BASALT",
+      "type": "hyp",
+      "label": "関連資料：玄武岩デルタの形成",
+      "source": "clean273 O/I（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T16",
+      "b": "N-D-GEOLOGY",
+      "type": "hyp",
+      "label": "関連資料：鉱物と母岩の生成差",
+      "source": "clean273 J/C（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T17",
+      "b": "N-D-ZOMBIE",
+      "type": "hyp",
+      "label": "関連資料：遠征帰還・環境変動説",
+      "source": "clean269（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T17",
+      "b": "N-D-SPAWN",
+      "type": "hyp",
+      "label": "関連資料：ゾンビピグリンの分布差",
+      "source": "clean269–270（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T20",
+      "b": "N-D-ENERGY",
+      "type": "hyp",
+      "label": "関連資料：古代・現代の設備比較",
+      "source": "clean266–268（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T21",
+      "b": "N-D-REPEL",
+      "type": "record",
+      "label": "関連資料：魂系設備への忌避",
+      "source": "clean265–266（整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "N-T21",
+      "b": "N-D-CONVERT",
+      "type": "record",
+      "label": "関連資料：次元によるゾンビ化",
+      "source": "clean269–270（整理上の配置。因果・同時性を確定しない。）",
       "direction": "none"
     }
   ],
