@@ -1,54 +1,50 @@
 {
-  "version": 1,
+  "version": 2,
   "dimensionOrder": [
     "O",
     "N",
     "S",
     "E"
   ],
-  "tracks": [
-    "地質・生態",
-    "文明・社会",
-    "技術・交流"
-  ],
-  "trackPlan": {
+  "dimensionWidth": 920,
+  "xPlan": {
     "O": [
-      0,
-      1,
-      1,
-      2,
-      0,
-      1,
-      1,
-      1
+      300,
+      100,
+      430,
+      610,
+      75,
+      360,
+      155,
+      435
     ],
     "N": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      2,
-      1,
-      0
+      260,
+      540,
+      190,
+      65,
+      400,
+      630,
+      90,
+      410
     ],
     "S": [
-      0,
-      0,
-      1,
-      2,
-      2,
-      2,
-      0
+      130,
+      570,
+      300,
+      80,
+      610,
+      340,
+      140
     ],
     "E": [
-      0,
-      0,
-      2,
-      1,
-      2,
-      2,
-      1
+      330,
+      80,
+      570,
+      270,
+      610,
+      120,
+      420
     ]
   },
   "rowPlan": {
@@ -93,5 +89,5 @@
   },
   "extraEvents": [],
   "extraSequence": [],
-  "note": "track assignment is a UI classification, not a historical claim; extraEvents may use unique id, dimension, row, track, data (five existing detail fields); extraSequence entries are [source,target] and must be same dimension and strictly descending."
+  "note": "Horizontal positions are free layout coordinates within each dimension; vertical positions are provisional relative time rows, not synchronized dates. Extra events use {id,dimension,row,x,data}; extraSequence uses [source,target] with strictly descending time. No fixed thematic tracks."
 }
