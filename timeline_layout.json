@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "dimensionOrder": [
     "O",
     "N",
@@ -64,7 +64,22 @@
       697,
       697
     ],
-    "E": []
+    "E": [
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697
+    ]
   },
   "rowPlan": {
     "O": [
@@ -82,8 +97,8 @@
       18,
       19,
       20,
-      21,
-      23
+      25,
+      27
     ],
     "N": [
       0,
@@ -104,9 +119,9 @@
       16,
       17,
       19,
-      21,
-      22,
-      23
+      25,
+      26,
+      27
     ],
     "S": [
       0,
@@ -119,11 +134,26 @@
       18,
       19,
       20,
+      25,
+      26,
+      27
+    ],
+    "E": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      19,
+      20,
       21,
       22,
-      23
-    ],
-    "E": []
+      23,
+      24,
+      27
+    ]
   },
   "extraEvents": [
     {
@@ -155,7 +185,7 @@
   ],
   "extraSequence": [],
   "detailLinks": [],
-  "note": "v0.10.31: add Shift 13 provisional events, 16 explicit relations; O/N nodes and coordinates unchanged. Ancient attack and opening cross-dimensional links hypothetical. Dungeons II anchor aligned; E empty.",
+  "note": "v0.10.32: add 14 End events and 16 explicit relations. Four dimensions populated; retain all prior nodes and links, shift old rows >=21 by 4 to fit End post-Dungeons hypotheses. Shared anchors aligned. No undated separate area.",
   "relations": [
     {
       "a": "O-T01",
@@ -492,7 +522,119 @@
       "type": "record",
       "label": "Dungeons IIの時代",
       "source": "既存のO/N作品基準点とシフトを仮同期。"
+    },
+    {
+      "a": "E-T02",
+      "b": "E-T03",
+      "type": "hyp",
+      "label": "エンド進出と永住計画",
+      "source": "ビルダーによる定住説。"
+    },
+    {
+      "a": "E-T03",
+      "b": "E-T04",
+      "type": "hyp",
+      "label": "定住と都市文明",
+      "source": "種・物資・建築遺構を補助材料とする。"
+    },
+    {
+      "a": "E-T04",
+      "b": "E-T05",
+      "type": "hyp",
+      "label": "都市建設と防衛設備",
+      "source": "ゴーレム製造は仮説。"
+    },
+    {
+      "a": "E-T03",
+      "b": "E-T06",
+      "type": "hyp",
+      "label": "移住者のエンダーマン化",
+      "source": "ビルダーの環境適応・変異説。"
+    },
+    {
+      "a": "E-T05",
+      "b": "E-T06",
+      "type": "hyp",
+      "label": "ゴーレムのシュルカー化",
+      "source": "防衛用人工生命の環境変異説。"
+    },
+    {
+      "a": "E-T06",
+      "b": "E-T07",
+      "type": "hyp",
+      "label": "変異と長期隔離",
+      "source": "変異した住民の存続・隔離は未証明。"
+    },
+    {
+      "a": "E-T08",
+      "b": "E-T09",
+      "type": "hyp",
+      "label": "オーブ事件と虚無の暴走",
+      "source": "Dungeonsの事件を起点とする仮説。"
+    },
+    {
+      "a": "E-T09",
+      "b": "E-T10",
+      "type": "hyp",
+      "label": "虚無の暴走と中央領域消失",
+      "source": "空白地帯の災害起源説。"
+    },
+    {
+      "a": "E-T08",
+      "b": "E-T11",
+      "type": "hyp",
+      "label": "支配のオーブによるドラゴン生成",
+      "source": "生命生成・既存生物の変異を含む採用仮説。"
+    },
+    {
+      "a": "E-T10",
+      "b": "E-T12",
+      "type": "hyp",
+      "label": "大地消失と文明壊滅",
+      "source": "災害と文明衰退の因果は未証明。"
+    },
+    {
+      "a": "E-T11",
+      "b": "E-T12",
+      "type": "hyp",
+      "label": "ドラゴン出現と文明壊滅",
+      "source": "前後関係と因果は未確定。"
+    },
+    {
+      "a": "E-T11",
+      "b": "E-T13",
+      "type": "hyp",
+      "label": "ドラゴン誕生と維持機構",
+      "source": "設備の時期・建設者は未確定。"
+    },
+    {
+      "a": "E-T13",
+      "b": "E-T14",
+      "type": "hyp",
+      "label": "維持機構と現在のエンド",
+      "source": "現存の柱・クリスタル・ドラゴンを観察対象とする。"
+    },
+    {
+      "a": "O-T04",
+      "b": "E-T02",
+      "type": "hyp",
+      "label": "古代ビルダーの次元開拓",
+      "source": "地下要塞を介するエンド進出説。"
+    },
+    {
+      "a": "N-T18",
+      "b": "E-T08",
+      "type": "record",
+      "label": "Dungeonsの時代",
+      "source": "既存O/N基準点とエンドの作品系列を仮同期。"
+    },
+    {
+      "a": "N-T21",
+      "b": "E-T14",
+      "type": "record",
+      "label": "本家の時代",
+      "source": "既存O/N基準点とエンドの作品系列を仮同期。"
     }
   ],
-  "minRows": 24
+  "minRows": 28
 }
