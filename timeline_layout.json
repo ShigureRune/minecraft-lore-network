@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "dimensionOrder": [
     "O",
     "N",
@@ -53,89 +53,10 @@
     "S": [],
     "E": []
   },
-  "extraEvents": [
-    {
-      "id": "O-U01",
-      "dimension": "O",
-      "row": 0,
-      "x": 1140,
-      "data": [
-        "名もなき王国の盛衰",
-        "年代未定・記録",
-        "王国の成立・繁栄・衰退。",
-        "本線との年代対応は未確定。",
-        "2026-12-04 暫定世界史構想（個別根拠は要再照合）"
-      ]
-    },
-    {
-      "id": "O-U02",
-      "dimension": "O",
-      "row": 1,
-      "x": 1140,
-      "data": [
-        "支配のオーブの出現・封印",
-        "年代未定・仮説",
-        "オーブの古代史。",
-        "初出現・封印時期は未確定。",
-        "2026-12-04 暫定世界史構想（個別根拠は要再照合）"
-      ]
-    },
-    {
-      "id": "O-U03",
-      "dimension": "O",
-      "row": 2,
-      "x": 1140,
-      "data": [
-        "ウィザー召喚災害説",
-        "年代未定・仮説",
-        "召喚災害モデル。",
-        "災害発生・因果は未証明。",
-        "2026-12-04 暫定世界史構想（個別根拠は要再照合）"
-      ]
-    },
-    {
-      "id": "O-U04",
-      "dimension": "O",
-      "row": 3,
-      "x": 1140,
-      "data": [
-        "地下要塞建設・エンド移住",
-        "年代未定・仮説",
-        "地下要塞と次元移動。",
-        "建設者と移住主体は未確定。",
-        "2026-12-04 暫定世界史構想（個別根拠は要再照合）"
-      ]
-    },
-    {
-      "id": "O-U05",
-      "dimension": "O",
-      "row": 4,
-      "x": 1140,
-      "data": [
-        "古代村人文化の埋没",
-        "年代未定・遺構",
-        "旅路の遺跡などの埋没文化。",
-        "本線との年代対応は未確定。",
-        "2026-12-04 暫定世界史構想（個別根拠は要再照合）"
-      ]
-    },
-    {
-      "id": "O-U06",
-      "dimension": "O",
-      "row": 5,
-      "x": 1140,
-      "data": [
-        "ゾンビ治療技術の開発",
-        "年代未定・仮説",
-        "イグルー地下施設・治療機構。",
-        "開発者と成立時期は未確定。",
-        "2026-12-04 暫定世界史構想（個別根拠は要再照合）"
-      ]
-    }
-  ],
+  "extraEvents": [],
   "extraSequence": [],
   "detailLinks": [],
-  "note": "v0.10.28 Overworld draft: 16 provisional positions, 6 undated separate cards; only explicit related edges. Other dimensions empty. Research graph unchanged.",
+  "note": "v0.10.29: remove six undated Overworld cards; retain 16 provisional timeline positions and seven explicit relations. Other dimensions empty. Research graph unchanged.",
   "relations": [
     {
       "a": "O-T01",
