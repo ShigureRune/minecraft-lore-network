@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "dimensionOrder": [
     "O",
     "N",
@@ -181,11 +181,281 @@
         "進化過程は未確定。",
         "2026-12-04 ユーザー採用のネザー世界史構想（個別根拠は要再照合）"
       ]
+    },
+    {
+      "id": "O-D-CITY",
+      "dimension": "O",
+      "row": 4,
+      "x": 350,
+      "parent": "O-T05",
+      "graphId": "ancient_city_former_inhabitants",
+      "data": [
+        "古代都市の居住・設備",
+        "関連資料・仮配置",
+        "旧住民の居住、通路・見張り塔・氷室等の設備が記録される。",
+        "ビルダー建設・全盛期との同時性は未証明。",
+        "clean250 AC01–05 / 相関図：ancient_city_former_inhabitants"
+      ]
+    },
+    {
+      "id": "O-D-CITYTECH",
+      "dimension": "O",
+      "row": 4,
+      "x": 1044,
+      "parent": "O-T05",
+      "graphId": "ancient",
+      "data": [
+        "古代都市の音響・回路",
+        "関連資料・仮配置",
+        "音響意匠、中央回路、羊毛などの設備・現在の振動遮蔽機能。",
+        "当初の用途・設置者・完成時期は不明。",
+        "clean250 AC02/04 / 相関図：ancient"
+      ]
+    },
+    {
+      "id": "O-D-CITYABANDON",
+      "dimension": "O",
+      "row": 5,
+      "x": 350,
+      "parent": "O-T06",
+      "graphId": "ancient_city_former_inhabitants",
+      "data": [
+        "古代都市の放棄",
+        "記録・仮配置",
+        "公式記事は旧住民が住居を放棄したと説明。",
+        "スカルカー襲撃が放棄の原因だったかは不明。",
+        "clean250 AC01 / 相関図：ancient_city_former_inhabitants"
+      ]
+    },
+    {
+      "id": "O-D-BURIAL",
+      "dimension": "O",
+      "row": 5,
+      "x": 1044,
+      "parent": "O-T06",
+      "graphId": "ancient_city_geological_burial_hyp",
+      "data": [
+        "古代都市の地質的埋没説",
+        "関連資料・仮配置",
+        "公式記事は地質過程による埋没の可能性を提示。",
+        "地下建設説と競合。崩壊や放棄との順序も不明。",
+        "clean250 AC02 / 相関図：ancient_city_geological_burial_hyp"
+      ]
+    },
+    {
+      "id": "O-D-REFUGE",
+      "dimension": "O",
+      "row": 6,
+      "x": 350,
+      "parent": "O-T07",
+      "graphId": "ancient_city_former_inhabitants",
+      "data": [
+        "古代都市住民の行方",
+        "競合仮説・仮配置",
+        "地上・地下・別次元への移住など複数の解釈。",
+        "住民の種族・行き先・生死は未確定。",
+        "clean250 C / 相関図：ancient_city_former_inhabitants"
+      ]
+    },
+    {
+      "id": "O-D-ILLAGER",
+      "dimension": "O",
+      "row": 14,
+      "x": 350,
+      "parent": "O-T09",
+      "graphId": "illagers",
+      "data": [
+        "村人とイリジャーの分離",
+        "伝承・仮配置",
+        "Legends終幕の戦士集団と非戦闘員の対立を分離候補とする。",
+        "社会的分離と種族分岐は別。原映像未照合。",
+        "clean251 IL01/05 / 相関図：illagers"
+      ]
+    },
+    {
+      "id": "O-D-OCEAN",
+      "dimension": "O",
+      "row": 16,
+      "x": 80,
+      "parent": "O-T11",
+      "graphId": "ocean_civil",
+      "data": [
+        "海洋文明と航海活動",
+        "関連資料・仮配置",
+        "造船・補給・地図・複数地域の遺構を海洋活動の資料とする。",
+        "単一国家・同時水没・陸上起源は未確定。",
+        "clean249 OC01–03 / 相関図：ocean_civil"
+      ]
+    },
+    {
+      "id": "O-D-RUINS",
+      "dimension": "O",
+      "row": 16,
+      "x": 385,
+      "parent": "O-T11",
+      "graphId": "searuins",
+      "data": [
+        "海底遺跡の元住民",
+        "記録・仮配置",
+        "公式記事はドラウンドを海底遺跡のかつての住民と説明。",
+        "水没・放棄・変化の順序と元種族は不明。",
+        "clean249 OC01/06 / 相関図：searuins"
+      ]
+    },
+    {
+      "id": "O-D-SHIP",
+      "dimension": "O",
+      "row": 16,
+      "x": 1008,
+      "parent": "O-T11",
+      "graphId": "shipwreck",
+      "data": [
+        "造船・沈没船",
+        "関連資料・仮配置",
+        "難破船の補給・財宝・航海資料。",
+        "沈没原因・年代・船員・大水没との同期は不明。",
+        "clean249 OC03 / 相関図：shipwreck"
+      ]
+    },
+    {
+      "id": "O-D-MONUMENT",
+      "dimension": "O",
+      "row": 16,
+      "x": 1313,
+      "parent": "O-T11",
+      "graphId": "monument",
+      "data": [
+        "海底神殿の古い歴史",
+        "関連資料・仮配置",
+        "古い水中施設・金・プリズマリン・ガーディアン。",
+        "建設者・初期環境・水没との同期は不明。",
+        "clean249 OC02 / 相関図：monument"
+      ]
+    },
+    {
+      "id": "O-D-ARCHIE",
+      "dimension": "O",
+      "row": 18,
+      "x": 350,
+      "parent": "O-T12",
+      "graphId": "arch_illager",
+      "data": [
+        "アーチーの排斥と台頭",
+        "物語記録",
+        "前日譚での排斥、オーブ獲得と権力中枢。",
+        "個人の排斥と種族全体の追放は別。",
+        "clean251 IL06/07 / 相関図：arch_illager"
+      ]
+    },
+    {
+      "id": "O-D-HIGHBLOCK",
+      "dimension": "O",
+      "row": 18,
+      "x": 1044,
+      "parent": "O-T12",
+      "graphId": "highblock",
+      "data": [
+        "Highblockの権力中枢",
+        "物語記録",
+        "アーチーの権力中枢として記録。",
+        "全イリジャーを統一したとは断定しない。",
+        "clean251 IL07 / 相関図：highblock"
+      ]
+    },
+    {
+      "id": "O-D-ABYSS",
+      "dimension": "O",
+      "row": 20,
+      "x": 350,
+      "parent": "O-T14",
+      "graphId": "abyssal_monument",
+      "data": [
+        "海底神殿のオーブ汚染",
+        "物語記録",
+        "既存のエルダーガーディアンが破片によって変化。",
+        "古代水没の原因とは区別する。",
+        "clean249 OC04 / 相関図：abyssal_monument"
+      ]
+    },
+    {
+      "id": "O-D-SUNKEN",
+      "dimension": "O",
+      "row": 20,
+      "x": 1044,
+      "parent": "O-T14",
+      "graphId": "sunken_skeleton_d",
+      "data": [
+        "水没スケルトンの由来",
+        "関連資料",
+        "公式記事では倒れた冒険者が由来。",
+        "破片の到来前後どちらで変化したかは不明。",
+        "clean249 OC05 / 相関図：sunken_skeleton_d"
+      ]
+    },
+    {
+      "id": "O-D-COUNCIL",
+      "dimension": "O",
+      "row": 25,
+      "x": 350,
+      "parent": "O-T15",
+      "graphId": "council",
+      "data": [
+        "イリジャー最高評議会",
+        "物語記録",
+        "初代の敗北を背景とする続編での評議会活動。",
+        "結成時期と旧体制からの制度継承は不明。",
+        "clean251 IL08 / 相関図：council"
+      ]
+    },
+    {
+      "id": "O-D-IGLOO",
+      "dimension": "O",
+      "row": 27,
+      "x": 80,
+      "parent": "O-T16",
+      "graphId": "igloo_main",
+      "data": [
+        "イグルー地下治療設備",
+        "現存資料・年代不明",
+        "弱化・金リンゴ・村人と村人ゾンビを収容する設備。",
+        "建設者、発見者、発明年代は未確定。",
+        "clean248 O1–4 / 相関図：igloo_main"
+      ]
+    },
+    {
+      "id": "O-D-CURE",
+      "dimension": "O",
+      "row": 27,
+      "x": 385,
+      "parent": "O-T16",
+      "graphId": "zombie_villager_conversion",
+      "data": [
+        "村人ゾンビの治療",
+        "現行仕様・年代不明",
+        "弱化状態と金リンゴによる逆変換。",
+        "治療の発見時期、古代の成功、全記憶の継承は不明。",
+        "clean248 O3 / §15.358 / 相関図：zombie_villager_conversion"
+      ]
+    },
+    {
+      "id": "O-D-RAID",
+      "dimension": "O",
+      "row": 27,
+      "x": 1044,
+      "parent": "O-T16",
+      "graphId": "raid_captain_main",
+      "data": [
+        "イリジャーの指揮系統",
+        "現存資料・年代不明",
+        "襲撃隊長・上級指揮官、組織の役割分担。",
+        "全組織の統一や成立年代は不明。",
+        "clean251 IL01/04 / 相関図：raid_captain_main"
+      ]
     }
   ],
   "extraSequence": [],
   "detailLinks": [],
-  "note": "v0.10.34: explicit arrow directions for chronological and directional hypothesis links; symmetric comparisons and same-era links remain undirected. All existing endpoints and coordinates retained.",
+  "note": "v0.10.36: Overworld detail evidence branches from clean248–251; 66 prior cards/64 prior links preserved. Detail links are undirected, not chronological claims. No separate undated area.",
   "relations": [
     {
       "a": "O-T01",
@@ -697,6 +967,150 @@
       "type": "record",
       "label": "本家の時代",
       "source": "既存O/N基準点とエンドの作品系列を仮同期。",
+      "direction": "none"
+    },
+    {
+      "a": "O-T05",
+      "b": "O-D-CITY",
+      "type": "hyp",
+      "label": "関連資料：古代都市の居住・設備",
+      "source": "clean250 AC01–05（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T05",
+      "b": "O-D-CITYTECH",
+      "type": "hyp",
+      "label": "関連資料：古代都市の音響・回路",
+      "source": "clean250 AC02/04（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T06",
+      "b": "O-D-CITYABANDON",
+      "type": "hyp",
+      "label": "関連資料：古代都市の放棄",
+      "source": "clean250 AC01（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T06",
+      "b": "O-D-BURIAL",
+      "type": "hyp",
+      "label": "関連資料：古代都市の地質的埋没説",
+      "source": "clean250 AC02（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T07",
+      "b": "O-D-REFUGE",
+      "type": "hyp",
+      "label": "関連資料：古代都市住民の行方",
+      "source": "clean250 C（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T09",
+      "b": "O-D-ILLAGER",
+      "type": "hyp",
+      "label": "関連資料：村人とイリジャーの分離",
+      "source": "clean251 IL01/05（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T11",
+      "b": "O-D-OCEAN",
+      "type": "hyp",
+      "label": "関連資料：海洋文明と航海活動",
+      "source": "clean249 OC01–03（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T11",
+      "b": "O-D-RUINS",
+      "type": "hyp",
+      "label": "関連資料：海底遺跡の元住民",
+      "source": "clean249 OC01/06（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T11",
+      "b": "O-D-SHIP",
+      "type": "hyp",
+      "label": "関連資料：造船・沈没船",
+      "source": "clean249 OC03（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T11",
+      "b": "O-D-MONUMENT",
+      "type": "hyp",
+      "label": "関連資料：海底神殿の古い歴史",
+      "source": "clean249 OC02（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T12",
+      "b": "O-D-ARCHIE",
+      "type": "record",
+      "label": "関連資料：アーチーの排斥と台頭",
+      "source": "clean251 IL06/07（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T12",
+      "b": "O-D-HIGHBLOCK",
+      "type": "record",
+      "label": "関連資料：Highblockの権力中枢",
+      "source": "clean251 IL07（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T14",
+      "b": "O-D-ABYSS",
+      "type": "record",
+      "label": "関連資料：海底神殿のオーブ汚染",
+      "source": "clean249 OC04（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T14",
+      "b": "O-D-SUNKEN",
+      "type": "record",
+      "label": "関連資料：水没スケルトンの由来",
+      "source": "clean249 OC05（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T15",
+      "b": "O-D-COUNCIL",
+      "type": "record",
+      "label": "関連資料：イリジャー最高評議会",
+      "source": "clean251 IL08（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T16",
+      "b": "O-D-IGLOO",
+      "type": "record",
+      "label": "関連資料：イグルー地下治療設備",
+      "source": "clean248 O1–4（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T16",
+      "b": "O-D-CURE",
+      "type": "record",
+      "label": "関連資料：村人ゾンビの治療",
+      "source": "clean248 O3 / §15.358（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
+      "direction": "none"
+    },
+    {
+      "a": "O-T16",
+      "b": "O-D-RAID",
+      "type": "record",
+      "label": "関連資料：イリジャーの指揮系統",
+      "source": "clean251 IL01/04（主年表との接続は整理上の配置。因果・同時性を確定しない。）",
       "direction": "none"
     }
   ],
