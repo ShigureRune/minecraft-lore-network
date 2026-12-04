@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "dimensionOrder": [
     "O",
     "N",
@@ -26,12 +26,52 @@
       697,
       697
     ],
-    "N": [],
+    "N": [
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697,
+      697
+    ],
     "S": [],
     "E": []
   },
   "rowPlan": {
     "O": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23
+    ],
+    "N": [
       0,
       1,
       2,
@@ -47,16 +87,47 @@
       12,
       13,
       14,
-      15
+      16,
+      17,
+      19,
+      21,
+      22,
+      23
     ],
-    "N": [],
     "S": [],
     "E": []
   },
-  "extraEvents": [],
+  "extraEvents": [
+    {
+      "id": "N-PIGLIN",
+      "dimension": "N",
+      "row": 5,
+      "x": 350,
+      "data": [
+        "ピグリンへの分化",
+        "採用仮説",
+        "知性・社会性の発達。",
+        "進化過程は未確定。",
+        "2026-12-04 ユーザー採用のネザー世界史構想（個別根拠は要再照合）"
+      ]
+    },
+    {
+      "id": "N-HOGLIN",
+      "dimension": "N",
+      "row": 5,
+      "x": 1044,
+      "data": [
+        "ホグリンへの分化",
+        "採用仮説",
+        "野生化と環境への適応。",
+        "進化過程は未確定。",
+        "2026-12-04 ユーザー採用のネザー世界史構想（個別根拠は要再照合）"
+      ]
+    }
+  ],
   "extraSequence": [],
   "detailLinks": [],
-  "note": "v0.10.29: remove six undated Overworld cards; retain 16 provisional timeline positions and seven explicit relations. Other dimensions empty. Research graph unchanged.",
+  "note": "v0.10.30: Nether 21 plus two pig-lineage branches. Overworld 16 retained, y positions aligned to shared works. Volcanism/flood hypothetical. S/E empty.",
   "relations": [
     {
       "a": "O-T01",
@@ -106,7 +177,182 @@
       "type": "time",
       "label": "初代作品系列から続編へ",
       "source": "作品系列の部分順序。"
+    },
+    {
+      "a": "N-T02",
+      "b": "N-T03",
+      "type": "hyp",
+      "label": "開拓と要塞建設",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T02",
+      "b": "N-T04",
+      "type": "hyp",
+      "label": "開拓と家畜持ち込み",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T04",
+      "b": "N-T05",
+      "type": "hyp",
+      "label": "持ち込みから環境適応",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T05",
+      "b": "N-PIGLIN",
+      "type": "hyp",
+      "label": "ピグリン系統への分化",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T05",
+      "b": "N-HOGLIN",
+      "type": "hyp",
+      "label": "ホグリン系統への分化",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-PIGLIN",
+      "b": "N-T07",
+      "type": "hyp",
+      "label": "独自文明の発展",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T06",
+      "b": "N-T07",
+      "type": "hyp",
+      "label": "開拓文明の放棄と独自文明",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T07",
+      "b": "N-T08",
+      "type": "hyp",
+      "label": "文明成立から全盛期",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T08",
+      "b": "N-T09",
+      "type": "hyp",
+      "label": "全盛期の金属産業",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T09",
+      "b": "N-T10",
+      "type": "hyp",
+      "label": "産業と環境変動",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T10",
+      "b": "N-T11",
+      "type": "hyp",
+      "label": "環境破壊と谷化",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T11",
+      "b": "N-T12",
+      "type": "hyp",
+      "label": "環境変動とガストの変化",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T10",
+      "b": "N-T13",
+      "type": "hyp",
+      "label": "環境破壊と資源不足",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T13",
+      "b": "N-T14",
+      "type": "hyp",
+      "label": "資源不足と侵攻",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T14",
+      "b": "N-T15",
+      "type": "time",
+      "label": "Legendsの侵攻から抵抗へ",
+      "source": "作品系列・物語上の前後。"
+    },
+    {
+      "a": "N-T15",
+      "b": "N-T17",
+      "type": "hyp",
+      "label": "遠征とゾンビ化",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T16",
+      "b": "N-T17",
+      "type": "hyp",
+      "label": "環境変動とゾンビ化",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T16",
+      "b": "N-T20",
+      "type": "hyp",
+      "label": "環境災害と後の技術喪失",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "N-T18",
+      "b": "N-T19",
+      "type": "time",
+      "label": "初代Dungeonsから続編へ",
+      "source": "作品系列・物語上の前後。"
+    },
+    {
+      "a": "N-T20",
+      "b": "N-T21",
+      "type": "hyp",
+      "label": "技術喪失と現存社会",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "O-T08",
+      "b": "N-T14",
+      "type": "record",
+      "label": "Legendsの両次元の描写",
+      "source": "作品・時代の対応。厳密な年代は未確定。"
+    },
+    {
+      "a": "O-T11",
+      "b": "N-T16",
+      "type": "hyp",
+      "label": "大水没と火山活動の関連説",
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+    },
+    {
+      "a": "O-T13",
+      "b": "N-T18",
+      "type": "record",
+      "label": "Dungeonsの両次元の描写",
+      "source": "作品・時代の対応。厳密な年代は未確定。"
+    },
+    {
+      "a": "O-T15",
+      "b": "N-T19",
+      "type": "record",
+      "label": "Dungeons IIの時代",
+      "source": "作品・時代の対応。厳密な年代は未確定。"
+    },
+    {
+      "a": "O-T16",
+      "b": "N-T21",
+      "type": "record",
+      "label": "本家の両次元の描写",
+      "source": "作品・時代の対応。厳密な年代は未確定。"
     }
   ],
-  "minRows": 16
+  "minRows": 24
 }
