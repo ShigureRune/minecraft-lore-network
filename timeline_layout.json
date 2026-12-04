@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "dimensionOrder": [
+    "O",
+    "N",
+    "S",
+    "E"
+  ],
+  "tracks": [
+    "地質・生態",
+    "文明・社会",
+    "技術・交流"
+  ],
+  "trackPlan": {
+    "O": [
+      0,
+      1,
+      1,
+      2,
+      0,
+      1,
+      1,
+      1
+    ],
+    "N": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0
+    ],
+    "S": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      0
+    ],
+    "E": [
+      0,
+      0,
+      2,
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  "rowPlan": {
+    "O": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+    ],
+    "N": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11
+    ],
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      9,
+      10,
+      11
+    ],
+    "E": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      11
+    ]
+  },
+  "extraEvents": [],
+  "extraSequence": [],
+  "note": "track assignment is a UI classification, not a historical claim; extraEvents may use unique id, dimension, row, track, data (five existing detail fields); extraSequence entries are [source,target] and must be same dimension and strictly descending."
+}
