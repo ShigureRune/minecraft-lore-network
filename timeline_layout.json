@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "dimensionOrder": [
     "O",
     "N",
@@ -185,455 +185,519 @@
   ],
   "extraSequence": [],
   "detailLinks": [],
-  "note": "v0.10.32: add 14 End events and 16 explicit relations. Four dimensions populated; retain all prior nodes and links, shift old rows >=21 by 4 to fit End post-Dungeons hypotheses. Shared anchors aligned. No undated separate area.",
+  "note": "v0.10.34: explicit arrow directions for chronological and directional hypothesis links; symmetric comparisons and same-era links remain undirected. All existing endpoints and coordinates retained.",
   "relations": [
     {
       "a": "O-T01",
       "b": "O-T02",
       "type": "hyp",
       "label": "繁栄と絶滅の仮説",
-      "source": "巨大化石に基づく仮説。全種の絶滅や年代は未確定。"
+      "source": "巨大化石に基づく仮説。全種の絶滅や年代は未確定。",
+      "direction": "forward"
     },
     {
       "a": "O-T03",
       "b": "O-T05",
       "type": "hyp",
       "label": "成立と全盛期の文明モデル",
-      "source": "同一文明と仮定した場合の関連。"
+      "source": "同一文明と仮定した場合の関連。",
+      "direction": "forward"
     },
     {
       "a": "O-T05",
       "b": "O-T06",
       "type": "hyp",
       "label": "古代文明崩壊説",
-      "source": "スカルカー襲撃による因果は未確定。"
+      "source": "スカルカー襲撃による因果は未確定。",
+      "direction": "forward"
     },
     {
       "a": "O-T06",
       "b": "O-T07",
       "type": "hyp",
       "label": "崩壊後の離散説",
-      "source": "離散の主体・原因は未確定。"
+      "source": "離散の主体・原因は未確定。",
+      "direction": "forward"
     },
     {
       "a": "O-T12",
       "b": "O-T13",
       "type": "time",
       "label": "アーチイリジャーの台頭から本編へ",
-      "source": "Dungeonsの物語上の前後関係。"
+      "source": "Dungeonsの物語上の前後関係。",
+      "direction": "forward"
     },
     {
       "a": "O-T13",
       "b": "O-T14",
       "type": "time",
       "label": "本編からDLCへ",
-      "source": "Dungeons本編とその後のDLC。"
+      "source": "Dungeons本編とその後のDLC。",
+      "direction": "forward"
     },
     {
       "a": "O-T14",
       "b": "O-T15",
       "type": "time",
       "label": "初代作品系列から続編へ",
-      "source": "作品系列の部分順序。"
+      "source": "作品系列の部分順序。",
+      "direction": "forward"
     },
     {
       "a": "N-T02",
       "b": "N-T03",
       "type": "hyp",
       "label": "開拓と要塞建設",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T02",
       "b": "N-T04",
       "type": "hyp",
       "label": "開拓と家畜持ち込み",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T04",
       "b": "N-T05",
       "type": "hyp",
       "label": "持ち込みから環境適応",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T05",
       "b": "N-PIGLIN",
       "type": "hyp",
       "label": "ピグリン系統への分化",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T05",
       "b": "N-HOGLIN",
       "type": "hyp",
       "label": "ホグリン系統への分化",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-PIGLIN",
       "b": "N-T07",
       "type": "hyp",
       "label": "独自文明の発展",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T06",
       "b": "N-T07",
       "type": "hyp",
       "label": "開拓文明の放棄と独自文明",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T07",
       "b": "N-T08",
       "type": "hyp",
       "label": "文明成立から全盛期",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T08",
       "b": "N-T09",
       "type": "hyp",
       "label": "全盛期の金属産業",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "none"
     },
     {
       "a": "N-T09",
       "b": "N-T10",
       "type": "hyp",
       "label": "産業と環境変動",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T10",
       "b": "N-T11",
       "type": "hyp",
       "label": "環境破壊と谷化",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T11",
       "b": "N-T12",
       "type": "hyp",
       "label": "環境変動とガストの変化",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T10",
       "b": "N-T13",
       "type": "hyp",
       "label": "環境破壊と資源不足",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T13",
       "b": "N-T14",
       "type": "hyp",
       "label": "資源不足と侵攻",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T14",
       "b": "N-T15",
       "type": "time",
       "label": "Legendsの侵攻から抵抗へ",
-      "source": "作品系列・物語上の前後。"
+      "source": "作品系列・物語上の前後。",
+      "direction": "forward"
     },
     {
       "a": "N-T15",
       "b": "N-T17",
       "type": "hyp",
       "label": "遠征とゾンビ化",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T16",
       "b": "N-T17",
       "type": "hyp",
       "label": "環境変動とゾンビ化",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T16",
       "b": "N-T20",
       "type": "hyp",
       "label": "環境災害と後の技術喪失",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "N-T18",
       "b": "N-T19",
       "type": "time",
       "label": "初代Dungeonsから続編へ",
-      "source": "作品系列・物語上の前後。"
+      "source": "作品系列・物語上の前後。",
+      "direction": "forward"
     },
     {
       "a": "N-T20",
       "b": "N-T21",
       "type": "hyp",
       "label": "技術喪失と現存社会",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "forward"
     },
     {
       "a": "O-T08",
       "b": "N-T14",
       "type": "record",
       "label": "Legendsの両次元の描写",
-      "source": "作品・時代の対応。厳密な年代は未確定。"
+      "source": "作品・時代の対応。厳密な年代は未確定。",
+      "direction": "none"
     },
     {
       "a": "O-T11",
       "b": "N-T16",
       "type": "hyp",
       "label": "大水没と火山活動の関連説",
-      "source": "ユーザー採用の暫定構想。因果・年代未確定。"
+      "source": "ユーザー採用の暫定構想。因果・年代未確定。",
+      "direction": "none"
     },
     {
       "a": "O-T13",
       "b": "N-T18",
       "type": "record",
       "label": "Dungeonsの両次元の描写",
-      "source": "作品・時代の対応。厳密な年代は未確定。"
+      "source": "作品・時代の対応。厳密な年代は未確定。",
+      "direction": "none"
     },
     {
       "a": "O-T15",
       "b": "N-T19",
       "type": "record",
       "label": "Dungeons IIの時代",
-      "source": "作品・時代の対応。厳密な年代は未確定。"
+      "source": "作品・時代の対応。厳密な年代は未確定。",
+      "direction": "none"
     },
     {
       "a": "O-T16",
       "b": "N-T21",
       "type": "record",
       "label": "本家の両次元の描写",
-      "source": "作品・時代の対応。厳密な年代は未確定。"
+      "source": "作品・時代の対応。厳密な年代は未確定。",
+      "direction": "none"
     },
     {
       "a": "S-T01",
       "b": "S-T02",
       "type": "hyp",
       "label": "生態系と独自文化",
-      "source": "イコル・音響技術との関連は仮説。"
+      "source": "イコル・音響技術との関連は仮説。",
+      "direction": "none"
     },
     {
       "a": "S-T03",
       "b": "S-T04",
       "type": "hyp",
       "label": "開拓と敵対化",
-      "source": "ビルダーの干渉への反発説。"
+      "source": "ビルダーの干渉への反発説。",
+      "direction": "forward"
     },
     {
       "a": "S-T04",
       "b": "S-T05",
       "type": "hyp",
       "label": "敵対化と現世への襲撃",
-      "source": "採用仮説。侵入経路・因果は未確定。"
+      "source": "採用仮説。侵入経路・因果は未確定。",
+      "direction": "forward"
     },
     {
       "a": "S-T05",
       "b": "S-T06",
       "type": "hyp",
       "label": "襲撃と交流途絶",
-      "source": "古代都市の放棄・封鎖説。"
+      "source": "古代都市の放棄・封鎖説。",
+      "direction": "forward"
     },
     {
       "a": "S-T06",
       "b": "S-T07",
       "type": "hyp",
       "label": "交流途絶と長期隔離",
-      "source": "休眠開始時期との同期は未確定。"
+      "source": "休眠開始時期との同期は未確定。",
+      "direction": "forward"
     },
     {
       "a": "S-T07",
       "b": "S-T12",
       "type": "record",
       "label": "長期休眠と覚醒",
-      "source": "ハンブラーの休眠から覚醒という記録。隔離との同時性は未確定。"
+      "source": "ハンブラーの休眠から覚醒という記録。隔離との同時性は未確定。",
+      "direction": "none"
     },
     {
       "a": "S-T08",
       "b": "S-T09",
       "type": "record",
       "label": "イリジャーの進出と資源採取",
-      "source": "続編時代の関連。厳密な順序は未確定。"
+      "source": "続編時代の関連。厳密な順序は未確定。",
+      "direction": "none"
     },
     {
       "a": "S-T09",
       "b": "S-T10",
       "type": "hyp",
       "label": "採取・産業活動と対立",
-      "source": "敵対化との因果は仮説。"
+      "source": "敵対化との因果は仮説。",
+      "direction": "forward"
     },
     {
       "a": "S-T08",
       "b": "S-T11",
       "type": "record",
       "label": "続編におけるシフト進出",
-      "source": "作品内の関連。開始以前とは断定しない。"
+      "source": "作品内の関連。開始以前とは断定しない。",
+      "direction": "none"
     },
     {
       "a": "S-T09",
       "b": "S-T11",
       "type": "record",
       "label": "続編におけるイコル採取",
-      "source": "作品内の関連。"
+      "source": "作品内の関連。",
+      "direction": "none"
     },
     {
       "a": "S-T10",
       "b": "S-T11",
       "type": "record",
       "label": "続編におけるモナークの活動",
-      "source": "作品内の関連。"
+      "source": "作品内の関連。",
+      "direction": "none"
     },
     {
       "a": "S-T11",
       "b": "S-T12",
       "type": "time",
       "label": "続編本編からDLCへ",
-      "source": "作品系列上の前後関係。"
+      "source": "作品系列上の前後関係。",
+      "direction": "forward"
     },
     {
       "a": "S-T12",
       "b": "S-T13",
       "type": "time",
       "label": "覚醒から鎮静へ",
-      "source": "DLCの物語に基づく暫定部分順序。原文要再照合。"
+      "source": "DLCの物語に基づく暫定部分順序。原文要再照合。",
+      "direction": "forward"
     },
     {
       "a": "O-T04",
       "b": "S-T03",
       "type": "hyp",
       "label": "ビルダーの次元開拓説",
-      "source": "オーバーワールド側の次元開拓とシフト開拓の対応仮説。"
+      "source": "オーバーワールド側の次元開拓とシフト開拓の対応仮説。",
+      "direction": "none"
     },
     {
       "a": "O-T06",
       "b": "S-T05",
       "type": "hyp",
       "label": "スカルカー襲撃と文明崩壊",
-      "source": "ユーザー採用の仮説。公式確定ではない。"
+      "source": "ユーザー採用の仮説。公式確定ではない。",
+      "direction": "reverse"
     },
     {
       "a": "N-T19",
       "b": "S-T11",
       "type": "record",
       "label": "Dungeons IIの時代",
-      "source": "既存のO/N作品基準点とシフトを仮同期。"
+      "source": "既存のO/N作品基準点とシフトを仮同期。",
+      "direction": "none"
     },
     {
       "a": "E-T02",
       "b": "E-T03",
       "type": "hyp",
       "label": "エンド進出と永住計画",
-      "source": "ビルダーによる定住説。"
+      "source": "ビルダーによる定住説。",
+      "direction": "forward"
     },
     {
       "a": "E-T03",
       "b": "E-T04",
       "type": "hyp",
       "label": "定住と都市文明",
-      "source": "種・物資・建築遺構を補助材料とする。"
+      "source": "種・物資・建築遺構を補助材料とする。",
+      "direction": "forward"
     },
     {
       "a": "E-T04",
       "b": "E-T05",
       "type": "hyp",
       "label": "都市建設と防衛設備",
-      "source": "ゴーレム製造は仮説。"
+      "source": "ゴーレム製造は仮説。",
+      "direction": "forward"
     },
     {
       "a": "E-T03",
       "b": "E-T06",
       "type": "hyp",
       "label": "移住者のエンダーマン化",
-      "source": "ビルダーの環境適応・変異説。"
+      "source": "ビルダーの環境適応・変異説。",
+      "direction": "forward"
     },
     {
       "a": "E-T05",
       "b": "E-T06",
       "type": "hyp",
       "label": "ゴーレムのシュルカー化",
-      "source": "防衛用人工生命の環境変異説。"
+      "source": "防衛用人工生命の環境変異説。",
+      "direction": "forward"
     },
     {
       "a": "E-T06",
       "b": "E-T07",
       "type": "hyp",
       "label": "変異と長期隔離",
-      "source": "変異した住民の存続・隔離は未証明。"
+      "source": "変異した住民の存続・隔離は未証明。",
+      "direction": "forward"
     },
     {
       "a": "E-T08",
       "b": "E-T09",
       "type": "hyp",
       "label": "オーブ事件と虚無の暴走",
-      "source": "Dungeonsの事件を起点とする仮説。"
+      "source": "Dungeonsの事件を起点とする仮説。",
+      "direction": "forward"
     },
     {
       "a": "E-T09",
       "b": "E-T10",
       "type": "hyp",
       "label": "虚無の暴走と中央領域消失",
-      "source": "空白地帯の災害起源説。"
+      "source": "空白地帯の災害起源説。",
+      "direction": "forward"
     },
     {
       "a": "E-T08",
       "b": "E-T11",
       "type": "hyp",
       "label": "支配のオーブによるドラゴン生成",
-      "source": "生命生成・既存生物の変異を含む採用仮説。"
+      "source": "生命生成・既存生物の変異を含む採用仮説。",
+      "direction": "forward"
     },
     {
       "a": "E-T10",
       "b": "E-T12",
       "type": "hyp",
       "label": "大地消失と文明壊滅",
-      "source": "災害と文明衰退の因果は未証明。"
+      "source": "災害と文明衰退の因果は未証明。",
+      "direction": "forward"
     },
     {
       "a": "E-T11",
       "b": "E-T12",
       "type": "hyp",
       "label": "ドラゴン出現と文明壊滅",
-      "source": "前後関係と因果は未確定。"
+      "source": "前後関係と因果は未確定。",
+      "direction": "forward"
     },
     {
       "a": "E-T11",
       "b": "E-T13",
       "type": "hyp",
       "label": "ドラゴン誕生と維持機構",
-      "source": "設備の時期・建設者は未確定。"
+      "source": "設備の時期・建設者は未確定。",
+      "direction": "forward"
     },
     {
       "a": "E-T13",
       "b": "E-T14",
       "type": "hyp",
       "label": "維持機構と現在のエンド",
-      "source": "現存の柱・クリスタル・ドラゴンを観察対象とする。"
+      "source": "現存の柱・クリスタル・ドラゴンを観察対象とする。",
+      "direction": "forward"
     },
     {
       "a": "O-T04",
       "b": "E-T02",
       "type": "hyp",
       "label": "古代ビルダーの次元開拓",
-      "source": "地下要塞を介するエンド進出説。"
+      "source": "地下要塞を介するエンド進出説。",
+      "direction": "none"
     },
     {
       "a": "N-T18",
       "b": "E-T08",
       "type": "record",
       "label": "Dungeonsの時代",
-      "source": "既存O/N基準点とエンドの作品系列を仮同期。"
+      "source": "既存O/N基準点とエンドの作品系列を仮同期。",
+      "direction": "none"
     },
     {
       "a": "N-T21",
       "b": "E-T14",
       "type": "record",
       "label": "本家の時代",
-      "source": "既存O/N基準点とエンドの作品系列を仮同期。"
+      "source": "既存O/N基準点とエンドの作品系列を仮同期。",
+      "direction": "none"
     }
   ],
   "minRows": 28
